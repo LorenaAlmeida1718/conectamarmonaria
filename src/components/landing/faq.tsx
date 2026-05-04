@@ -26,7 +26,7 @@ export function FAQ() {
     },
     {
       q: "E se eu não gostar do produto?",
-      a: "Oferecemos 7 dias de garantia incondicional. Se por qualquer motivo você não ficar satisfeito, basta nos enviar um e-mail e devolvemos 100% do seu dinheiro."
+      a: "Oferecemos 14 dias de garantia incondicional. Se por qualquer motivo você não ficar satisfeito, basta nos enviar um e-mail e devolvemos 100% do seu dinheiro."
     }
   ];
 
@@ -55,7 +55,7 @@ export function FAQ() {
           <div className="mt-16 p-8 bg-green-50 border-2 border-dashed border-primary/30 rounded-3xl flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
             <div className="relative">
               <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center font-bold text-2xl relative z-10 shadow-lg">
-                7 DIAS
+                14 DIAS
               </div>
               <div className="absolute inset-0 bg-primary/20 rounded-full animate-ping"></div>
             </div>
@@ -64,7 +64,7 @@ export function FAQ() {
                 <ShieldCheck className="h-6 w-6 text-primary" /> Garantia de Satisfação Total
               </h3>
               <p className="text-muted-foreground mt-2">
-                Você tem 7 dias para testar todas as planilhas. Se elas não te ajudarem a organizar sua gestão, nós devolvemos cada centavo sem perguntas.
+                Você tem 14 dias para testar todas as planilhas. Se elas não te ajudarem a organizar sua gestão, nós devolvemos cada centavo sem perguntas.
               </p>
             </div>
           </div>

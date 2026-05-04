@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { CheckCircle2, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ArrowRight, Download, Monitor, Smartphone, Zap, Clock, CreditCard, ShieldCheck } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function Hero() {
@@ -18,9 +18,9 @@ export function Hero() {
           </Link>
         </div>
 
-        <div className="flex flex-col lg:flex-row items-center gap-12 mb-12">
-          <div className="flex-[1.2] space-y-8 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm font-semibold">
+        <div className="flex flex-col items-center gap-12 mb-12">
+          <div className="max-w-4xl text-center space-y-8">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm font-semibold mx-auto">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
@@ -30,11 +30,12 @@ export function Hero() {
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-headline font-extrabold text-secondary leading-tight">
               Pare de criar planilhas do zero e <span className="text-primary">organize tudo em minutos</span>
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0">
+            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
               Acesse modelos prontos e editáveis para finanças, vendas, estoque, clientes, rotina, estudos e negócio, mesmo que você não seja expert em Excel.
             </p>
           </div>
-          <div className="flex-1 flex justify-center w-full">
+          
+          <div className="w-full flex justify-center">
             <div className="relative w-full max-w-[804px]">
               <div className="relative z-10 rounded-xl overflow-hidden shadow-xl border-4 border-white bg-white aspect-[804/600]">
                 {heroImage?.imageUrl ? (
@@ -56,17 +57,39 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Action Button below content */}
-        <div className="flex flex-col items-center gap-6 mt-8">
-          <Button size="lg" className="w-full sm:w-auto text-lg h-16 px-12 bg-primary hover:bg-primary/90 shadow-xl shadow-primary/20 transition-all hover:scale-105 font-bold" asChild>
+        {/* Action Button and Bullets below content */}
+        <div className="flex flex-col items-center gap-10 mt-8">
+          <Button size="lg" className="w-full sm:w-auto text-lg md:text-xl h-16 md:h-20 px-12 md:px-16 bg-primary hover:bg-primary/90 shadow-2xl shadow-primary/30 transition-all hover:scale-105 font-bold uppercase tracking-tight" asChild>
             <a href="#precos">
-              Quero Garantir Meu Acesso <ArrowRight className="ml-2 h-6 w-6" />
+              Quero baixar o pack agora <ArrowRight className="ml-2 h-6 w-6" />
             </a>
           </Button>
-          <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground font-medium">
-            <span className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" /> Acesso Imediato</span>
-            <span className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" /> Download 100% Online</span>
-            <span className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" /> 7 Dias de Garantia</span>
+          
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl w-full text-sm md:text-base text-secondary font-semibold">
+            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+              <Download className="h-5 w-5 text-primary" />
+              <span>Abra, edite e use</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+              <Zap className="h-5 w-5 text-primary" />
+              <span>Acesso imediato após a compra</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+              <Monitor className="h-5 w-5 text-primary" />
+              <span>Compatível com Excel e Sheets</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+              <CreditCard className="h-5 w-5 text-primary" />
+              <span>Pagamento único, sem mensalidade</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+              <Smartphone className="h-5 w-5 text-primary" />
+              <span>Abre no Computador e Celular</span>
+            </div>
+            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+              <ShieldCheck className="h-5 w-5 text-primary" />
+              <span>Garantia de até 14 dias</span>
+            </div>
           </div>
         </div>
       </div>

@@ -1,4 +1,3 @@
-
 import { Button } from '@/components/ui/button';
 import { ArrowRight, ShieldCheck, Zap } from 'lucide-react';
 
@@ -18,16 +17,16 @@ export function FinalCTA() {
           </p>
           
           <div className="flex flex-col items-center gap-6 pt-8">
-            <Button size="lg" className="h-16 px-12 text-xl bg-white text-primary hover:bg-slate-100 shadow-2xl transition-all hover:scale-105" asChild>
+            <Button size="lg" className="h-16 px-12 text-xl bg-white text-primary hover:bg-slate-100 shadow-2xl transition-all hover:scale-105 font-bold" asChild>
               <a href="#precos">
-                QUERO MEU ACESSO AGORA <ArrowRight className="ml-2 h-6 w-6" />
+                QUERO BAIXAR O PACK AGORA <ArrowRight className="ml-2 h-6 w-6" />
               </a>
             </Button>
             
             <div className="flex flex-wrap justify-center gap-8 text-sm font-medium opacity-90">
               <span className="flex items-center gap-2"><ShieldCheck className="h-5 w-5" /> Compra 100% Segura</span>
               <span className="flex items-center gap-2"><ShieldCheck className="h-5 w-5" /> Acesso Imediato</span>
-              <span className="flex items-center gap-2"><ShieldCheck className="h-5 w-5" /> 7 Dias de Garantia</span>
+              <span className="flex items-center gap-2"><ShieldCheck className="h-5 w-5" /> 14 Dias de Garantia</span>
             </div>
           </div>
         </div>
