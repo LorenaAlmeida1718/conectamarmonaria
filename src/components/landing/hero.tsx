@@ -45,8 +45,8 @@ export function Hero() {
               </div>
             </div>
           </div>
-          <div className="flex-1 relative">
-            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-[3/2]">
+          <div className="flex-1 relative w-full">
+            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-video">
               {heroImage?.imageUrl ? (
                 <Image 
                   src={heroImage.imageUrl} 
