@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Professional business environment with a focus on organization",
+      "imageUrl": "https://picsum.photos/seed/planilhapro-hero/1200/800",
+      "imageHint": "business office"
+    },
+    {
+      "id": "dashboard-finance",
+      "description": "Financial dashboard spreadsheet mockup",
+      "imageUrl": "https://picsum.photos/seed/finance-sheet/800/600",
+      "imageHint": "financial dashboard"
+    },
+    {
+      "id": "dashboard-sales",
+      "description": "Sales management spreadsheet mockup",
+      "imageUrl": "https://picsum.photos/seed/sales-sheet/800/600",
+      "imageHint": "sales analytics"
+    },
+    {
+      "id": "meu-fluxo-app",
+      "description": "Mobile app interface for financial control",
+      "imageUrl": "https://picsum.photos/seed/meu-fluxo/400/800",
+      "imageHint": "mobile app finance"
+    },
+    {
+      "id": "bonus-contracts",
+      "description": "Legal contract documents stack",
+      "imageUrl": "https://picsum.photos/seed/contracts/600/400",
+      "imageHint": "legal documents"
+    },
+    {
+      "id": "bonus-ppt",
+      "description": "Professional presentation slides",
+      "imageUrl": "https://picsum.photos/seed/presentation/600/400",
+      "imageHint": "presentation slides"
+    }
+  ]
+}

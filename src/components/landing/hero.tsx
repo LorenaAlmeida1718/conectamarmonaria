@@ -1,0 +1,57 @@
+import Image from 'next/image';
+import { Button } from '@/components/ui/button';
+import { CheckCircle2, ArrowRight } from 'lucide-react';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+
+export function Hero() {
+  const heroImage = PlaceHolderImages.find(img => img.id === 'hero-bg');
+
+  return (
+    <section className="relative pt-32 pb-20 overflow-hidden bg-gradient-to-b from-green-50 to-white">
+      <div className="container mx-auto px-4">
+        <div className="flex flex-col lg:flex-row items-center gap-12">
+          <div className="flex-1 space-y-8 text-center lg:text-left">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm font-semibold">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+              </span>
+              O Pack de Planilhas Mais Completo do Brasil
+            </div>
+            <h1 className="text-4xl md:text-6xl font-headline font-extrabold text-secondary leading-tight">
+              Domine sua Gestão com o <span className="text-primary">PlanilhaPro Pack</span>
+            </h1>
+            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0">
+              Tenha acesso imediato a mais de 100 planilhas e dashboards profissionais prontos para uso. Ganhe tempo e organize suas finanças, vendas e projetos hoje mesmo.
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <Button size="lg" className="w-full sm:w-auto text-lg h-14 px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20" asChild>
+                <a href="#precos">
+                  Quero Garantir Meu Acesso <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+              <div className="flex items-center gap-4 text-sm text-muted-foreground">
+                <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-primary" /> Acesso Imediato</span>
+                <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-primary" /> Download 100% Online</span>
+              </div>
+            </div>
+          </div>
+          <div className="flex-1 relative">
+            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white">
+              <Image 
+                src={heroImage?.imageUrl || ''} 
+                alt="PlanilhaPro Mockup" 
+                width={600} 
+                height={400} 
+                className="object-cover"
+                data-ai-hint="business spreadsheet"
+              />
+            </div>
+            <div className="absolute -top-6 -right-6 w-32 h-32 bg-accent/20 rounded-full blur-3xl"></div>
+            <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
