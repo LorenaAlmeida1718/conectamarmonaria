@@ -37,15 +37,17 @@ export function Hero() {
             </div>
           </div>
           <div className="flex-1 relative">
-            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white">
-              <Image 
-                src={heroImage?.imageUrl || ''} 
-                alt="PlanilhaPro Mockup" 
-                width={600} 
-                height={400} 
-                className="object-cover"
-                data-ai-hint="business spreadsheet"
-              />
+            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-[3/2]">
+              {heroImage?.imageUrl ? (
+                <Image 
+                  src={heroImage.imageUrl} 
+                  alt="PlanilhaPro Mockup" 
+                  width={600} 
+                  height={400} 
+                  className="object-cover w-full h-full"
+                  data-ai-hint="business spreadsheet"
+                />
+              ) : null}
             </div>
             <div className="absolute -top-6 -right-6 w-32 h-32 bg-accent/20 rounded-full blur-3xl"></div>
             <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>

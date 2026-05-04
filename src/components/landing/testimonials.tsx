@@ -1,4 +1,3 @@
-
 import { Star, Quote } from 'lucide-react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -48,14 +47,16 @@ export function Testimonials() {
               </div>
               <p className="text-slate-700 italic mb-8 relative z-10">"{t.content}"</p>
               <div className="flex items-center gap-4">
-                <div className="relative h-12 w-12 rounded-full overflow-hidden border-2 border-primary/20">
-                  <Image 
-                    src={t.avatar || ''} 
-                    alt={t.name} 
-                    fill 
-                    className="object-cover"
-                    data-ai-hint="person portrait"
-                  />
+                <div className="relative h-12 w-12 rounded-full overflow-hidden border-2 border-primary/20 bg-slate-200">
+                  {t.avatar ? (
+                    <Image 
+                      src={t.avatar} 
+                      alt={t.name} 
+                      fill 
+                      className="object-cover"
+                      data-ai-hint="person portrait"
+                    />
+                  ) : null}
                 </div>
                 <div>
                   <h4 className="font-bold text-secondary">{t.name}</h4>

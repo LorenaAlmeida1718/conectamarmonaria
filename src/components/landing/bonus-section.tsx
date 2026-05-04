@@ -66,13 +66,15 @@ export function BonusSection() {
             </div>
             <div className="flex-1 flex justify-center">
               <div className="relative w-64 h-[500px] border-[10px] border-zinc-800 rounded-[3rem] overflow-hidden shadow-2xl bg-zinc-900">
-                <Image 
-                  src={appImg?.imageUrl || ''} 
-                  alt="App Meu Fluxo" 
-                  fill 
-                  className="object-cover"
-                  data-ai-hint="mobile app interface"
-                />
+                {appImg?.imageUrl ? (
+                  <Image 
+                    src={appImg.imageUrl} 
+                    alt="App Meu Fluxo" 
+                    fill 
+                    className="object-cover"
+                    data-ai-hint="mobile app interface"
+                  />
+                ) : null}
               </div>
             </div>
           </div>

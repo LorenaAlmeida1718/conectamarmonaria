@@ -36,14 +36,16 @@ export function ProductShowcase() {
             const imgData = PlaceHolderImages.find(img => img.id === item.id);
             return (
               <Card key={item.id} className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-shadow group">
-                <div className="relative h-64 overflow-hidden">
-                  <Image 
-                    src={imgData?.imageUrl || ''} 
-                    alt={item.title}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    data-ai-hint="spreadsheet dashboard"
-                  />
+                <div className="relative h-64 overflow-hidden bg-slate-200">
+                  {imgData?.imageUrl ? (
+                    <Image 
+                      src={imgData.imageUrl} 
+                      alt={item.title}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      data-ai-hint="spreadsheet dashboard"
+                    />
+                  ) : null}
                   <Badge className="absolute top-4 right-4 bg-primary text-white font-bold px-3 py-1">
                     {item.badge}
                   </Badge>
