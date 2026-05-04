@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -7,8 +8,16 @@ export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-bg');
 
   return (
-    <section className="relative pt-16 pb-20 overflow-hidden bg-gradient-to-b from-green-50 to-white">
+    <section className="relative pt-8 pb-20 overflow-hidden bg-gradient-to-b from-green-50 to-white">
       <div className="container mx-auto px-4">
+        {/* Centered Logo */}
+        <div className="flex justify-center mb-16">
+          <Link href="/" className="text-2xl md:text-3xl font-headline font-bold text-secondary flex items-center gap-2 transition-transform hover:scale-105">
+            <span className="bg-primary text-white p-1.5 md:p-2 rounded-xl shadow-lg shadow-primary/20">PP</span>
+            <span>PlanilhaPro</span>
+          </Link>
+        </div>
+
         <div className="flex flex-col lg:flex-row items-center gap-12">
           <div className="flex-1 space-y-8 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm font-semibold">
@@ -25,7 +34,7 @@ export function Hero() {
               Tenha acesso imediato a mais de 100 planilhas e dashboards profissionais prontos para uso. Ganhe tempo e organize suas finanças, vendas e projetos hoje mesmo.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <Button size="lg" className="w-full sm:w-auto text-lg h-14 px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20" asChild>
+              <Button size="lg" className="w-full sm:w-auto text-lg h-14 px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all hover:scale-105" asChild>
                 <a href="#precos">
                   Quero Garantir Meu Acesso <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
@@ -37,7 +46,7 @@ export function Hero() {
             </div>
           </div>
           <div className="flex-1 relative">
-            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-[3/2]">
+            <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-[3/2]">
               {heroImage?.imageUrl ? (
                 <Image 
                   src={heroImage.imageUrl} 
@@ -46,6 +55,7 @@ export function Hero() {
                   height={400} 
                   className="object-cover w-full h-full"
                   data-ai-hint="business spreadsheet"
+                  priority
                 />
               ) : null}
             </div>
