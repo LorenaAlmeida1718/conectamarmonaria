@@ -46,7 +46,7 @@ export function Hero() {
             </div>
           </div>
           <div className="flex-1 relative">
-            <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-[3/2]">
+            <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-8 border-white bg-slate-100 aspect-[3/2]">
               {heroImage?.imageUrl ? (
                 <Image 
                   src={heroImage.imageUrl} 
@@ -56,6 +56,7 @@ export function Hero() {
                   className="object-cover w-full h-full"
                   data-ai-hint="business spreadsheet"
                   priority
+                  unoptimized={heroImage.imageUrl.includes('imgur')}
                 />
               ) : null}
             </div>

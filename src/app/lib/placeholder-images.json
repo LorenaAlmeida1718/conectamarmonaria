@@ -1,11 +1,10 @@
-
 {
   "placeholderImages": [
     {
       "id": "hero-bg",
-      "description": "Professional business environment with a focus on organization",
-      "imageUrl": "https://picsum.photos/seed/planilhapro-hero/1200/800",
-      "imageHint": "business office"
+      "description": "PlanilhaPro Hero Image",
+      "imageUrl": "https://i.imgur.com/ZU9oXqq.png",
+      "imageHint": "business spreadsheet"
     },
     {
       "id": "dashboard-finance",
