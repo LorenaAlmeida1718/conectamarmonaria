@@ -1,10 +1,13 @@
+
 import { Navbar } from '@/components/landing/navbar';
 import { Hero } from '@/components/landing/hero';
 import { ProblemSolution } from '@/components/landing/problem-solution';
 import { ProductShowcase } from '@/components/landing/product-showcase';
 import { BonusSection } from '@/components/landing/bonus-section';
+import { Testimonials } from '@/components/landing/testimonials';
 import { PricingSection } from '@/components/landing/pricing-section';
 import { FAQ } from '@/components/landing/faq';
+import { FinalCTA } from '@/components/landing/final-cta';
 import { Footer } from '@/components/landing/footer';
 import { Toaster } from '@/components/ui/toaster';
 
@@ -17,8 +20,10 @@ export default function Home() {
         <ProblemSolution />
         <ProductShowcase />
         <BonusSection />
+        <Testimonials />
         <PricingSection />
         <FAQ />
+        <FinalCTA />
       </main>
       <Footer />
       <Toaster />
