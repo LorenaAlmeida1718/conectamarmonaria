@@ -28,10 +28,10 @@ export function Hero() {
               O Pack de Planilhas Mais Completo do Brasil
             </div>
             <h1 className="text-4xl md:text-6xl font-headline font-extrabold text-secondary leading-tight">
-              Domine sua Gestão com o <span className="text-primary">PlanilhaPro Pack</span>
+              Pare de criar planilhas do zero e <span className="text-primary">organize tudo em minutos</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0">
-              Tenha acesso imediato a mais de 100 planilhas e dashboards profissionais prontos para uso. Ganhe tempo e organize suas finanças, vendas e projetos hoje mesmo.
+              Acesse modelos prontos e editáveis para finanças, vendas, estoque, clientes, rotina, estudos e negócio, mesmo que você não seja expert em Excel.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
               <Button size="lg" className="w-full sm:w-auto text-lg h-14 px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all hover:scale-105" asChild>
