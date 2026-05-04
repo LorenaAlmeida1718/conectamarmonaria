@@ -18,7 +18,7 @@ export function Hero() {
           </Link>
         </div>
 
-        <div className="flex flex-col lg:flex-row items-center gap-12">
+        <div className="flex flex-col lg:flex-row items-center gap-12 mb-12">
           <div className="flex-[1.2] space-y-8 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm font-semibold">
               <span className="relative flex h-2 w-2">
@@ -33,17 +33,6 @@ export function Hero() {
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0">
               Acesse modelos prontos e editáveis para finanças, vendas, estoque, clientes, rotina, estudos e negócio, mesmo que você não seja expert em Excel.
             </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
-              <Button size="lg" className="w-full sm:w-auto text-lg h-14 px-8 bg-primary hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all hover:scale-105" asChild>
-                <a href="#precos">
-                  Quero Garantir Meu Acesso <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
-              </Button>
-              <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-primary" /> Acesso Imediato</span>
-                <span className="flex items-center gap-1"><CheckCircle2 className="h-4 w-4 text-primary" /> Download 100% Online</span>
-              </div>
-            </div>
           </div>
           <div className="flex-1 flex justify-center w-full">
             <div className="relative w-full max-w-[804px]">
@@ -64,6 +53,20 @@ export function Hero() {
               <div className="absolute -top-6 -right-6 w-20 h-20 bg-primary/10 rounded-full blur-2xl"></div>
               <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-accent/10 rounded-full blur-2xl"></div>
             </div>
+          </div>
+        </div>
+
+        {/* Action Button below content */}
+        <div className="flex flex-col items-center gap-6 mt-8">
+          <Button size="lg" className="w-full sm:w-auto text-lg h-16 px-12 bg-primary hover:bg-primary/90 shadow-xl shadow-primary/20 transition-all hover:scale-105 font-bold" asChild>
+            <a href="#precos">
+              Quero Garantir Meu Acesso <ArrowRight className="ml-2 h-6 w-6" />
+            </a>
+          </Button>
+          <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground font-medium">
+            <span className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" /> Acesso Imediato</span>
+            <span className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" /> Download 100% Online</span>
+            <span className="flex items-center gap-2"><CheckCircle2 className="h-5 w-5 text-primary" /> 7 Dias de Garantia</span>
           </div>
         </div>
       </div>
