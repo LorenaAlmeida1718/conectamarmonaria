@@ -46,23 +46,23 @@ export function Hero() {
             </div>
           </div>
           <div className="flex-1 flex justify-center w-full">
-            <div className="relative w-full max-w-xl">
-              <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl border border-slate-100 bg-white aspect-video">
+            <div className="relative w-full max-w-lg">
+              <div className="relative z-10 rounded-xl overflow-hidden shadow-xl border-4 border-white bg-white aspect-video">
                 {heroImage?.imageUrl ? (
                   <Image 
                     src={heroImage.imageUrl} 
                     alt="PlanilhaPro Mockup" 
                     fill
-                    className="object-contain p-2"
+                    className="object-contain p-1"
                     data-ai-hint="business spreadsheet"
                     priority
                     unoptimized={heroImage.imageUrl.includes('imgur')}
                   />
                 ) : null}
               </div>
-              {/* Decorative elements made smaller */}
-              <div className="absolute -top-4 -right-4 w-24 h-24 bg-accent/10 rounded-full blur-2xl"></div>
-              <div className="absolute -bottom-6 -left-6 w-32 h-32 bg-primary/5 rounded-full blur-2xl"></div>
+              {/* Subtle decorative elements */}
+              <div className="absolute -top-6 -right-6 w-20 h-20 bg-primary/10 rounded-full blur-2xl"></div>
+              <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-accent/10 rounded-full blur-2xl"></div>
             </div>
           </div>
         </div>
