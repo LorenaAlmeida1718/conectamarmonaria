@@ -1,59 +1,76 @@
-import { XCircle, CheckCircle2, TrendingUp, Clock, ShieldAlert } from 'lucide-react';
+import { XCircle, CheckCircle2, Clock, Ban, Zap, Layout } from 'lucide-react';
 
 export function ProblemSolution() {
-  const pains = [
-    { icon: <ShieldAlert className="h-6 w-6" />, title: "Bagunça Financeira", desc: "Você não sabe para onde seu dinheiro está indo no final do mês." },
-    { icon: <Clock className="h-6 w-6" />, title: "Perda de Tempo", desc: "Passa horas tentando montar fórmulas complexas que nunca funcionam." },
-    { icon: <XCircle className="h-6 w-6" />, title: "Decisões no Escuro", desc: "Toma decisões importantes sem dados reais ou visibilidade clara." }
-  ];
-
-  const solutions = [
-    { icon: <TrendingUp className="h-6 w-6" />, title: "Gestão Profissional", desc: "Dashboards visuais que transformam números em decisões inteligentes." },
-    { icon: <CheckCircle2 className="h-6 w-6" />, title: "Pronto para Uso", desc: "Planilhas pré-configuradas: basta preencher os dados e pronto." },
-    { icon: <CheckCircle2 className="h-6 w-6" />, title: "Economia Real", desc: "Recupere horas da sua semana automatizando sua rotina administrativa." }
-  ];
-
   return (
-    <section id="solucao" className="py-24 bg-white">
+    <section id="solucao" className="py-24 bg-white overflow-hidden">
       <div className="container mx-auto px-4">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
-            Chega de planilhas travadas e desorganização
+        <div className="text-center max-w-4xl mx-auto mb-16">
+          <h2 className="text-3xl md:text-5xl font-headline font-bold text-secondary mb-6 leading-tight">
+            O problema não é falta de planilha. <br className="hidden md:block" />
+            <span className="text-primary">É falta de uma solução pronta.</span>
           </h2>
-          <p className="text-lg text-muted-foreground">
-            Nós entendemos a dor de tentar gerenciar um negócio ou finanças pessoais sem as ferramentas certas.
+          <p className="text-xl text-muted-foreground leading-relaxed">
+            Você até pode abrir o Excel e tentar montar tudo sozinho. Mas aí vem a realidade:
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 lg:gap-20">
-          <div className="space-y-8 bg-red-50 p-8 rounded-3xl border border-red-100">
-            <h3 className="text-2xl font-bold text-red-900 mb-6 flex items-center gap-2">
-              <XCircle className="h-8 w-8" /> O cenário atual:
-            </h3>
-            {pains.map((pain, i) => (
-              <div key={i} className="flex gap-4">
-                <div className="text-red-600 mt-1">{pain.icon}</div>
-                <div>
-                  <h4 className="font-bold text-red-900">{pain.title}</h4>
-                  <p className="text-red-700/80">{pain.desc}</p>
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          {/* A Realidade Chata */}
+          <div className="space-y-6 bg-slate-50 p-8 md:p-12 rounded-[2rem] border border-slate-100 relative group transition-all hover:shadow-xl">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-100 text-red-600 font-bold text-sm mb-4">
+              <Ban className="h-4 w-4" /> A REALIDADE CHATA
+            </div>
+            <p className="text-lg text-slate-700 leading-relaxed">
+              Você precisa criar campos, pensar nas fórmulas, organizar categorias, testar cálculos, deixar tudo bonito e ainda torcer para não quebrar tudo quando editar uma célula.
+            </p>
+            <div className="grid gap-4 mt-8">
+              {[
+                "Horas perdidas em fórmulas complexas",
+                "Design amador e confuso",
+                "Cálculos que dão erro do nada",
+                "Frustração de começar do zero"
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-3 text-slate-500">
+                  <XCircle className="h-5 w-5 text-red-400 shrink-0" />
+                  <span className="font-medium">{item}</span>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
 
-          <div className="space-y-8 bg-green-50 p-8 rounded-3xl border border-green-100">
-            <h3 className="text-2xl font-bold text-green-900 mb-6 flex items-center gap-2">
-              <CheckCircle2 className="h-8 w-8" /> Com o PlanilhaPro:
-            </h3>
-            {solutions.map((sol, i) => (
-              <div key={i} className="flex gap-4">
-                <div className="text-primary mt-1">{sol.icon}</div>
-                <div>
-                  <h4 className="font-bold text-green-900">{sol.title}</h4>
-                  <p className="text-green-700/80">{sol.desc}</p>
+          {/* A Solução Pro */}
+          <div className="space-y-6 bg-secondary p-8 md:p-12 rounded-[2rem] text-white relative group transition-all hover:shadow-2xl hover:shadow-primary/20 border-4 border-primary/20">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/20 text-accent font-bold text-sm mb-4">
+              <Zap className="h-4 w-4 fill-accent" /> COM O PLANILHAPRO PACK
+            </div>
+            <h3 className="text-2xl font-bold">Você pula essa parte chata.</h3>
+            <p className="text-lg text-white/80 leading-relaxed">
+              Você recebe modelos prontos para diversas áreas e pode usar como base para organizar finanças pessoais, controle de vendas, fluxo de caixa, estoque, clientes, estudos, tarefas, rotina e muito mais.
+            </p>
+            <div className="grid gap-4 mt-8">
+              {[
+                "Dashboards visuais e profissionais",
+                "Fórmulas 100% testadas e seguras",
+                "Interface intuitiva e fácil de usar",
+                "Uso imediato após o download"
+              ].map((item, i) => (
+                <div key={i} className="flex items-center gap-3 text-white/90">
+                  <CheckCircle2 className="h-5 w-5 text-primary shrink-0" />
+                  <span className="font-semibold">{item}</span>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-20 text-center">
+          <div className="inline-block p-1 rounded-2xl bg-gradient-to-r from-primary via-accent to-primary animate-gradient-x">
+            <div className="bg-white px-8 py-6 rounded-xl">
+              <p className="text-2xl md:text-3xl font-bold text-secondary flex flex-col md:flex-row items-center gap-3">
+                <Layout className="h-8 w-8 text-primary" />
+                <span>Em vez de começar do zero, <span className="text-primary underline decoration-accent decoration-4 underline-offset-4">comece de um modelo pronto.</span></span>
+              </p>
+            </div>
           </div>
         </div>
       </div>
