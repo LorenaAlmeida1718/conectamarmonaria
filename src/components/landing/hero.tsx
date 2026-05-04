@@ -1,4 +1,3 @@
-
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -52,9 +51,8 @@ export function Hero() {
                 <Image 
                   src={heroImage.imageUrl} 
                   alt="PlanilhaPro Mockup" 
-                  width={600} 
-                  height={400} 
-                  className="object-cover w-full h-full"
+                  fill
+                  className="object-cover"
                   data-ai-hint="business spreadsheet"
                   priority
                   unoptimized={heroImage.imageUrl.includes('imgur')}
