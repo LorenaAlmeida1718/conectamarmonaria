@@ -1,66 +1,101 @@
-import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { 
+  Wallet, 
+  Briefcase, 
+  PieChart, 
+  CheckSquare, 
+  GraduationCap, 
+  Box, 
+  TrendingUp, 
+  Users, 
+  FileText, 
+  Plus 
+} from 'lucide-react';
 
 export function ProductShowcase() {
-  const showcaseItems = [
-    { 
-      id: 'dashboard-finance', 
-      title: "Controle Financeiro Fluxo de Caixa", 
-      badge: "Mais Vendida",
-      description: "Visão completa de entradas, saídas e saldos mensais/anuais."
+  const categories = [
+    {
+      icon: <Wallet className="h-8 w-8 text-primary" />,
+      title: "Finanças Pessoais",
+      desc: "Controle de gastos, orçamento mensal, dívidas, cartão, metas e planejamento financeiro."
     },
-    { 
-      id: 'dashboard-sales', 
-      title: "CRM e Funil de Vendas", 
-      badge: "Essencial",
-      description: "Acompanhe seus leads e converta mais vendas com indicadores claros."
+    {
+      icon: <Briefcase className="h-8 w-8 text-primary" />,
+      title: "Negócios",
+      desc: "Controle de vendas, clientes, estoque, pedidos, caixa e organização comercial."
+    },
+    {
+      icon: <PieChart className="h-8 w-8 text-primary" />,
+      title: "Dashboards",
+      desc: "Modelos visuais com gráficos, indicadores e painéis prontos para análise."
+    },
+    {
+      icon: <CheckSquare className="h-8 w-8 text-primary" />,
+      title: "Produtividade",
+      desc: "Planejamento semanal, tarefas, hábitos, metas e organização da rotina."
+    },
+    {
+      icon: <GraduationCap className="h-8 w-8 text-primary" />,
+      title: "Estudos",
+      desc: "Cronogramas, controle de matérias, simulados, revisões e planejamento."
+    },
+    {
+      icon: <Box className="h-8 w-8 text-primary" />,
+      title: "Estoque",
+      desc: "Entrada e saída de produtos, fornecedores, inventário e controle geral."
+    },
+    {
+      icon: <TrendingUp className="h-8 w-8 text-primary" />,
+      title: "Fluxo de Caixa",
+      desc: "Entradas, saídas, saldo, despesas e acompanhamento financeiro."
+    },
+    {
+      icon: <Users className="h-8 w-8 text-primary" />,
+      title: "Clientes e Vendas",
+      desc: "Cadastro de clientes, histórico de vendas, controle de pedidos e acompanhamento."
+    },
+    {
+      icon: <FileText className="h-8 w-8 text-primary" />,
+      title: "Documentos e Organização",
+      desc: "Modelos úteis para rotina administrativa, planejamento e controle."
+    },
+    {
+      icon: <Plus className="h-8 w-8 text-primary" />,
+      title: "E muito mais",
+      desc: "Diversos modelos para facilitar sua organização sem começar do zero."
     }
   ];
 
   return (
-    <section className="py-24 bg-slate-50">
+    <section id="categorias" className="py-24 bg-slate-50">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
+        <div className="text-center mb-16 max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
-            Um ecossistema completo de gestão
+            Veja alguns tipos de planilhas que você pode receber
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Planilhas desenvolvidas por especialistas em BI para oferecer a melhor experiência visual e analítica.
+          <p className="text-lg text-muted-foreground">
+            O pack reúne modelos para diferentes necessidades do dia a dia, seja para uso pessoal, profissional ou para organizar um pequeno negócio.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          {showcaseItems.map((item) => {
-            const imgData = PlaceHolderImages.find(img => img.id === item.id);
-            return (
-              <Card key={item.id} className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-shadow group">
-                <div className="relative h-64 overflow-hidden bg-slate-200">
-                  {imgData?.imageUrl ? (
-                    <Image 
-                      src={imgData.imageUrl} 
-                      alt={item.title}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                      data-ai-hint="spreadsheet dashboard"
-                    />
-                  ) : null}
-                  <Badge className="absolute top-4 right-4 bg-primary text-white font-bold px-3 py-1">
-                    {item.badge}
-                  </Badge>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {categories.map((cat, i) => (
+            <Card key={i} className="border-none shadow-md hover:shadow-lg transition-shadow bg-white rounded-2xl overflow-hidden group">
+              <CardContent className="p-8">
+                <div className="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                  {cat.icon}
                 </div>
-                <CardContent className="p-8">
-                  <h3 className="text-2xl font-bold text-secondary mb-3">{item.title}</h3>
-                  <p className="text-muted-foreground">{item.description}</p>
-                </CardContent>
-              </Card>
-            );
-          })}
+                <h3 className="text-xl font-bold text-secondary mb-3">{cat.title}</h3>
+                <p className="text-slate-600 text-sm leading-relaxed">{cat.desc}</p>
+              </CardContent>
+            </Card>
+          ))}
         </div>
 
-        <div className="mt-12 text-center">
-          <p className="text-muted-foreground italic">...e outras mais de 98 planilhas em categorias variadas.</p>
+        <div className="mt-16 text-center">
+          <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-secondary text-white font-semibold text-sm">
+            <Plus className="h-4 w-4" /> E OUTROS +100 MODELOS PRONTOS
+          </div>
         </div>
       </div>
     </section>
