@@ -1,5 +1,4 @@
-
-import { Navbar } from '@/components/landing/navbar';
+import { TopBanner } from '@/components/landing/top-banner';
 import { Hero } from '@/components/landing/hero';
 import { ProblemSolution } from '@/components/landing/problem-solution';
 import { ProductShowcase } from '@/components/landing/product-showcase';
@@ -14,7 +13,7 @@ import { Toaster } from '@/components/ui/toaster';
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col font-body bg-white">
-      <Navbar />
+      <TopBanner />
       <main className="flex-grow">
         <Hero />
         <ProblemSolution />
