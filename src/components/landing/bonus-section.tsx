@@ -44,24 +44,37 @@ export function BonusSection() {
           <div className="flex flex-col lg:flex-row items-center gap-12 relative z-10">
             <div className="flex-1 space-y-6">
               <div className="inline-flex items-center gap-2 text-accent font-bold">
-                <Smartphone className="h-6 w-6" /> APP MEU FLUXO (Mobile)
+                <Smartphone className="h-6 w-6" /> APP MEU FLUXO
               </div>
-              <h3 className="text-3xl font-bold">Controle Financeiro na Palma da Mão</h3>
-              <p className="text-white/80 text-lg">
-                Exclusivo para o Plano Premium, o App Meu Fluxo é a ferramenta ideal para pequenos empreendedores que precisam separar finanças pessoais de empresariais de forma rápida.
-              </p>
+              <h3 className="text-3xl font-bold">Controle seu dinheiro direto pelo celular</h3>
+              <div className="space-y-4">
+                <p className="text-white/80 text-lg">
+                  Exclusivo do Plano Premium, o Meu Fluxo é uma ferramenta simples para registrar o dinheiro que entra, o que sai e o que você separa para uso pessoal, tudo de forma rápida e organizada.
+                </p>
+                <p className="text-white/70">
+                  Ideal para quem quer ter mais clareza sobre o próprio dinheiro, acompanhar movimentações do dia a dia e evitar aquela sensação maravilhosa de “recebi, gastei e não faço ideia para onde foi”. 🧾
+                </p>
+              </div>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
                   <div className="h-6 w-6 rounded-full bg-primary flex items-center justify-center shrink-0">✓</div>
-                  <span>Controle de entradas e saídas instantâneo</span>
+                  <span>Registre entradas e saídas em poucos cliques</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="h-6 w-6 rounded-full bg-primary flex items-center justify-center shrink-0">✓</div>
-                  <span>Registro de retiradas pessoais (Pró-labore)</span>
+                  <span>Separe retiradas pessoais sem misturar tudo</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="h-6 w-6 rounded-full bg-primary flex items-center justify-center shrink-0">✓</div>
-                  <span>Sincronização com o painel principal</span>
+                  <span>Acompanhe seu saldo com mais clareza</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="h-6 w-6 rounded-full bg-primary flex items-center justify-center shrink-0">✓</div>
+                  <span>Veja suas movimentações de forma simples e organizada</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="h-6 w-6 rounded-full bg-primary flex items-center justify-center shrink-0">✓</div>
+                  <span>Integração com o painel principal do Premium</span>
                 </li>
               </ul>
             </div>
