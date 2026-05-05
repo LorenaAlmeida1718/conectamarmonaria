@@ -38,34 +38,34 @@
       "imageHint": "presentation slides"
     },
     {
-      "id": "testimonial-1",
+      "id": "testimonial-img-1",
       "description": "Depoimento 1",
       "imageUrl": "https://i.imgur.com/wzFZ9xh.png",
-      "imageHint": "person portrait"
+      "imageHint": "testimonial screenshot"
     },
     {
-      "id": "testimonial-2",
+      "id": "testimonial-img-2",
       "description": "Depoimento 2",
       "imageUrl": "https://i.imgur.com/FLXHuUI.png",
-      "imageHint": "person portrait"
+      "imageHint": "testimonial screenshot"
     },
     {
-      "id": "testimonial-3",
+      "id": "testimonial-img-3",
       "description": "Depoimento 3",
       "imageUrl": "https://i.imgur.com/vBZqkJS.png",
-      "imageHint": "person portrait"
+      "imageHint": "testimonial screenshot"
     },
     {
-      "id": "testimonial-4",
+      "id": "testimonial-img-4",
       "description": "Depoimento 4",
       "imageUrl": "https://i.imgur.com/jEwb0YK.png",
-      "imageHint": "person portrait"
+      "imageHint": "testimonial screenshot"
     },
     {
-      "id": "testimonial-5",
+      "id": "testimonial-img-5",
       "description": "Depoimento 5",
       "imageUrl": "https://i.imgur.com/vQ9Zyfj.png",
-      "imageHint": "person portrait"
+      "imageHint": "testimonial screenshot"
     }
   ]
 }
