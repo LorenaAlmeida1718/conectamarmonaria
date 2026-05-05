@@ -1,3 +1,4 @@
+
 {
   "placeholderImages": [
     {
@@ -37,21 +38,33 @@
       "imageHint": "presentation slides"
     },
     {
-      "id": "avatar-1",
-      "description": "Customer avatar 1",
-      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "id": "testimonial-1",
+      "description": "Depoimento 1",
+      "imageUrl": "https://i.imgur.com/wzFZ9xh.png",
       "imageHint": "person portrait"
     },
     {
-      "id": "avatar-2",
-      "description": "Customer avatar 2",
-      "imageUrl": "https://picsum.photos/seed/user2/100/100",
+      "id": "testimonial-2",
+      "description": "Depoimento 2",
+      "imageUrl": "https://i.imgur.com/FLXHuUI.png",
       "imageHint": "person portrait"
     },
     {
-      "id": "avatar-3",
-      "description": "Customer avatar 3",
-      "imageUrl": "https://picsum.photos/seed/user3/100/100",
+      "id": "testimonial-3",
+      "description": "Depoimento 3",
+      "imageUrl": "https://i.imgur.com/vBZqkJS.png",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-4",
+      "description": "Depoimento 4",
+      "imageUrl": "https://i.imgur.com/jEwb0YK.png",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "testimonial-5",
+      "description": "Depoimento 5",
+      "imageUrl": "https://i.imgur.com/vQ9Zyfj.png",
       "imageHint": "person portrait"
     }
   ]
