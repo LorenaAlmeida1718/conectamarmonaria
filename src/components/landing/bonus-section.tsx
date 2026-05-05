@@ -1,9 +1,12 @@
+
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Smartphone, FileText, Presentation, Award, Star } from 'lucide-react';
 
 export function BonusSection() {
+  const meuFluxoImage = PlaceHolderImages.find(img => img.id === 'meu-fluxo-app');
+  
   const bonuses = [
     {
       id: 'bonus-contracts',
@@ -64,12 +67,15 @@ export function BonusSection() {
             </div>
             <div className="flex-1 flex justify-center">
               <div className="relative w-64 h-[520px] border-[10px] border-zinc-800 rounded-[3rem] overflow-hidden shadow-2xl bg-zinc-900">
-                <iframe 
-                  src="https://www.webmobilefirst.com/pt-BR/screencasts/5s--eihjxwpwps/"
-                  className="w-full h-full border-0"
-                  title="App Demo"
-                  allow="autoplay; fullscreen"
-                />
+                {meuFluxoImage?.imageUrl && (
+                  <Image 
+                    src={meuFluxoImage.imageUrl} 
+                    alt="App Demo"
+                    fill
+                    className="object-cover"
+                    unoptimized
+                  />
+                )}
               </div>
             </div>
           </div>
