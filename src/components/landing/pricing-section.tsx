@@ -297,6 +297,18 @@ export function PricingSection() {
 
           <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
             <CardContent className="p-5">
+              <div className="h-10 w-10 rounded-xl bg-indigo-100 flex items-center justify-center mb-3">
+                <Smartphone className="h-5 w-5 text-indigo-600" />
+              </div>
+              <h4 className="font-bold text-secondary mb-1 text-base">App Meu Fluxo</h4>
+              <p className="text-xs text-slate-600 leading-tight">
+                Acesse seu controle financeiro de onde estiver. O app abre tanto no celular quanto no computador para facilitar sua gestão.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
+            <CardContent className="p-5">
               <div className="h-10 w-10 rounded-xl bg-green-100 flex items-center justify-center mb-3">
                 <HelpCircle className="h-5 w-5 text-green-600" />
               </div>
@@ -307,7 +319,7 @@ export function PricingSection() {
             </CardContent>
           </Card>
 
-          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden md:col-span-2 lg:col-span-1">
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
             <CardContent className="p-5">
               <div className="h-10 w-10 rounded-xl bg-purple-100 flex items-center justify-center mb-3">
                 <ShieldCheck className="h-5 w-5 text-purple-600" />
