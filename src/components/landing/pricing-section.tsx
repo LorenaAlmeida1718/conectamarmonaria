@@ -138,9 +138,9 @@ export function PricingSection() {
               </div>
 
               <Button 
-                className={`w-full h-16 mt-10 text-lg font-bold rounded-2xl transition-transform hover:scale-[1.02] shadow-xl ${
+                className={`w-full h-16 mt-10 text-lg font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl ${
                   plan.highlighted 
-                  ? 'bg-primary hover:bg-primary/90 text-white shadow-primary/20' 
+                  ? 'bg-primary hover:bg-primary/90 text-white shadow-primary/20 animate-pulse-gentle' 
                   : 'bg-secondary hover:bg-secondary/90 text-white'
                 }`}
                 asChild
@@ -188,10 +188,10 @@ export function PricingSection() {
                     <Check className="h-4 w-4 text-primary" /> App Meu Fluxo
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
-                    <Check className="h-4 w-4 text-primary" /> +2mil contratos Word
+                    <Check className="h-4 w-4 text-primary" /> +2mil modelos de Contratos Word
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
-                    <Check className="h-4 w-4 text-primary" /> +500 arquivos PowerPoint
+                    <Check className="h-4 w-4 text-primary" /> +500 arquivos editáveis para PowerPoint
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
                     <Check className="h-4 w-4 text-primary" /> Passo a passo e Suporte
