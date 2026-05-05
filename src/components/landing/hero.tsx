@@ -43,7 +43,7 @@ export function Hero() {
                     src={heroImage.imageUrl} 
                     alt="PlanilhaPro Mockup" 
                     fill
-                    className="object-contain p-1"
+                    className="object-contain p-2"
                     data-ai-hint="business spreadsheet"
                     priority
                     unoptimized={heroImage.imageUrl.includes('imgur')}
@@ -76,7 +76,7 @@ export function Hero() {
             </div>
             <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
               <Monitor className="h-5 w-5 text-primary" />
-              <span>Compatível com Excel e Sheets</span>
+              <span>Compatível com Excel e Google Sheets</span>
             </div>
             <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
               <CreditCard className="h-5 w-5 text-primary" />
