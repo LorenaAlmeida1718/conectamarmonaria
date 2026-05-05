@@ -31,6 +31,7 @@ export function PricingSection() {
         "Pagar pouco e testar com segurança"
       ],
       cta: "QUERO O PLANO BÁSICO!",
+      link: "#",
       highlighted: false
     },
     {
@@ -43,7 +44,7 @@ export function PricingSection() {
         { text: "Planilhas 100% editáveis", included: true },
         { text: "Modelos organizados em pastas", included: true },
         { text: "Finanças, vendas, estoque, clientes e mais", included: true },
-        { text: "Planilhas com dashboards exclusivas", included: true },
+        { text: "Planilhas with dashboards exclusivas", included: true },
         { text: "App Meu Fluxo (Entradas, gastos, retiradas)", included: true },
         { text: "+2mil modelos de Contratos Word", included: true },
         { text: "+2mil arquivos editáveis para PowerPoint", included: true },
@@ -61,6 +62,7 @@ export function PricingSection() {
         "Mais recursos e mais segurança"
       ],
       cta: "QUERO O PLANO PREMIUM!",
+      link: "https://pay.cakto.com.br/py2vga9_874197",
       highlighted: true
     }
   ];
@@ -149,7 +151,7 @@ export function PricingSection() {
                   }`}
                   asChild
                 >
-                  <a href="#">{plan.cta}</a>
+                  <a href={plan.link} target={plan.link.startsWith('http') ? "_blank" : "_self"} rel={plan.link.startsWith('http') ? "noopener noreferrer" : ""}>{plan.cta}</a>
                 </Button>
                 
                 <div className="mt-4 flex flex-col items-center gap-4">
@@ -208,7 +210,7 @@ export function PricingSection() {
                     <Check className="h-4 w-4 text-primary" /> Pack completo (+18 mil)
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
-                    <Check className="h-4 w-4 text-primary" /> Planilhas com dashboards
+                    <Check className="h-4 w-4 text-primary" /> Planilhas with dashboards
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
                     <Check className="h-4 w-4 text-primary" /> App Meu Fluxo
