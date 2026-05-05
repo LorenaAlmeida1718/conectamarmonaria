@@ -3,6 +3,7 @@ import { Hero } from '@/components/landing/hero';
 import { ProblemSolution } from '@/components/landing/problem-solution';
 import { ProductShowcase } from '@/components/landing/product-showcase';
 import { BeforeAfter } from '@/components/landing/before-after';
+import { ForWhom } from '@/components/landing/for-whom';
 import { BonusSection } from '@/components/landing/bonus-section';
 import { Testimonials } from '@/components/landing/testimonials';
 import { PricingSection } from '@/components/landing/pricing-section';
@@ -20,6 +21,7 @@ export default function Home() {
         <ProblemSolution />
         <ProductShowcase />
         <BeforeAfter />
+        <ForWhom />
         <BonusSection />
         <Testimonials />
         <PricingSection />
