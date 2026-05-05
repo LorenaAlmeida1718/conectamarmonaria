@@ -1,3 +1,4 @@
+
 import {
   Accordion,
   AccordionContent,
@@ -18,7 +19,7 @@ export function FAQ() {
     },
     {
       q: "O pagamento é único ou mensalidade?",
-      a: "O pagamento é único! Você paga uma vez e tem acesso conforme o plano escolhido (vitalício no Premium). Sem cobranças recorrentes no seu cartão."
+      a: "O pagamento é único! Você paga uma vez e tem acesso conforme o plano escolhido. Sem cobranças recorrentes no seu cartão."
     },
     {
       q: "As planilhas funcionam no Google Sheets?",
@@ -26,7 +27,7 @@ export function FAQ() {
     },
     {
       q: "E se eu não gostar do produto?",
-      a: "Oferecemos 14 dias de garantia incondicional. Se por qualquer motivo você não ficar satisfeito, basta nos enviar um e-mail e devolvemos 100% do seu dinheiro."
+      a: "Oferecemos garantia incondicional conforme o seu plano (7 dias no Básico ou 14 dias no Premium). Se por qualquer motivo você não ficar satisfeito, basta nos enviar um e-mail e devolvemos 100% do seu dinheiro."
     }
   ];
 
@@ -52,19 +53,19 @@ export function FAQ() {
             ))}
           </Accordion>
 
-          <div className="mt-16 p-8 bg-green-50 border-2 border-dashed border-primary/30 rounded-3xl flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+          <div className="mt-16 p-8 bg-green-50 border-2 border-dashed border-primary/30 rounded-[2.5rem] flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
             <div className="relative">
               <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center font-bold text-2xl relative z-10 shadow-lg">
-                14 DIAS
+                ATÉ 14 DIAS
               </div>
               <div className="absolute inset-0 bg-primary/20 rounded-full animate-ping"></div>
             </div>
             <div>
               <h3 className="text-2xl font-bold text-secondary flex items-center justify-center md:justify-start gap-2">
-                <ShieldCheck className="h-6 w-6 text-primary" /> Garantia de Satisfação Total
+                <ShieldCheck className="h-6 w-6 text-primary" /> Teste com Segurança
               </h3>
-              <p className="text-muted-foreground mt-2">
-                Você tem 14 dias para testar todas as planilhas. Se elas não te ajudarem a organizar sua gestão, nós devolvemos cada centavo sem perguntas.
+              <p className="text-muted-foreground mt-2 leading-relaxed">
+                No Plano Básico você tem 7 dias e no Plano Premium você tem 14 dias de garantia. Você acessa o material, vê por dentro, testa as planilhas e decide com calma.
               </p>
             </div>
           </div>
