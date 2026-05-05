@@ -43,7 +43,7 @@ export function PricingSection() {
         { text: "Finanças, vendas, estoque, clientes e mais", included: true },
         { text: "Planilhas com dashboards exclusivas", included: true },
         { text: "App Meu Fluxo (Entradas, gastos, retiradas)", included: true },
-        { text: "+100 modelos de contratos Word", included: true },
+        { text: "+2mil modelos de Contratos Word", included: true },
         { text: "+500 arquivos editáveis para PowerPoint", included: true },
         { text: "Passo a passo para usar as planilhas", included: true },
         { text: "Suporte incluso", included: true },
@@ -188,7 +188,7 @@ export function PricingSection() {
                     <Check className="h-4 w-4 text-primary" /> App Meu Fluxo
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
-                    <Check className="h-4 w-4 text-primary" /> +100 contratos Word
+                    <Check className="h-4 w-4 text-primary" /> +2mil contratos Word
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
                     <Check className="h-4 w-4 text-primary" /> +500 arquivos PowerPoint
@@ -250,7 +250,7 @@ export function PricingSection() {
               </div>
               <h4 className="font-bold text-secondary mb-2 text-lg">Contratos em Word</h4>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Mais de 100 modelos de contratos prontos para adaptar, economizando tempo na criação de documentos jurídicos.
+                Mais de 2.000 modelos de contratos prontos para adaptar, economizando tempo na criação de documentos jurídicos.
               </p>
             </CardContent>
           </Card>
@@ -303,4 +303,3 @@ export function PricingSection() {
     </section>
   );
 }
-
