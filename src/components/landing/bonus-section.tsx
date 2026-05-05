@@ -11,7 +11,7 @@ export function BonusSection() {
     {
       id: 'bonus-contracts',
       icon: <FileText className="h-10 w-10 text-orange-500" />,
-      title: "50 Modelos de Contratos",
+      title: "+2000 Modelos de Contratos",
       desc: "Modelos editáveis em Word para diversos tipos de serviços e parcerias.",
       value: "R$ 197,00"
     },
