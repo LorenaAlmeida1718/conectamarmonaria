@@ -94,7 +94,7 @@ export function PricingSection() {
             >
               {plan.highlighted && (
                 <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-6 py-2 rounded-full uppercase tracking-widest shadow-lg">
-                  OFERTA MAIS VANTAJOSA
+                  MAIS VENDIDO
                 </div>
               )}
               
