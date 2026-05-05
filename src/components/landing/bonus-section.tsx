@@ -67,12 +67,12 @@ export function BonusSection() {
             </div>
             <div className="flex-1 flex justify-center w-full">
               {meuFluxoImage?.imageUrl && (
-                <div className="relative w-full max-w-[420px] aspect-[9/19] rounded-3xl overflow-hidden shadow-2xl border border-white/10 bg-black">
+                <div className="relative w-full h-[500px] md:h-[700px] rounded-3xl overflow-hidden shadow-2xl border border-white/10 bg-black">
                   <Image 
                     src={meuFluxoImage.imageUrl} 
                     alt="App Demo"
                     fill
-                    className="object-contain"
+                    className="object-cover"
                     unoptimized
                   />
                 </div>
