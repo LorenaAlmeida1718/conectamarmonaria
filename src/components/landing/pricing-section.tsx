@@ -44,7 +44,7 @@ export function PricingSection() {
         { text: "Planilhas com dashboards exclusivas", included: true },
         { text: "App Meu Fluxo (Entradas, gastos, retiradas)", included: true },
         { text: "+2mil modelos de Contratos Word", included: true },
-        { text: "+500 arquivos editáveis para PowerPoint", included: true },
+        { text: "+2mil arquivos editáveis para PowerPoint", included: true },
         { text: "Passo a passo para usar as planilhas", included: true },
         { text: "Suporte incluso", included: true },
         { text: "Acesso imediato", included: true },
@@ -191,7 +191,7 @@ export function PricingSection() {
                     <Check className="h-4 w-4 text-primary" /> +2mil modelos de Contratos Word
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
-                    <Check className="h-4 w-4 text-primary" /> +500 arquivos editáveis para PowerPoint
+                    <Check className="h-4 w-4 text-primary" /> +2mil arquivos editáveis para PowerPoint
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
                     <Check className="h-4 w-4 text-primary" /> Passo a passo e Suporte
@@ -262,7 +262,7 @@ export function PricingSection() {
               </div>
               <h4 className="font-bold text-secondary mb-2 text-lg">Arquivos PowerPoint</h4>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Mais de 500 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
+                Mais de 2.000 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
               </p>
             </CardContent>
           </Card>
