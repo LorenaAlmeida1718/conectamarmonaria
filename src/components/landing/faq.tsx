@@ -10,24 +10,48 @@ import { ShieldCheck } from "lucide-react";
 export function FAQ() {
   const faqs = [
     {
-      q: "Como recebo o acesso ao material?",
-      a: "O acesso é imediato! Assim que o seu pagamento for confirmado, você receberá um e-mail com os links para download e acesso ao dashboard exclusivo."
+      q: "Preciso saber Excel para usar as planilhas?",
+      a: "Não. As planilhas já vêm prontas. Você só precisa abrir, editar os campos necessários e adaptar para sua realidade."
     },
     {
-      q: "Preciso ter conhecimento avançado em Excel?",
-      a: "Não! Todas as planilhas foram desenvolvidas para serem fáceis e intuitivas. Basta preencher as células indicadas e os cálculos/gráficos são gerados automaticamente."
+      q: "Funciona no Google Sheets?",
+      a: "A maioria dos modelos pode ser usada ou adaptada no Excel e Google Sheets. Alguns recursos mais avançados podem funcionar melhor no Excel."
     },
     {
-      q: "O pagamento é único ou mensalidade?",
-      a: "O pagamento é único! Você paga uma vez e tem acesso conforme o plano escolhido. Sem cobranças recorrentes no seu cartão."
+      q: "Funciona no celular?",
+      a: "Algumas planilhas podem ser abertas no celular, mas a melhor experiência geralmente é no computador ou notebook, principalmente para editar com mais conforto."
     },
     {
-      q: "As planilhas funcionam no Google Sheets?",
-      a: "Sim! Elas são compatíveis tanto com o Microsoft Excel quanto com o Google Sheets, mantendo todas as funcionalidades e fórmulas."
+      q: "Recebo o acesso na hora?",
+      a: "Sim. Após a confirmação do pagamento, você recebe as instruções para acessar o material."
     },
     {
-      q: "E se eu não gostar do produto?",
-      a: "Oferecemos garantia incondicional conforme o seu plano (7 dias no Básico ou 14 dias no Premium). Se por qualquer motivo você não ficar satisfeito, basta nos enviar um e-mail e devolvemos 100% do seu dinheiro."
+      q: "O pagamento é único?",
+      a: "Sim. Você paga uma vez. Não é mensalidade."
+    },
+    {
+      q: "Qual a diferença entre o Básico e o Premium?",
+      a: "O Plano Básico inclui o pack seco de planilhas e garantia de 7 dias. O Plano Premium inclui o pack completo, bônus exclusivos e garantia de 14 dias."
+    },
+    {
+      q: "O App Meu Fluxo vem em qual plano?",
+      a: "O Meu Fluxo é bônus exclusivo do Plano Premium."
+    },
+    {
+      q: "Posso usar as planilhas no meu negócio?",
+      a: "Sim. Você pode usar as planilhas para organizar sua rotina, suas finanças ou seu pequeno negócio."
+    },
+    {
+      q: "Posso revender o pack?",
+      a: "Somente se adicionar a Licença Simples de Revenda no checkout. Sem essa licença, o material é apenas para uso próprio."
+    },
+    {
+      q: "A Licença de Revenda inclui a marca e a página de vendas?",
+      a: "Não. A Licença Simples de Revenda permite revender o pack usando sua própria estrutura. Ela não inclui marca, nome original, página de vendas, criativos, funil pronto, suporte, Meu Fluxo ou revenda da própria licença."
+    },
+    {
+      q: "E se eu não gostar?",
+      a: "Você pode solicitar reembolso dentro do prazo de garantia do plano escolhido: 7 dias no Básico e 14 dias no Premium."
     }
   ];
 
@@ -37,7 +61,7 @@ export function FAQ() {
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
-              Dúvidas Frequentes
+              Perguntas Frequentes
             </h2>
             <p className="text-muted-foreground">Tudo o que você precisa saber antes de adquirir o PlanilhaPro Pack.</p>
           </div>
@@ -54,7 +78,7 @@ export function FAQ() {
           </Accordion>
 
           <div className="mt-16 p-8 bg-green-50 border-2 border-dashed border-primary/30 rounded-[2.5rem] flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
-            <div className="relative shrink-0">
+            <div className="relative shrink-0 flex justify-center items-center">
               <div className="w-24 h-24 bg-primary text-white rounded-full flex flex-col items-center justify-center text-center font-bold text-lg leading-tight relative z-10 shadow-lg px-2">
                 <span>ATÉ 14</span>
                 <span>DIAS</span>
