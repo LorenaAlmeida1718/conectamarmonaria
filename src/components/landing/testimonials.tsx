@@ -29,7 +29,7 @@ export function Testimonials() {
             Quem usa, aprova e recomenda
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Mais de 5.000 pessoas já transformaram sua gestão com o PlanilhaPro Pack.
+            Mais de 2.500 pessoas já transformaram sua gestão com o PlanilhaPro Pack.
           </p>
         </div>
 
