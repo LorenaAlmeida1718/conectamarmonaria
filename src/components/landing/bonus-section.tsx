@@ -21,8 +21,6 @@ export function BonusSection() {
     }
   ];
 
-  const appImg = PlaceHolderImages.find(img => img.id === 'meu-fluxo-app');
-
   return (
     <section id="bonus" className="py-24 bg-secondary text-white overflow-hidden">
       <div className="container mx-auto px-4">
@@ -65,16 +63,13 @@ export function BonusSection() {
               </ul>
             </div>
             <div className="flex-1 flex justify-center">
-              <div className="relative w-64 h-[500px] border-[10px] border-zinc-800 rounded-[3rem] overflow-hidden shadow-2xl bg-zinc-900">
-                {appImg?.imageUrl ? (
-                  <Image 
-                    src={appImg.imageUrl} 
-                    alt="App Meu Fluxo" 
-                    fill 
-                    className="object-cover"
-                    data-ai-hint="mobile app interface"
-                  />
-                ) : null}
+              <div className="relative w-64 h-[520px] border-[10px] border-zinc-800 rounded-[3rem] overflow-hidden shadow-2xl bg-zinc-900">
+                <iframe 
+                  src="https://www.webmobilefirst.com/pt-BR/screencasts/5s--eihjxwpwps/"
+                  className="w-full h-full border-0"
+                  title="App Demo"
+                  allow="autoplay; fullscreen"
+                />
               </div>
             </div>
           </div>
