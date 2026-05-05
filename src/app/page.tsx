@@ -2,6 +2,7 @@ import { TopBanner } from '@/components/landing/top-banner';
 import { Hero } from '@/components/landing/hero';
 import { ProblemSolution } from '@/components/landing/problem-solution';
 import { ProductShowcase } from '@/components/landing/product-showcase';
+import { BeforeAfter } from '@/components/landing/before-after';
 import { BonusSection } from '@/components/landing/bonus-section';
 import { Testimonials } from '@/components/landing/testimonials';
 import { PricingSection } from '@/components/landing/pricing-section';
@@ -18,6 +19,7 @@ export default function Home() {
         <Hero />
         <ProblemSolution />
         <ProductShowcase />
+        <BeforeAfter />
         <BonusSection />
         <Testimonials />
         <PricingSection />
