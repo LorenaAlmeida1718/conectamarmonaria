@@ -1,5 +1,5 @@
 
-import { Check, X, ShieldCheck, Zap, Smartphone, Layout, FileText, Presentation, HelpCircle, ArrowRight } from 'lucide-react';
+import { Check, X, ShieldCheck, Zap, Smartphone, Layout, FileText, Presentation, HelpCircle, ArrowRight, Lock, Trophy, Shield } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 
@@ -8,6 +8,7 @@ export function PricingSection() {
     {
       name: "Plano Básico",
       price: "R$ 10",
+      oldPrice: "R$ 27,00",
       description: "Para quem quer começar com o essencial",
       features: [
         { text: "Pack básico de planilhas prontas", included: true },
@@ -29,12 +30,13 @@ export function PricingSection() {
         "Organizar tarefas e controles sem criar do zero",
         "Pagar pouco e testar com segurança"
       ],
-      cta: "Quero começar com o Básico",
+      cta: "QUERO O PLANO BÁSICO!",
       highlighted: false
     },
     {
       name: "Plano Premium",
       price: "R$ 27",
+      oldPrice: "R$ 67,00",
       description: "Mais completo",
       features: [
         { text: "Pack completo com +18 mil planilhas", included: true },
@@ -58,7 +60,7 @@ export function PricingSection() {
         "Receber ferramentas extras além das planilhas",
         "Mais recursos e mais segurança"
       ],
-      cta: "Quero o Plano Premium",
+      cta: "QUERO O PLANO PREMIUM!",
       highlighted: true
     }
   ];
@@ -96,17 +98,18 @@ export function PricingSection() {
                 </div>
               )}
               
-              <div className="mb-8">
-                <h3 className={`text-2xl font-bold mb-2 ${plan.highlighted ? 'text-primary' : 'text-secondary'}`}>{plan.name}</h3>
-                <p className="text-muted-foreground text-sm mb-6">{plan.description}</p>
-                <div className="flex items-baseline gap-1">
-                  <span className="text-4xl font-extrabold text-secondary">{plan.price}</span>
-                  <span className="text-muted-foreground font-medium">/ pagamento único</span>
+              <div className="mb-8 text-center">
+                <h3 className={`text-2xl font-bold mb-4 ${plan.highlighted ? 'text-primary' : 'text-secondary'}`}>{plan.name}</h3>
+                <div className="flex flex-col items-center">
+                  <p className="text-red-600 font-bold line-through text-lg uppercase tracking-tight">DE {plan.oldPrice}</p>
+                  <p className="text-slate-500 font-bold text-sm tracking-wider">POR APENAS</p>
+                  <p className="text-primary text-6xl md:text-7xl font-black mt-1 leading-none">{plan.price}</p>
+                  <p className="text-slate-600 font-bold text-lg mt-2">(Pagamento único)</p>
                 </div>
               </div>
 
               <div className="flex-1 space-y-8">
-                <div>
+                <div className="pt-6 border-t border-slate-100">
                   <h4 className="text-sm font-bold text-secondary uppercase tracking-wider mb-4">O QUE VOCÊ RECEBE:</h4>
                   <ul className="space-y-3">
                     {plan.features.map((feature, idx) => (
@@ -137,16 +140,39 @@ export function PricingSection() {
                 </div>
               </div>
 
-              <Button 
-                className={`w-full h-16 mt-10 text-lg font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl ${
-                  plan.highlighted 
-                  ? 'bg-primary hover:bg-primary/90 text-white shadow-primary/20 animate-pulse-gentle' 
-                  : 'bg-secondary hover:bg-secondary/90 text-white'
-                }`}
-                asChild
-              >
-                <a href="#">{plan.cta} <ArrowRight className="ml-2 h-5 w-5" /></a>
-              </Button>
+              <div className="mt-10">
+                <Button 
+                  className={`w-full h-16 text-xl font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl ${
+                    plan.highlighted 
+                    ? 'bg-primary hover:bg-primary/90 text-white shadow-primary/20 animate-pulse-gentle' 
+                    : 'bg-secondary hover:bg-secondary/90 text-white'
+                  }`}
+                  asChild
+                >
+                  <a href="#">{plan.cta}</a>
+                </Button>
+                
+                <div className="mt-4 flex flex-col items-center gap-4">
+                  <p className="flex items-center gap-1.5 text-xs text-slate-500 font-bold">
+                    <Lock className="h-3 w-3" /> Acesso imediato no e-mail
+                  </p>
+                  
+                  <div className="flex items-center justify-center gap-6 w-full opacity-60">
+                    <div className="flex flex-col items-center gap-1">
+                      <Trophy className="h-4 w-4 text-slate-800" />
+                      <span className="text-[9px] font-black uppercase text-center leading-tight">Satisfação<br/>Garantida</span>
+                    </div>
+                    <div className="flex flex-col items-center gap-1">
+                      <ShieldCheck className="h-4 w-4 text-slate-800" />
+                      <span className="text-[9px] font-black uppercase text-center leading-tight">Compra<br/>Segura</span>
+                    </div>
+                    <div className="flex flex-col items-center gap-1">
+                      <Shield className="h-4 w-4 text-slate-800" />
+                      <span className="text-[9px] font-black uppercase text-center leading-tight">Privacidade<br/>Protegida</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           ))}
         </div>
