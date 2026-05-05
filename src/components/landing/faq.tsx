@@ -54,9 +54,10 @@ export function FAQ() {
           </Accordion>
 
           <div className="mt-16 p-8 bg-green-50 border-2 border-dashed border-primary/30 rounded-[2.5rem] flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
-            <div className="relative">
-              <div className="w-24 h-24 bg-primary text-white rounded-full flex items-center justify-center font-bold text-2xl relative z-10 shadow-lg">
-                ATÉ 14 DIAS
+            <div className="relative shrink-0">
+              <div className="w-24 h-24 bg-primary text-white rounded-full flex flex-col items-center justify-center text-center font-bold text-lg leading-tight relative z-10 shadow-lg px-2">
+                <span>ATÉ 14</span>
+                <span>DIAS</span>
               </div>
               <div className="absolute inset-0 bg-primary/20 rounded-full animate-ping"></div>
             </div>
