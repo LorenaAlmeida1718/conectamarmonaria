@@ -44,7 +44,7 @@ export function PricingSection() {
         { text: "Planilhas 100% editáveis", included: true },
         { text: "Modelos organizados em pastas", included: true },
         { text: "Finanças, vendas, estoque, clientes e mais", included: true },
-        { text: "Planilhas with dashboards exclusivas", included: true },
+        { text: "Planilhas com dashboards exclusivas", included: true },
         { text: "App Meu Fluxo (Entradas, gastos, retiradas)", included: true },
         { text: "+2mil modelos de Contratos Word", included: true },
         { text: "+2mil arquivos editáveis para PowerPoint", included: true },
@@ -75,7 +75,7 @@ export function PricingSection() {
             Escolha como quer acessar o Pack de Planilhas
           </h2>
           <p className="text-lg text-muted-foreground">
-            Você pode começar pelo plano básico, com acesso ao pacote essencial de planilhas, ou escolher o plano premium, que libera o pack completo with ferramentas extras para deixar sua organização mais prática.
+            Você pode começar pelo plano básico, com acesso ao pacote essencial de planilhas, ou escolher o plano premium, que libera o pack completo com ferramentas extras para deixar sua organização mais prática.
           </p>
           <div className="mt-6 inline-flex flex-wrap justify-center gap-4 text-sm font-semibold text-secondary">
             <span className="flex items-center gap-1.5"><ShieldCheck className="h-4 w-4 text-primary" /> Pagamento Único</span>
@@ -210,7 +210,7 @@ export function PricingSection() {
                     <Check className="h-4 w-4 text-primary" /> Pack completo (+18 mil)
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
-                    <Check className="h-4 w-4 text-primary" /> Planilhas with dashboards
+                    <Check className="h-4 w-4 text-primary" /> Planilhas com dashboards
                   </li>
                   <li className="flex items-center gap-2 text-sm text-slate-700 font-bold">
                     <Check className="h-4 w-4 text-primary" /> App Meu Fluxo
@@ -239,7 +239,7 @@ export function PricingSection() {
              <div className="relative z-10 space-y-6">
                 <h3 className="text-2xl md:text-3xl font-bold">O Plano Premium vale muito mais por apenas R$17 a mais</h3>
                 <p className="text-white/80 text-lg leading-relaxed max-w-2xl mx-auto">
-                  Por R$17 a mais, você sai de um pacote básico para uma versão muito mais completa, with planilhas extras, dashboards, arquivos editáveis, contratos, suporte, passo a passo e o app Meu Fluxo.
+                  Por R$17 a mais, você sai de um pacote básico para uma versão muito mais completa, com planilhas extras, dashboards, arquivos editáveis, contratos, suporte, passo a passo e o app Meu Fluxo.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8">
                   <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
@@ -258,63 +258,63 @@ export function PricingSection() {
         </div>
 
         {/* Detailed Premium Features */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-          <Card className="rounded-[2rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
-            <CardContent className="p-8">
-              <div className="h-12 w-12 rounded-xl bg-primary/10 flex items-center justify-center mb-6">
-                <Layout className="h-6 w-6 text-primary" />
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
+            <CardContent className="p-5">
+              <div className="h-10 w-10 rounded-xl bg-primary/10 flex items-center justify-center mb-3">
+                <Layout className="h-5 w-5 text-primary" />
               </div>
-              <h4 className="font-bold text-secondary mb-2 text-lg">Dashboards Profissionais</h4>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                Modelos with dashboards para visualizar informações with gráficos e indicadores sem precisar montar nada manualmente.
+              <h4 className="font-bold text-secondary mb-1 text-base">Dashboards Profissionais</h4>
+              <p className="text-xs text-slate-600 leading-tight">
+                Modelos com dashboards para visualizar informações com gráficos e indicadores sem precisar montar nada manualmente.
               </p>
             </CardContent>
           </Card>
 
-          <Card className="rounded-[2rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
-            <CardContent className="p-8">
-              <div className="h-12 w-12 rounded-xl bg-orange-100 flex items-center justify-center mb-6">
-                <FileText className="h-6 w-6 text-orange-600" />
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
+            <CardContent className="p-5">
+              <div className="h-10 w-10 rounded-xl bg-orange-100 flex items-center justify-center mb-3">
+                <FileText className="h-5 w-5 text-orange-600" />
               </div>
-              <h4 className="font-bold text-secondary mb-2 text-lg">Contratos em Word</h4>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <h4 className="font-bold text-secondary mb-1 text-base">Contratos em Word</h4>
+              <p className="text-xs text-slate-600 leading-tight">
                 Mais de 2.000 modelos de contratos prontos para adaptar, economizando tempo na criação de documentos jurídicos.
               </p>
             </CardContent>
           </Card>
 
-          <Card className="rounded-[2rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
-            <CardContent className="p-8">
-              <div className="h-12 w-12 rounded-xl bg-blue-100 flex items-center justify-center mb-6">
-                <Presentation className="h-6 w-6 text-blue-600" />
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
+            <CardContent className="p-5">
+              <div className="h-10 w-10 rounded-xl bg-blue-100 flex items-center justify-center mb-3">
+                <Presentation className="h-5 w-5 text-blue-600" />
               </div>
-              <h4 className="font-bold text-secondary mb-2 text-lg">Arquivos PowerPoint</h4>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                Mais de 2.000 arquivos editáveis para apresentações, propostas e reuniões with visual profissional.
+              <h4 className="font-bold text-secondary mb-1 text-base">Arquivos PowerPoint</h4>
+              <p className="text-xs text-slate-600 leading-tight">
+                Mais de 2.000 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
               </p>
             </CardContent>
           </Card>
 
-          <Card className="rounded-[2rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
-            <CardContent className="p-8">
-              <div className="h-12 w-12 rounded-xl bg-green-100 flex items-center justify-center mb-6">
-                <HelpCircle className="h-6 w-6 text-green-600" />
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden">
+            <CardContent className="p-5">
+              <div className="h-10 w-10 rounded-xl bg-green-100 flex items-center justify-center mb-3">
+                <HelpCircle className="h-5 w-5 text-green-600" />
               </div>
-              <h4 className="font-bold text-secondary mb-2 text-lg">Passo a Passo e Suporte</h4>
-              <p className="text-sm text-slate-600 leading-relaxed">
+              <h4 className="font-bold text-secondary mb-1 text-base">Passo a Passo e Suporte</h4>
+              <p className="text-xs text-slate-600 leading-tight">
                 Inclui material explicativo e suporte para garantir que você consiga acessar e usar o material sem complicações.
               </p>
             </CardContent>
           </Card>
 
-          <Card className="rounded-[2rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden md:col-span-2 lg:col-span-1">
-            <CardContent className="p-8">
-              <div className="h-12 w-12 rounded-xl bg-purple-100 flex items-center justify-center mb-6">
-                <ShieldCheck className="h-6 w-6 text-purple-600" />
+          <Card className="rounded-[1.5rem] border-slate-200 hover:shadow-lg transition-shadow bg-white overflow-hidden md:col-span-2 lg:col-span-1">
+            <CardContent className="p-5">
+              <div className="h-10 w-10 rounded-xl bg-purple-100 flex items-center justify-center mb-3">
+                <ShieldCheck className="h-5 w-5 text-purple-600" />
               </div>
-              <h4 className="font-bold text-secondary mb-2 text-lg">Teste with Segurança</h4>
-              <p className="text-sm text-slate-600 leading-relaxed">
-                Garantia de 7 dias no Básico e 14 dias no Premium. Teste as planilhas e decida with calma se elas fazem sentido para você.
+              <h4 className="font-bold text-secondary mb-1 text-base">Teste com Segurança</h4>
+              <p className="text-xs text-slate-600 leading-tight">
+                Garantia de 7 dias no Básico e 14 dias no Premium. Teste as planilhas e decida com calma se elas fazem sentido para você.
               </p>
             </CardContent>
           </Card>
