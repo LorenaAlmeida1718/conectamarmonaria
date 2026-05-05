@@ -31,7 +31,7 @@ export function PricingSection() {
         "Pagar pouco e testar com segurança"
       ],
       cta: "QUERO O PLANO BÁSICO!",
-      link: "#",
+      link: "https://pay.cakto.com.br/tosomga_874202",
       highlighted: false
     },
     {
@@ -75,7 +75,7 @@ export function PricingSection() {
             Escolha como quer acessar o Pack de Planilhas
           </h2>
           <p className="text-lg text-muted-foreground">
-            Você pode começar pelo plano básico, com acesso ao pacote essencial de planilhas, ou escolher o plano premium, que libera o pack completo com ferramentas extras para deixar sua organização mais prática.
+            Você pode começar pelo plano básico, com acesso ao pacote essencial de planilhas, ou escolher o plano premium, que libera o pack completo with ferramentas extras para deixar sua organização mais prática.
           </p>
           <div className="mt-6 inline-flex flex-wrap justify-center gap-4 text-sm font-semibold text-secondary">
             <span className="flex items-center gap-1.5"><ShieldCheck className="h-4 w-4 text-primary" /> Pagamento Único</span>
@@ -239,7 +239,7 @@ export function PricingSection() {
              <div className="relative z-10 space-y-6">
                 <h3 className="text-2xl md:text-3xl font-bold">O Plano Premium vale muito mais por apenas R$17 a mais</h3>
                 <p className="text-white/80 text-lg leading-relaxed max-w-2xl mx-auto">
-                  Por R$17 a mais, você sai de um pacote básico para uma versão muito mais completa, com planilhas extras, dashboards, arquivos editáveis, contratos, suporte, passo a passo e o app Meu Fluxo.
+                  Por R$17 a mais, você sai de um pacote básico para uma versão muito mais completa, with planilhas extras, dashboards, arquivos editáveis, contratos, suporte, passo a passo e o app Meu Fluxo.
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8">
                   <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
@@ -266,7 +266,7 @@ export function PricingSection() {
               </div>
               <h4 className="font-bold text-secondary mb-2 text-lg">Dashboards Profissionais</h4>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Modelos com dashboards para visualizar informações com gráficos e indicadores sem precisar montar nada manualmente.
+                Modelos with dashboards para visualizar informações with gráficos e indicadores sem precisar montar nada manualmente.
               </p>
             </CardContent>
           </Card>
@@ -290,7 +290,7 @@ export function PricingSection() {
               </div>
               <h4 className="font-bold text-secondary mb-2 text-lg">Arquivos PowerPoint</h4>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Mais de 2.000 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
+                Mais de 2.000 arquivos editáveis para apresentações, propostas e reuniões with visual profissional.
               </p>
             </CardContent>
           </Card>
@@ -312,9 +312,9 @@ export function PricingSection() {
               <div className="h-12 w-12 rounded-xl bg-purple-100 flex items-center justify-center mb-6">
                 <ShieldCheck className="h-6 w-6 text-purple-600" />
               </div>
-              <h4 className="font-bold text-secondary mb-2 text-lg">Teste com Segurança</h4>
+              <h4 className="font-bold text-secondary mb-2 text-lg">Teste with Segurança</h4>
               <p className="text-sm text-slate-600 leading-relaxed">
-                Garantia de 7 dias no Básico e 14 dias no Premium. Teste as planilhas e decida com calma se elas fazem sentido para você.
+                Garantia de 7 dias no Básico e 14 dias no Premium. Teste as planilhas e decida with calma se elas fazem sentido para você.
               </p>
             </CardContent>
           </Card>
