@@ -41,11 +41,11 @@ export function ForWhom() {
   ];
 
   return (
-    <section className="py-24 bg-slate-50">
+    <section className="py-24 bg-background border-t border-white/5">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
+            <h2 className="text-3xl md:text-4xl font-headline font-bold text-white mb-4">
               Esse pack é para você se…
             </h2>
             <p className="text-lg text-muted-foreground">
@@ -57,12 +57,12 @@ export function ForWhom() {
             {targetProfiles.map((item, i) => (
               <div 
                 key={i} 
-                className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex flex-col gap-4 hover:shadow-md transition-shadow"
+                className="bg-white/5 p-6 rounded-2xl border border-white/10 shadow-sm flex flex-col gap-4 hover:border-primary/30 transition-all"
               >
-                <div className="h-12 w-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
+                <div className="h-12 w-12 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 border border-primary/20">
                   {item.icon}
                 </div>
-                <p className="text-slate-700 font-medium leading-relaxed">
+                <p className="text-white/80 font-medium leading-relaxed">
                   {item.text}
                 </p>
               </div>

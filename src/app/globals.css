@@ -4,24 +4,24 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
-    --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --background: 167 82% 4%;
+    --foreground: 0 0% 98%;
+    --card: 167 82% 6%;
+    --card-foreground: 0 0% 98%;
+    --popover: 167 82% 6%;
+    --popover-foreground: 0 0% 98%;
     --primary: 142 76% 36%;
     --primary-foreground: 355 100% 100%;
     --secondary: 167 82% 13%;
     --secondary-foreground: 355 100% 100%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
+    --muted: 167 30% 12%;
+    --muted-foreground: 167 10% 70%;
     --accent: 142 71% 45%;
-    --accent-foreground: 222 47% 11%;
+    --accent-foreground: 0 0% 98%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 210 40% 98%;
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
+    --border: 167 20% 15%;
+    --input: 167 20% 15%;
     --ring: 142 76% 36%;
     --radius: 0.75rem;
   }
@@ -37,4 +37,13 @@
   h1, h2, h3, h4, h5, h6 {
     @apply font-headline font-bold tracking-tight;
   }
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 2s ease-in-out infinite;
 }

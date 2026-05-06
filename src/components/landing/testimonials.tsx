@@ -1,4 +1,3 @@
-
 'use client';
 
 import * as React from 'react';
@@ -22,10 +21,10 @@ export function Testimonials() {
   ].filter(Boolean);
 
   return (
-    <section id="depoimentos" className="py-24 bg-slate-50 overflow-hidden">
+    <section id="depoimentos" className="py-24 bg-background overflow-hidden border-t border-white/5">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
+          <h2 className="text-3xl md:text-4xl font-headline font-bold text-white mb-4">
             Quem usa, aprova e recomenda
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
@@ -44,7 +43,7 @@ export function Testimonials() {
             <CarouselContent className="-ml-4">
               {testimonialImages.map((img, index) => (
                 <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl shadow-md border border-slate-200 bg-white">
+                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl shadow-md border border-white/10 bg-white/5">
                     {img?.imageUrl && (
                       <Image
                         src={img.imageUrl}
@@ -59,8 +58,8 @@ export function Testimonials() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <CarouselPrevious className="hidden md:flex -left-12 h-12 w-12 border-2" />
-            <CarouselNext className="hidden md:flex -right-12 h-12 w-12 border-2" />
+            <CarouselPrevious className="hidden md:flex -left-12 h-12 w-12 border-2 border-white/10 bg-white/5 text-white hover:bg-primary" />
+            <CarouselNext className="hidden md:flex -right-12 h-12 w-12 border-2 border-white/10 bg-white/5 text-white hover:bg-primary" />
           </Carousel>
         </div>
         

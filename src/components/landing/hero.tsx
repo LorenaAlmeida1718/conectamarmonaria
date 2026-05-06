@@ -8,11 +8,14 @@ export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-bg');
 
   return (
-    <section className="relative pt-8 pb-20 overflow-hidden bg-gradient-to-b from-green-50 to-white">
-      <div className="container mx-auto px-4">
+    <section className="relative pt-8 pb-20 overflow-hidden bg-background">
+      {/* Background Glows */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[600px] bg-primary/10 blur-[120px] rounded-full -z-0"></div>
+      
+      <div className="container mx-auto px-4 relative z-10">
         {/* Centered Logo */}
         <div className="flex justify-center mb-16">
-          <Link href="/" className="text-2xl md:text-3xl font-headline font-bold text-secondary flex items-center gap-2 transition-transform hover:scale-105">
+          <Link href="/" className="text-2xl md:text-3xl font-headline font-bold text-white flex items-center gap-2 transition-transform hover:scale-105">
             <span className="bg-primary text-white p-1.5 md:p-2 rounded-xl shadow-lg shadow-primary/20">PP</span>
             <span>PlanilhaPro</span>
           </Link>
@@ -20,14 +23,14 @@ export function Hero() {
 
         <div className="flex flex-col items-center gap-12 mb-12">
           <div className="max-w-4xl text-center space-y-8">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm font-semibold mx-auto">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-semibold mx-auto border border-primary/20">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
               O Pack de Planilhas Mais Completo do Brasil
             </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-headline font-extrabold text-secondary leading-tight">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-headline font-extrabold text-white leading-tight">
               Pare de criar planilhas do zero e <span className="text-primary">organize tudo em minutos</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
@@ -50,9 +53,6 @@ export function Hero() {
                   />
                 ) : null}
               </div>
-              {/* Subtle decorative elements */}
-              <div className="absolute -top-6 -right-6 w-20 h-20 bg-primary/10 rounded-full blur-2xl"></div>
-              <div className="absolute -bottom-6 -left-6 w-20 h-20 bg-accent/10 rounded-full blur-2xl"></div>
             </div>
           </div>
         </div>
@@ -65,28 +65,28 @@ export function Hero() {
             </a>
           </Button>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl w-full text-sm md:text-base text-secondary font-semibold">
-            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4 max-w-4xl w-full text-sm md:text-base text-white font-semibold">
+            <div className="flex items-center gap-3 bg-white/5 p-4 rounded-2xl shadow-sm border border-white/10">
               <Download className="h-5 w-5 text-primary" />
               <span>Abra, edite e use</span>
             </div>
-            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+            <div className="flex items-center gap-3 bg-white/5 p-4 rounded-2xl shadow-sm border border-white/10">
               <Zap className="h-5 w-5 text-primary" />
               <span>Acesso imediato após a compra</span>
             </div>
-            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+            <div className="flex items-center gap-3 bg-white/5 p-4 rounded-2xl shadow-sm border border-white/10">
               <Monitor className="h-5 w-5 text-primary" />
               <span>Compatível com Excel e Google Sheets</span>
             </div>
-            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+            <div className="flex items-center gap-3 bg-white/5 p-4 rounded-2xl shadow-sm border border-white/10">
               <CreditCard className="h-5 w-5 text-primary" />
               <span>Pagamento único, sem mensalidade</span>
             </div>
-            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+            <div className="flex items-center gap-3 bg-white/5 p-4 rounded-2xl shadow-sm border border-white/10">
               <Smartphone className="h-5 w-5 text-primary" />
               <span>Abre no Computador e Celular</span>
             </div>
-            <div className="flex items-center gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-100">
+            <div className="flex items-center gap-3 bg-white/5 p-4 rounded-2xl shadow-sm border border-white/10">
               <ShieldCheck className="h-5 w-5 text-primary" />
               <span>Garantia de até 14 dias</span>
             </div>

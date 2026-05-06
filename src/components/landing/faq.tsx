@@ -1,4 +1,3 @@
-
 import {
   Accordion,
   AccordionContent,
@@ -56,11 +55,11 @@ export function FAQ() {
   ];
 
   return (
-    <section className="py-24 bg-white">
+    <section className="py-24 bg-background border-t border-white/5">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
+            <h2 className="text-3xl md:text-4xl font-headline font-bold text-white mb-4">
               Perguntas Frequentes
             </h2>
             <p className="text-muted-foreground">Tudo o que você precisa saber antes de adquirir o PlanilhaPro Pack.</p>
@@ -68,8 +67,8 @@ export function FAQ() {
 
           <Accordion type="single" collapsible className="w-full space-y-4">
             {faqs.map((faq, i) => (
-              <AccordionItem key={i} value={`item-${i}`} className="border rounded-xl px-4 bg-slate-50 border-slate-200">
-                <AccordionTrigger className="text-left font-bold text-secondary hover:no-underline">{faq.q}</AccordionTrigger>
+              <AccordionItem key={i} value={`item-${i}`} className="border border-white/10 rounded-xl px-4 bg-white/5">
+                <AccordionTrigger className="text-left font-bold text-white hover:no-underline">{faq.q}</AccordionTrigger>
                 <AccordionContent className="text-muted-foreground leading-relaxed">
                   {faq.a}
                 </AccordionContent>
@@ -77,7 +76,7 @@ export function FAQ() {
             ))}
           </Accordion>
 
-          <div className="mt-16 p-8 bg-green-50 border-2 border-dashed border-primary/30 rounded-[2.5rem] flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+          <div className="mt-16 p-8 bg-primary/5 border-2 border-dashed border-primary/30 rounded-[2.5rem] flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
             <div className="relative shrink-0 flex justify-center items-center">
               <div className="w-24 h-24 bg-primary text-white rounded-full flex flex-col items-center justify-center text-center font-bold text-lg leading-tight relative z-10 shadow-lg px-2">
                 <span>ATÉ 14</span>
@@ -86,7 +85,7 @@ export function FAQ() {
               <div className="absolute inset-0 bg-primary/20 rounded-full animate-ping"></div>
             </div>
             <div>
-              <h3 className="text-2xl font-bold text-secondary flex items-center justify-center md:justify-start gap-2">
+              <h3 className="text-2xl font-bold text-white flex items-center justify-center md:justify-start gap-2">
                 <ShieldCheck className="h-6 w-6 text-primary" /> Teste com Segurança
               </h3>
               <p className="text-muted-foreground mt-2 leading-relaxed">

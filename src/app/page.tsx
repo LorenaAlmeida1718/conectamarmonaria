@@ -15,7 +15,7 @@ import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col font-body bg-white">
+    <div className="min-h-screen flex flex-col font-body bg-background text-foreground">
       <TopBanner />
       <main className="flex-grow">
         <Hero />

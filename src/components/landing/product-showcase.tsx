@@ -67,10 +67,10 @@ export function ProductShowcase() {
   ];
 
   return (
-    <section id="categorias" className="py-24 bg-slate-50">
+    <section id="categorias" className="py-24 bg-background border-t border-white/5">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-headline font-bold text-secondary mb-4">
+          <h2 className="text-3xl md:text-4xl font-headline font-bold text-white mb-4">
             Veja alguns tipos de planilhas que você pode receber
           </h2>
           <p className="text-lg text-muted-foreground">
@@ -80,20 +80,20 @@ export function ProductShowcase() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {categories.map((cat, i) => (
-            <Card key={i} className="border-none shadow-md hover:shadow-lg transition-shadow bg-white rounded-2xl overflow-hidden group">
+            <Card key={i} className="border border-white/10 shadow-md hover:shadow-primary/5 hover:border-primary/30 transition-all bg-white/5 rounded-2xl overflow-hidden group">
               <CardContent className="p-8">
                 <div className="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
                   {cat.icon}
                 </div>
-                <h3 className="text-xl font-bold text-secondary mb-3">{cat.title}</h3>
-                <p className="text-slate-600 text-sm leading-relaxed">{cat.desc}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{cat.title}</h3>
+                <p className="text-muted-foreground text-sm leading-relaxed">{cat.desc}</p>
               </CardContent>
             </Card>
           ))}
         </div>
 
         <div className="mt-16 text-center">
-          <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-secondary text-white font-semibold text-sm">
+          <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-secondary text-white font-semibold text-sm border border-white/10">
             <Plus className="h-4 w-4" /> +18MIL
           </div>
         </div>
