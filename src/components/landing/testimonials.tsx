@@ -20,6 +20,7 @@ export function Testimonials() {
     PlaceHolderImages.find(img => img.id === 'testimonial-img-4'),
     PlaceHolderImages.find(img => img.id === 'testimonial-img-5'),
     PlaceHolderImages.find(img => img.id === 'testimonial-img-6'),
+    PlaceHolderImages.find(img => img.id === 'testimonial-img-7'),
   ].filter(Boolean);
 
   return (
