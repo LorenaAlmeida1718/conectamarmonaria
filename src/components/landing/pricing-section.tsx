@@ -1,3 +1,4 @@
+
 import { Check, X, ShieldCheck, Zap, Smartphone, Layout, FileText, Presentation, HelpCircle, ArrowRight, Lock, Trophy, Shield } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
@@ -67,83 +68,83 @@ export function PricingSection() {
   ];
 
   return (
-    <section id="precos" className="py-24 bg-background overflow-hidden border-t border-white/5">
+    <section id="precos" className="py-16 md:py-24 bg-background overflow-hidden border-t border-white/5">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-5xl font-headline font-bold text-white mb-6">
+        <div className="text-center mb-12 md:mb-16 max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-5xl font-headline font-bold text-white mb-6">
             Escolha como quer acessar o Pack de Planilhas
           </h2>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-sm md:text-lg text-muted-foreground">
             Você pode começar pelo plano básico, com acesso ao pacote essencial de planilhas, ou escolher o plano premium, que libera o pack completo.
           </p>
-          <div className="mt-6 inline-flex flex-wrap justify-center gap-4 text-sm font-semibold text-white/70">
+          <div className="mt-6 flex flex-wrap justify-center gap-3 text-xs md:text-sm font-semibold text-white/70">
             <span className="flex items-center gap-1.5"><ShieldCheck className="h-4 w-4 text-primary" /> Pagamento Único</span>
             <span className="flex items-center gap-1.5"><Zap className="h-4 w-4 text-primary" /> Acesso Imediato</span>
             <span className="flex items-center gap-1.5"><ShieldCheck className="h-4 w-4 text-primary" /> Garantia Incondicional</span>
           </div>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto mb-24">
+        <div className="grid lg:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto mb-16 md:mb-24 px-2 sm:px-0">
           {plans.map((plan, i) => (
             <div 
               key={i} 
-              className={`relative rounded-[2.5rem] p-8 md:p-10 flex flex-col transition-all duration-300 ${
+              className={`relative rounded-[2rem] md:rounded-[2.5rem] p-6 md:p-10 flex flex-col transition-all duration-300 ${
                 plan.highlighted 
-                ? 'bg-secondary border-4 border-primary shadow-2xl scale-105 z-10' 
-                : 'bg-white/5 border border-white/10 shadow-lg mt-8 lg:mt-0'
+                ? 'bg-secondary border-4 border-primary shadow-2xl scale-100 lg:scale-105 z-10' 
+                : 'bg-white/5 border border-white/10 shadow-lg mt-4 lg:mt-0'
               }`}
             >
               {plan.highlighted && (
-                <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-6 py-2 rounded-full uppercase tracking-widest shadow-lg">
+                <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-primary text-white text-[10px] md:text-xs font-bold px-6 py-2 rounded-full uppercase tracking-widest shadow-lg">
                   MAIS VENDIDO
                 </div>
               )}
               
-              <div className="mb-8 text-center">
-                <h3 className={`text-2xl font-bold mb-4 ${plan.highlighted ? 'text-primary' : 'text-white'}`}>{plan.name}</h3>
+              <div className="mb-6 md:mb-8 text-center">
+                <h3 className={`text-xl md:text-2xl font-bold mb-4 ${plan.highlighted ? 'text-primary' : 'text-white'}`}>{plan.name}</h3>
                 <div className="flex flex-col items-center">
-                  <p className="text-red-500 font-bold line-through text-lg uppercase tracking-tight">DE {plan.oldPrice}</p>
-                  <p className="text-white/50 font-bold text-sm tracking-wider">POR APENAS</p>
-                  <p className="text-primary text-6xl md:text-7xl font-black mt-1 leading-none">{plan.price}</p>
-                  <p className="text-white/60 font-bold text-lg mt-2">(Pagamento único)</p>
+                  <p className="text-red-500 font-bold line-through text-base md:text-lg uppercase tracking-tight">DE {plan.oldPrice}</p>
+                  <p className="text-white/50 font-bold text-xs md:text-sm tracking-wider">POR APENAS</p>
+                  <p className="text-primary text-5xl md:text-7xl font-black mt-1 leading-none">{plan.price}</p>
+                  <p className="text-white/60 font-bold text-base md:text-lg mt-2">(Pagamento único)</p>
                 </div>
               </div>
 
-              <div className="flex-1 space-y-8">
+              <div className="flex-1 space-y-6 md:space-y-8">
                 <div className="pt-6 border-t border-white/10">
-                  <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">O QUE VOCÊ RECEBE:</h4>
+                  <h4 className="text-xs font-bold text-white uppercase tracking-wider mb-4">O QUE VOCÊ RECEBE:</h4>
                   <ul className="space-y-3">
                     {plan.features.map((feature, idx) => (
                       <li key={idx} className="flex items-start gap-3">
                         <Check className="h-5 w-5 text-primary shrink-0 mt-0.5" />
-                        <span className="text-sm text-white/80 font-medium">{feature.text}</span>
+                        <span className="text-xs md:text-sm text-white/80 font-medium">{feature.text}</span>
                       </li>
                     ))}
                     {plan.notIncluded?.map((feature, idx) => (
                       <li key={idx} className="flex items-start gap-3 opacity-20">
                         <X className="h-5 w-5 text-red-500 shrink-0 mt-0.5" />
-                        <span className="text-sm text-white/50 line-through">{feature.text}</span>
+                        <span className="text-xs md:text-sm text-white/50 line-through">{feature.text}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
                 <div className="pt-6 border-t border-white/10">
-                  <h4 className="text-sm font-bold text-white uppercase tracking-wider mb-4">INDICADO PARA QUEM QUER:</h4>
+                  <h4 className="text-xs font-bold text-white uppercase tracking-wider mb-4">INDICADO PARA QUEM QUER:</h4>
                   <ul className="space-y-3">
                     {plan.target.map((item, idx) => (
                       <li key={idx} className="flex items-start gap-2">
                         <div className="h-1.5 w-1.5 rounded-full bg-primary mt-2 shrink-0"></div>
-                        <span className="text-sm text-white/60">{item}</span>
+                        <span className="text-xs md:text-sm text-white/60">{item}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
               </div>
 
-              <div className="mt-10">
+              <div className="mt-8 md:mt-10">
                 <Button 
-                  className={`w-full h-16 text-xl font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl ${
+                  className={`w-full h-14 md:h-16 text-lg md:text-xl font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl whitespace-normal py-4 leading-tight ${
                     plan.highlighted 
                     ? 'bg-primary hover:bg-primary/90 text-white shadow-primary/20 animate-pulse-gentle' 
                     : 'bg-white/10 hover:bg-white/20 text-white'
@@ -154,22 +155,22 @@ export function PricingSection() {
                 </Button>
                 
                 <div className="mt-4 flex flex-col items-center gap-4">
-                  <p className="flex items-center gap-1.5 text-xs text-white/40 font-bold">
+                  <p className="flex items-center gap-1.5 text-[10px] md:text-xs text-white/40 font-bold">
                     <Lock className="h-3 w-3" /> Acesso imediato no e-mail
                   </p>
                   
-                  <div className="flex items-center justify-center gap-6 w-full opacity-40">
+                  <div className="flex items-center justify-center gap-4 md:gap-6 w-full opacity-40">
                     <div className="flex flex-col items-center gap-1">
-                      <Trophy className="h-4 w-4 text-white" />
-                      <span className="text-[9px] font-black uppercase text-center leading-tight">Satisfação<br/>Garantida</span>
+                      <Trophy className="h-3 md:h-4 w-3 md:w-4 text-white" />
+                      <span className="text-[8px] md:text-[9px] font-black uppercase text-center leading-tight">Satisfação<br/>Garantida</span>
                     </div>
                     <div className="flex flex-col items-center gap-1">
-                      <ShieldCheck className="h-4 w-4 text-white" />
-                      <span className="text-[9px] font-black uppercase text-center leading-tight">Compra<br/>Segura</span>
+                      <ShieldCheck className="h-3 md:h-4 w-3 md:w-4 text-white" />
+                      <span className="text-[8px] md:text-[9px] font-black uppercase text-center leading-tight">Compra<br/>Segura</span>
                     </div>
                     <div className="flex flex-col items-center gap-1">
-                      <Shield className="h-4 w-4 text-white" />
-                      <span className="text-[9px] font-black uppercase text-center leading-tight">Privacidade<br/>Protegida</span>
+                      <Shield className="h-3 md:h-4 w-3 md:w-4 text-white" />
+                      <span className="text-[8px] md:text-[9px] font-black uppercase text-center leading-tight">Privacidade<br/>Protegida</span>
                     </div>
                   </div>
                 </div>
@@ -179,51 +180,51 @@ export function PricingSection() {
         </div>
 
         {/* Comparison Section */}
-        <div className="max-w-4xl mx-auto mb-24">
-          <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold text-white">Compare os planos</h3>
+        <div className="max-w-4xl mx-auto mb-16 md:mb-24 px-2">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl md:text-3xl font-bold text-white">Compare os planos</h3>
           </div>
-          <div className="bg-white/5 rounded-[2rem] border border-white/10 shadow-xl overflow-hidden">
-            <div className="grid grid-cols-2">
-              <div className="p-8 border-r border-white/10 bg-white/[0.02]">
-                <h4 className="text-xl font-bold text-white mb-4">Plano Básico — R$10</h4>
+          <div className="bg-white/5 rounded-[1.5rem] md:rounded-[2rem] border border-white/10 shadow-xl overflow-hidden">
+            <div className="grid grid-cols-1 md:grid-cols-2">
+              <div className="p-6 md:p-8 border-b md:border-b-0 md:border-r border-white/10 bg-white/[0.02]">
+                <h4 className="text-lg md:text-xl font-bold text-white mb-4">Plano Básico — R$10</h4>
                 <ul className="space-y-3">
-                  <li className="flex items-center gap-2 text-sm text-white/60 font-medium">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white/60 font-medium">
                     <Check className="h-4 w-4 text-primary" /> Inclui o pack básico
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white/60 font-medium">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white/60 font-medium">
                     <Check className="h-4 w-4 text-primary" /> Planilhas editáveis
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white/60 font-medium">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white/60 font-medium">
                     <Check className="h-4 w-4 text-primary" /> Acesso imediato
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white/60 font-medium">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white/60 font-medium">
                     <Check className="h-4 w-4 text-primary" /> Garantia de 7 dias
                   </li>
                 </ul>
               </div>
-              <div className="p-8 bg-primary/5">
-                <h4 className="text-xl font-bold text-primary mb-4">Plano Premium — R$27</h4>
+              <div className="p-6 md:p-8 bg-primary/5">
+                <h4 className="text-lg md:text-xl font-bold text-primary mb-4">Plano Premium — R$27</h4>
                 <ul className="space-y-3">
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> Pack completo (+18 mil)
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> Planilhas com dashboards
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> App Meu Fluxo
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> +2mil modelos de Contratos
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> +300 PPTs editáveis
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> Suporte e Passo a Passo
                   </li>
-                  <li className="flex items-center gap-2 text-sm text-white font-bold">
+                  <li className="flex items-center gap-2 text-xs md:text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> Garantia de 14 dias
                   </li>
                 </ul>
@@ -233,78 +234,27 @@ export function PricingSection() {
         </div>
 
         {/* Detailed Premium Features */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
-          <Card className="rounded-[1.5rem] border-white/10 hover:border-primary/30 transition-all bg-white/5 overflow-hidden">
-            <CardContent className="p-5">
-              <div className="h-10 w-10 rounded-xl bg-primary/10 flex items-center justify-center mb-3">
-                <Layout className="h-5 w-5 text-primary" />
-              </div>
-              <h4 className="font-bold text-white mb-1 text-base">Dashboards Profissionais</h4>
-              <p className="text-xs text-muted-foreground leading-tight">
-                Modelos com dashboards para visualizar informações com gráficos e indicadores sem precisar montar nada manualmente.
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="rounded-[1.5rem] border-white/10 hover:border-orange-500/30 transition-all bg-white/5 overflow-hidden">
-            <CardContent className="p-5">
-              <div className="h-10 w-10 rounded-xl bg-orange-500/10 flex items-center justify-center mb-3">
-                <FileText className="h-5 w-5 text-orange-500" />
-              </div>
-              <h4 className="font-bold text-white mb-1 text-base">Contratos em Word</h4>
-              <p className="text-xs text-muted-foreground leading-tight">
-                Mais de 2.000 modelos de contratos prontos para adaptar, economizando tempo na criação de documentos jurídicos.
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="rounded-[1.5rem] border-white/10 hover:border-blue-500/30 transition-all bg-white/5 overflow-hidden">
-            <CardContent className="p-5">
-              <div className="h-10 w-10 rounded-xl bg-blue-500/10 flex items-center justify-center mb-3">
-                <Presentation className="h-5 w-5 text-blue-500" />
-              </div>
-              <h4 className="font-bold text-white mb-1 text-base">Arquivos PowerPoint</h4>
-              <p className="text-xs text-muted-foreground leading-tight">
-                Mais de 300 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="rounded-[1.5rem] border-white/10 hover:border-indigo-500/30 transition-all bg-white/5 overflow-hidden">
-            <CardContent className="p-5">
-              <div className="h-10 w-10 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-3">
-                <Smartphone className="h-5 w-5 text-indigo-500" />
-              </div>
-              <h4 className="font-bold text-white mb-1 text-base">App Meu Fluxo</h4>
-              <p className="text-xs text-muted-foreground leading-tight">
-                Acesse seu controle financeiro de onde estiver. O app abre tanto no celular quanto no computador para facilitar sua gestão.
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="rounded-[1.5rem] border-white/10 hover:border-green-500/30 transition-all bg-white/5 overflow-hidden">
-            <CardContent className="p-5">
-              <div className="h-10 w-10 rounded-xl bg-green-500/10 flex items-center justify-center mb-3">
-                <HelpCircle className="h-5 w-5 text-green-500" />
-              </div>
-              <h4 className="font-bold text-white mb-1 text-base">Passo a Passo e Suporte</h4>
-              <p className="text-xs text-muted-foreground leading-tight">
-                Inclui material explicativo e suporte para garantir que você consiga acessar e usar o material sem complicações.
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="rounded-[1.5rem] border-white/10 hover:border-primary/30 transition-all bg-white/5 overflow-hidden">
-            <CardContent className="p-5">
-              <div className="h-10 w-10 rounded-xl bg-primary/10 flex items-center justify-center mb-3">
-                <ShieldCheck className="h-5 w-5 text-primary" />
-              </div>
-              <h4 className="font-bold text-white mb-1 text-base">Teste com Segurança</h4>
-              <p className="text-xs text-muted-foreground leading-tight">
-                Garantia de 7 dias no Básico e 14 dias no Premium. Teste as planilhas e decida com calma se elas fazem sentido para você.
-              </p>
-            </CardContent>
-          </Card>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+          {[
+            { icon: <Layout className="h-5 w-5 text-primary" />, title: "Dashboards Profissionais", desc: "Modelos com dashboards para visualizar informações com gráficos e indicadores sem precisar montar nada manualmente.", color: "primary" },
+            { icon: <FileText className="h-5 w-5 text-orange-500" />, title: "Contratos em Word", desc: "Mais de 2.000 modelos de contratos prontos para adaptar, economizando tempo na criação de documentos jurídicos.", color: "orange-500" },
+            { icon: <Presentation className="h-5 w-5 text-blue-500" />, title: "Arquivos PowerPoint", desc: "Mais de 300 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.", color: "blue-500" },
+            { icon: <Smartphone className="h-5 w-5 text-indigo-500" />, title: "App Meu Fluxo", desc: "Acesse seu controle financeiro de onde estiver. O app abre tanto no celular quanto no computador para facilitar sua gestão.", color: "indigo-500" },
+            { icon: <HelpCircle className="h-5 w-5 text-green-500" />, title: "Passo a Passo e Suporte", desc: "Inclui material explicativo e suporte para garantir que você consiga acessar e usar o material sem complicações.", color: "green-500" },
+            { icon: <ShieldCheck className="h-5 w-5 text-primary" />, title: "Teste com Segurança", desc: "Garantia de 7 dias no Básico e 14 dias no Premium. Teste as planilhas e decida com calma se elas fazem sentido para você.", color: "primary" },
+          ].map((item, i) => (
+            <Card key={i} className="rounded-[1.2rem] md:rounded-[1.5rem] border-white/10 hover:border-primary/30 transition-all bg-white/5 overflow-hidden">
+              <CardContent className="p-5">
+                <div className={`h-10 w-10 rounded-xl bg-${item.color}/10 flex items-center justify-center mb-3`}>
+                  {item.icon}
+                </div>
+                <h4 className="font-bold text-white mb-1 text-sm md:text-base">{item.title}</h4>
+                <p className="text-[11px] md:text-xs text-muted-foreground leading-tight">
+                  {item.desc}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
         </div>
       </div>
     </section>
