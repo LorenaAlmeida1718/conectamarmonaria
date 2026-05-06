@@ -19,7 +19,7 @@ export function PricingSection() {
       notIncluded: [
         { text: "App Meu Fluxo" },
         { text: "Modelos de contratos em Word" },
-        { text: "Arquivos editáveis para PowerPoint" },
+        { text: "Arquivos para PowerPoint" },
         { text: "Planilhas com dashboards exclusivas" },
         { text: "Garantia estendida de 14 dias" },
       ],
@@ -46,7 +46,7 @@ export function PricingSection() {
         { text: "Planilhas com dashboards exclusivas", included: true },
         { text: "App Meu Fluxo (Entradas, gastos, retiradas)", included: true },
         { text: "+2mil modelos de Contratos Word", included: true },
-        { text: "+2mil arquivos editáveis para PowerPoint", included: true },
+        { text: "+300 arquivos para PowerPoint", included: true },
         { text: "Passo a passo para usar as planilhas", included: true },
         { text: "Suporte incluso", included: true },
         { text: "Acesso imediato", included: true },
@@ -218,7 +218,7 @@ export function PricingSection() {
                     <Check className="h-4 w-4 text-primary" /> +2mil modelos de Contratos
                   </li>
                   <li className="flex items-center gap-2 text-sm text-white font-bold">
-                    <Check className="h-4 w-4 text-primary" /> +2mil PPTs editáveis
+                    <Check className="h-4 w-4 text-primary" /> +300 PPTs editáveis
                   </li>
                   <li className="flex items-center gap-2 text-sm text-white font-bold">
                     <Check className="h-4 w-4 text-primary" /> Suporte e Passo a Passo
@@ -265,7 +265,7 @@ export function PricingSection() {
               </div>
               <h4 className="font-bold text-white mb-1 text-base">Arquivos PowerPoint</h4>
               <p className="text-xs text-muted-foreground leading-tight">
-                Mais de 2.000 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
+                Mais de 300 arquivos editáveis para apresentações, propostas e reuniões com visual profissional.
               </p>
             </CardContent>
           </Card>

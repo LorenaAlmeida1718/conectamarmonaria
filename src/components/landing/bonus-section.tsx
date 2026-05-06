@@ -1,4 +1,3 @@
-
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -19,7 +18,7 @@ export function BonusSection() {
       id: 'bonus-ppt',
       icon: <Presentation className="h-10 w-10 text-blue-500" />,
       title: "Templates de PowerPoint",
-      desc: "Apresentações profissionais prontas para impressionar clientes e investidores.",
+      desc: "+300 apresentações profissionais prontas para impressionar clientes e investidores.",
       value: "R$ 147,00"
     }
   ];
