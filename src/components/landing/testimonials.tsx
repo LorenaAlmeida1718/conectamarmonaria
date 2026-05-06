@@ -14,8 +14,14 @@ import {
 } from '@/components/ui/carousel';
 
 export function Testimonials() {
-  const plugin = React.useRef(
-    Autoplay({ delay: 3000, stopOnInteraction: true })
+  // Inicialização estável do plugin de autoplay
+  const autoplayPlugin = React.useMemo(
+    () => Autoplay({ 
+      delay: 3000, 
+      stopOnInteraction: false, 
+      stopOnMouseEnter: true 
+    }),
+    []
   );
 
   const testimonialImages = [
@@ -42,14 +48,12 @@ export function Testimonials() {
 
         <div className="max-w-4xl mx-auto relative px-4 md:px-12">
           <Carousel
-            plugins={[plugin.current]}
+            plugins={[autoplayPlugin]}
             opts={{
               align: 'start',
               loop: true,
             }}
             className="w-full"
-            onMouseEnter={plugin.current.stop}
-            onMouseLeave={plugin.current.reset}
           >
             <CarouselContent className="-ml-4">
               {testimonialImages.map((img, index) => (
