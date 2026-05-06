@@ -11,7 +11,6 @@ import { PricingSection } from '@/components/landing/pricing-section';
 import { FAQ } from '@/components/landing/faq';
 import { FinalCTA } from '@/components/landing/final-cta';
 import { Footer } from '@/components/landing/footer';
-import { FloatingCTA } from '@/components/landing/floating-cta';
 import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
@@ -32,7 +31,6 @@ export default function Home() {
         <FinalCTA />
       </main>
       <Footer />
-      <FloatingCTA />
       <Toaster />
     </div>
   );
