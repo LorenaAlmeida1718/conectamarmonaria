@@ -1,3 +1,4 @@
+
 'use client';
 
 import * as React from 'react';
@@ -18,6 +19,7 @@ export function Testimonials() {
     PlaceHolderImages.find(img => img.id === 'testimonial-img-3'),
     PlaceHolderImages.find(img => img.id === 'testimonial-img-4'),
     PlaceHolderImages.find(img => img.id === 'testimonial-img-5'),
+    PlaceHolderImages.find(img => img.id === 'testimonial-img-6'),
   ].filter(Boolean);
 
   return (

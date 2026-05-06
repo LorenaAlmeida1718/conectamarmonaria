@@ -66,6 +66,12 @@
       "description": "Depoimento 5",
       "imageUrl": "https://i.imgur.com/vQ9Zyfj.png",
       "imageHint": "testimonial screenshot"
+    },
+    {
+      "id": "testimonial-img-6",
+      "description": "Depoimento 6",
+      "imageUrl": "https://i.imgur.com/7BqzyMW.png",
+      "imageHint": "testimonial screenshot"
     }
   ]
 }
