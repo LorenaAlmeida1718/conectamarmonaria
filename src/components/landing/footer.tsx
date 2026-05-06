@@ -16,7 +16,7 @@ export function Footer() {
           </div>
         </div>
         <div className="text-center pt-8 border-t border-white/10 text-xs">
-          <p>© 2024 PlanilhaPro Pack - Todos os direitos reservados.</p>
+          <p>© 2026 PlanilhaPro Pack - Todos os direitos reservados.</p>
           <p className="mt-2">CNPJ: 46.666.453/0001-52 | Suporte: contato.digitallhero@gmail.com</p>
           <p className="mt-4 max-w-2xl mx-auto opacity-40">
             Aviso: Os resultados podem variar de pessoa para pessoa. O uso das planilhas não garante sucesso financeiro automático sem a devida execução e gestão.
