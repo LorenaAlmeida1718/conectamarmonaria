@@ -11,7 +11,7 @@ export function Footer() {
           </Link>
           <div className="flex gap-8 text-sm">
             <a href="https://www.cakto.com.br/compradores" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Termos de Uso</a>
-            <Link href="#" className="hover:text-white transition-colors">Políticas de Privacidade</Link>
+            <a href="https://www.cakto.com.br/politica-de-privacidade" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Políticas de Privacidade</a>
             <Link href="#" className="hover:text-white transition-colors">Contato</Link>
           </div>
         </div>
