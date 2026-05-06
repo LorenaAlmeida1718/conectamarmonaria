@@ -105,7 +105,7 @@ export function PricingSection() {
                 <div className="flex flex-col items-center">
                   <p className="text-red-500 font-bold line-through text-base md:text-lg uppercase tracking-tight">DE {plan.oldPrice}</p>
                   <p className="text-white/50 font-bold text-xs md:text-sm tracking-wider">POR APENAS</p>
-                  <p className="text-primary text-5xl md:text-7xl font-black mt-1 leading-none">{plan.price}</p>
+                  <p className="text-primary text-4xl sm:text-5xl md:text-7xl font-black mt-1 leading-none">{plan.price}</p>
                   <p className="text-white/60 font-bold text-base md:text-lg mt-2">(Pagamento único)</p>
                 </div>
               </div>
@@ -144,7 +144,7 @@ export function PricingSection() {
 
               <div className="mt-8 md:mt-10">
                 <Button 
-                  className={`w-full h-14 md:h-16 text-lg md:text-xl font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl whitespace-normal py-4 leading-tight ${
+                  className={`w-full min-h-[3.5rem] md:h-16 text-lg md:text-xl font-bold rounded-2xl transition-all hover:scale-[1.02] shadow-xl whitespace-normal py-4 leading-tight ${
                     plan.highlighted 
                     ? 'bg-primary hover:bg-primary/90 text-white shadow-primary/20 animate-pulse-gentle' 
                     : 'bg-white/10 hover:bg-white/20 text-white'

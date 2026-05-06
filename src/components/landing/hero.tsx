@@ -51,7 +51,7 @@ export function Hero() {
 
         {/* Action Button and Bullets below content */}
         <div className="flex flex-col items-center gap-10 mt-8">
-          <Button size="lg" className="w-full sm:w-auto text-base md:text-xl h-14 md:h-20 px-6 md:px-20 bg-primary hover:bg-primary/90 shadow-2xl shadow-primary/30 transition-all hover:scale-105 font-bold uppercase tracking-tight rounded-2xl whitespace-normal text-center py-4" asChild>
+          <Button size="lg" className="w-full sm:w-auto text-base md:text-xl min-h-[3.5rem] md:h-20 px-6 md:px-20 bg-primary hover:bg-primary/90 shadow-2xl shadow-primary/30 transition-all hover:scale-105 font-bold uppercase tracking-tight rounded-2xl whitespace-normal text-center py-4" asChild>
             <a href="#precos">
               Quero baixar o pack agora <ArrowRight className="ml-2 h-6 w-6 shrink-0" />
             </a>

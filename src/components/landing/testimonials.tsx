@@ -32,7 +32,7 @@ export function Testimonials() {
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto relative px-12">
+        <div className="max-w-4xl mx-auto relative px-4 md:px-12">
           <Carousel
             opts={{
               align: "start",
@@ -42,7 +42,7 @@ export function Testimonials() {
           >
             <CarouselContent className="-ml-4">
               {testimonialImages.map((img, index) => (
-                <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
+                <CarouselItem key={index} className="pl-4 basis-[85%] sm:basis-1/2 lg:basis-1/3">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl shadow-md border border-white/10 bg-white/5">
                     {img?.imageUrl && (
                       <Image
