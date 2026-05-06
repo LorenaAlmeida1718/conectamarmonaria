@@ -9,7 +9,9 @@ import {
   TrendingUp, 
   Users, 
   FileText, 
-  Plus 
+  Plus,
+  Sparkles,
+  Layers
 } from 'lucide-react';
 
 export function ProductShowcase() {
@@ -82,7 +84,7 @@ export function ProductShowcase() {
           {categories.map((cat, i) => (
             <Card key={i} className="border border-white/10 shadow-md hover:shadow-primary/5 hover:border-primary/30 transition-all bg-white/5 rounded-2xl overflow-hidden group">
               <CardContent className="p-8">
-                <div className="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                <div className="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 border border-primary/20">
                   {cat.icon}
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">{cat.title}</h3>
@@ -92,10 +94,18 @@ export function ProductShowcase() {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <div className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-secondary text-white font-semibold text-sm border border-white/10">
-            <Plus className="h-4 w-4" /> E +18Mil planilhas editáveis e organizadas
+        <div className="mt-20 text-center">
+          <div className="inline-flex flex-col md:flex-row items-center gap-4 px-8 py-5 rounded-[2rem] bg-gradient-to-r from-primary/10 via-accent/5 to-primary/10 text-white font-medium border border-primary/20 shadow-lg shadow-primary/5">
+            <div className="flex items-center gap-2 text-primary font-bold">
+              <Layers className="h-5 w-5" />
+              <span className="text-xl">BIBLIOTECA COMPLETA:</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-lg text-white/90">+18.000 Planilhas Profissionais e 100% Editáveis</span>
+              <Sparkles className="h-5 w-5 text-accent animate-pulse" />
+            </div>
           </div>
+          <p className="mt-4 text-white/40 text-sm font-medium uppercase tracking-widest">Acesso Vitalício & Imediato</p>
         </div>
       </div>
     </section>
