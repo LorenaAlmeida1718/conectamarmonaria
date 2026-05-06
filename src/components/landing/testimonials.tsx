@@ -4,6 +4,7 @@
 import * as React from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import Autoplay from "embla-carousel-autoplay";
 import {
   Carousel,
   CarouselContent,
@@ -13,6 +14,10 @@ import {
 } from "@/components/ui/carousel";
 
 export function Testimonials() {
+  const plugin = React.useRef(
+    Autoplay({ delay: 3000, stopOnInteraction: true })
+  );
+
   const testimonialImages = [
     PlaceHolderImages.find(img => img.id === 'testimonial-img-1'),
     PlaceHolderImages.find(img => img.id === 'testimonial-img-2'),
@@ -37,11 +42,14 @@ export function Testimonials() {
 
         <div className="max-w-4xl mx-auto relative px-4 md:px-12">
           <Carousel
+            plugins={[plugin.current]}
             opts={{
               align: "start",
               loop: true,
             }}
             className="w-full"
+            onMouseEnter={plugin.current.stop}
+            onMouseLeave={plugin.current.reset}
           >
             <CarouselContent className="-ml-4">
               {testimonialImages.map((img, index) => (
