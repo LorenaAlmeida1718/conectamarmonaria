@@ -1,17 +1,16 @@
-
 'use client';
 
 import * as React from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import Autoplay from "embla-carousel-autoplay";
+import Autoplay from 'embla-carousel-autoplay';
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
   CarouselNext,
   CarouselPrevious,
-} from "@/components/ui/carousel";
+} from '@/components/ui/carousel';
 
 export function Testimonials() {
   const plugin = React.useRef(
@@ -44,7 +43,7 @@ export function Testimonials() {
           <Carousel
             plugins={[plugin.current]}
             opts={{
-              align: "start",
+              align: 'start',
               loop: true,
             }}
             className="w-full"
