@@ -39,13 +39,13 @@ export function Hero() {
           </div>
           
           <div className="w-full flex justify-center">
-            <div className="relative w-full max-w-[900px]">
-              {/* Image Frame/Border Container */}
+            <div className="relative w-full max-w-[650px]">
+              {/* Image Frame/Border Container matched to 603x593 proportion */}
               <div className="relative z-10 rounded-[2.5rem] border border-white/10 bg-white/5 p-2 md:p-4 shadow-2xl shadow-primary/20 backdrop-blur-sm overflow-hidden group">
                 {/* Inner Glow effect */}
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-50 group-hover:opacity-80 transition-opacity"></div>
                 
-                <div className="relative z-10 aspect-[804/600] w-full">
+                <div className="relative z-10 aspect-[603/593] w-full">
                   {heroImage?.imageUrl ? (
                     <Image 
                       src={heroImage.imageUrl} 
