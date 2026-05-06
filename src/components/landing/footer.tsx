@@ -10,7 +10,7 @@ export function Footer() {
             <span>PlanilhaPro</span>
           </Link>
           <div className="flex gap-8 text-sm">
-            <Link href="#" className="hover:text-white transition-colors">Termos de Uso</Link>
+            <a href="https://www.cakto.com.br/compradores" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Termos de Uso</a>
             <Link href="#" className="hover:text-white transition-colors">Políticas de Privacidade</Link>
             <Link href="#" className="hover:text-white transition-colors">Contato</Link>
           </div>
