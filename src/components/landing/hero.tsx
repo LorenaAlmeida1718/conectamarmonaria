@@ -37,13 +37,13 @@ export function Hero() {
           
           <div className="w-full flex justify-center">
             <div className="relative w-full max-w-[804px]">
-              <div className="relative z-10 rounded-xl overflow-hidden shadow-xl border-4 border-white bg-white aspect-[804/600]">
+              <div className="relative z-10 aspect-[804/600]">
                 {heroImage?.imageUrl ? (
                   <Image 
                     src={heroImage.imageUrl} 
                     alt="PlanilhaPro Mockup" 
                     fill
-                    className="object-contain p-2"
+                    className="object-contain"
                     data-ai-hint="business spreadsheet"
                     priority
                     unoptimized={heroImage.imageUrl.includes('imgur')}
