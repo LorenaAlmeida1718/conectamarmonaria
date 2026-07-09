@@ -4,25 +4,25 @@
     {
       "id": "product-siena",
       "description": "Balcão em Granito Branco Siena",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "white granite countertop"
     },
     {
       "id": "product-gabriel",
       "description": "Pia São Gabriel com Cuba Gourmet",
-      "imageUrl": "https://picsum.photos/seed/stone2/800/600",
+      "imageUrl": "https://picsum.photos/seed/stone-black/800/600",
       "imageHint": "black granite sink"
     },
     {
       "id": "product-itaunas",
       "description": "Pia de Cozinha em Granito Branco Itaúnas",
-      "imageUrl": "https://picsum.photos/seed/stone3/800/600",
+      "imageUrl": "https://picsum.photos/seed/stone-itaunas/800/600",
       "imageHint": "light granite kitchen"
     },
     {
       "id": "product-quartzo",
       "description": "Pia Quartzo Branco",
-      "imageUrl": "https://picsum.photos/seed/stone4/800/600",
+      "imageUrl": "https://picsum.photos/seed/stone-quartz/800/600",
       "imageHint": "white quartz sink"
     },
     {
@@ -34,7 +34,7 @@
     {
       "id": "portfolio-1",
       "description": "Projeto Mármore Siena",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "stone project"
     },
     {
