@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { MessageCircle, CheckCircle2, Phone } from 'lucide-react';
+import { MessageCircle, CheckCircle2, Phone, Mail } from 'lucide-react';
 
 export function ContactCTA() {
   return (
@@ -12,7 +12,7 @@ export function ContactCTA() {
               <span className="text-gold">medição gratuita?</span>
             </h2>
             <p className="text-base md:text-xl text-white/80 mb-8 md:mb-10 font-bold leading-tight text-center lg:text-left">
-              É só chamar no WhatsApp para tirar suas dúvidas, enviar os detalhes ou agendar a nossa visita. Fazemos o seu orçamento sem compromisso.
+              Chame no WhatsApp para tirar suas dúvidas, agendar a nossa visita ou enviar as suas medidas e projetos. Fazemos o seu orçamento sem compromisso.
             </p>
             
             <div className="space-y-4 md:space-y-6 mb-8 lg:mb-0">
@@ -40,15 +40,24 @@ export function ContactCTA() {
               
               <Button size="lg" className="whatsapp-green h-auto min-h-[3.5rem] md:min-h-[5rem] py-3 md:py-4 w-full text-base md:text-2xl font-black rounded-xl md:rounded-2xl shadow-xl transition-all hover:scale-105 whitespace-normal flex items-center justify-center" asChild>
                 <a href="#">
-                  <MessageCircle className="mr-2 md:mr-3 h-6 w-6 md:h-10 md:w-10 shrink-0" /> 🟢 ATENDIMENTO VIA WHATSAPP
+                  <MessageCircle className="mr-2 md:mr-3 h-6 w-6 md:h-10 md:w-10 shrink-0" /> ATENDIMENTO VIA WHATSAPP
                 </a>
               </Button>
               
-              <div className="mt-6 md:mt-10 pt-6 md:pt-10 border-t-2 border-slate-200 w-full">
-                 <span className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] block mb-2">Central de Atendimento</span>
-                 <div className="flex items-center justify-center gap-2 md:gap-3 text-lg md:text-3xl font-black text-primary">
-                    <Phone className="h-5 w-5 md:h-8 md:w-8 text-accent fill-accent shrink-0" />
-                    <span>(99) 9999-9999</span>
+              <div className="mt-6 md:mt-10 pt-6 md:pt-10 border-t-2 border-slate-200 w-full space-y-6">
+                 <div>
+                   <span className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] block mb-2">Central de Atendimento</span>
+                   <div className="flex items-center justify-center gap-2 md:gap-3 text-lg md:text-3xl font-black text-primary">
+                      <Phone className="h-5 w-5 md:h-8 md:w-8 text-accent fill-accent shrink-0" />
+                      <span>(99) 9999-9999</span>
+                   </div>
+                 </div>
+                 <div className="pt-4 border-t border-slate-200">
+                   <span className="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] block mb-2">E-mail para envio de projetos</span>
+                   <div className="flex items-center justify-center gap-2 md:gap-3 text-xs md:text-base font-black text-primary break-all">
+                      <Mail className="h-4 w-4 md:h-6 md:w-6 text-accent shrink-0" />
+                      <span>contato@cmconectamarmorarias.com.br</span>
+                   </div>
                  </div>
               </div>
             </div>

@@ -37,7 +37,7 @@ export function Hero() {
           </h1>
           
           <p className="text-base md:text-2xl text-white/90 mb-10 md:mb-14 max-w-3xl font-bold leading-tight">
-            Qualidade direto da marmoraria para o seu projeto. Realizamos medição gratuita no local ou, se preferir, envie o seu projeto pronto para o orçamento.
+            Qualidade direto da marmoraria para o seu projeto. Realizamos medição gratuita no local ou, se preferir, envie as medidas do seu espaço para o orçamento.
           </p>
           
           <div className="flex flex-col items-center gap-8 w-full">

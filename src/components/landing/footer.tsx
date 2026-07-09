@@ -26,7 +26,7 @@ export function Footer() {
         <div className="pt-10 border-t border-white/10 text-[10px] md:text-xs font-bold uppercase tracking-[0.2em] space-y-4">
           <p className="text-white font-extrabold">CM Conecta Marmorarias - Representação e Vendas</p>
           <div className="flex flex-col gap-2 md:gap-4 md:flex-row justify-center text-white/60 lowercase normal-case tracking-normal py-2 text-[12px] font-medium">
-            <span>E-mail: contato@cmconecatamarmonarias.com.br</span>
+            <span>E-mail: contato@cmconectamarmorarias.com.br</span>
             <span>Endereço: Av. Castelo, 000- St Marista - Goiânia - GO</span>
             <span>Contato: (00) 00000-0000 (Fictício)</span>
           </div>

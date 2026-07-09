@@ -3,9 +3,9 @@ import { Hero } from '@/components/landing/hero';
 import { Benefits } from '@/components/landing/benefits';
 import { Products } from '@/components/landing/products';
 import { Gallery } from '@/components/landing/gallery';
-import { ContactForm } from '@/components/landing/contact-form';
 import { ContactCTA } from '@/components/landing/contact-cta';
 import { Footer } from '@/components/landing/footer';
+import { FloatingWhatsApp } from '@/components/landing/floating-whatsapp';
 import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
@@ -18,9 +18,9 @@ export default function Home() {
         <Products />
         <Gallery />
         <ContactCTA />
-        <ContactForm />
       </main>
       <Footer />
+      <FloatingWhatsApp />
       <Toaster />
     </div>
   );
