@@ -1,6 +1,5 @@
 import { Navbar } from '@/components/landing/navbar';
 import { Hero } from '@/components/landing/hero';
-import { Benefits } from '@/components/landing/benefits';
 import { Products } from '@/components/landing/products';
 import { Gallery } from '@/components/landing/gallery';
 import { ContactCTA } from '@/components/landing/contact-cta';
@@ -13,7 +12,6 @@ export default function Home() {
       <Navbar />
       <main className="flex-grow">
         <Hero />
-        <Benefits />
         <Products />
         <Gallery />
         <ContactCTA />
