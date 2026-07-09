@@ -17,8 +17,8 @@ export default function Home() {
         <Benefits />
         <Products />
         <Gallery />
-        <ContactForm />
         <ContactCTA />
+        <ContactForm />
       </main>
       <Footer />
       <Toaster />
