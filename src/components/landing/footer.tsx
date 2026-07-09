@@ -8,7 +8,7 @@ export function Footer() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className="relative w-12 h-12 md:w-14 md:h-14 bg-white rounded-2xl flex items-center justify-center shadow-xl group-hover:scale-105 transition-transform duration-300">
               <div className="absolute -top-1 -right-1 w-5 h-5 bg-accent rounded-sm border-2 border-navy shadow-sm"></div>
-              <span className="text-navy font-black text-2xl md:text-3xl leading-none">CM</span>
+              <span className="text-primary font-black text-2xl md:text-3xl leading-none uppercase italic">CM</span>
             </div>
             <div className="flex flex-col items-start">
               <span className="text-2xl md:text-3xl font-black text-white leading-none tracking-tighter uppercase italic">Conecta</span>
