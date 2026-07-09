@@ -10,25 +10,25 @@
     {
       "id": "product-gabriel",
       "description": "Pia São Gabriel com Cuba Gourmet",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/stone2/800/600",
       "imageHint": "black granite sink"
     },
     {
       "id": "product-itaunas",
       "description": "Pia de Cozinha em Granito Branco Itaúnas",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/stone3/800/600",
       "imageHint": "light granite kitchen"
     },
     {
       "id": "product-quartzo",
       "description": "Pia Quartzo Branco",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/stone4/800/600",
       "imageHint": "white quartz sink"
     },
     {
       "id": "hero-bg",
       "description": "Marmoraria Workshop",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/workshop/1920/1080",
       "imageHint": "marble workshop"
     },
     {
@@ -40,19 +40,19 @@
     {
       "id": "portfolio-2",
       "description": "Projeto Mármore São Gabriel",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/p2/600/600",
       "imageHint": "stone project"
     },
     {
       "id": "portfolio-3",
       "description": "Projeto Mármore Itaúnas",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/p3/600/600",
       "imageHint": "stone project"
     },
     {
       "id": "portfolio-4",
       "description": "Projeto Quartzo Branco",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageUrl": "https://picsum.photos/seed/p4/600/600",
       "imageHint": "stone project"
     }
   ]
