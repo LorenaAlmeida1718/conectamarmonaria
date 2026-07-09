@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'CM CONECTA MARMORARIA | Mármores, Granitos e Quartzos de Luxo',
-  description: 'Transforme seu ambiente com a excelência da CM Conecta Marmoraria. Especialistas em bancadas, escadas e revestimentos sob medida.',
+  title: 'CM CONECTA MARMORARIA | Mármores, Granitos e Pedras de Luxo',
+  description: 'Transforme sua casa com bancadas, escadas e mesas em pedras nobres sob medida. Excelência em acabamento e instalação rápida.',
 };
 
 export default function RootLayout({

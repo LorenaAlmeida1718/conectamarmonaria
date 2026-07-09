@@ -3,38 +3,38 @@
     {
       "id": "hero-marble",
       "description": "Luxury kitchen with marble countertop",
-      "imageUrl": "https://picsum.photos/seed/marble-kitchen/1920/1080",
+      "imageUrl": "https://picsum.photos/seed/luxury-stone/1920/1080",
       "imageHint": "luxury kitchen marble"
     },
     {
-      "id": "product-granite",
-      "description": "Black granite slab detail",
-      "imageUrl": "https://picsum.photos/seed/granite/800/600",
-      "imageHint": "black granite"
+      "id": "product-bancada",
+      "description": "Custom marble countertop",
+      "imageUrl": "https://picsum.photos/seed/countertop/800/600",
+      "imageHint": "marble countertop"
     },
     {
-      "id": "product-marble-white",
-      "description": "Carrara marble slab detail",
-      "imageUrl": "https://picsum.photos/seed/carrara/800/600",
-      "imageHint": "white marble"
+      "id": "product-escada",
+      "description": "Elegant stone staircase",
+      "imageUrl": "https://picsum.photos/seed/staircase/800/600",
+      "imageHint": "marble stairs"
     },
     {
-      "id": "product-quartz",
-      "description": "Quartz stone surface",
-      "imageUrl": "https://picsum.photos/seed/quartz/800/600",
-      "imageHint": "quartz stone"
+      "id": "product-mesa",
+      "description": "Marble table top",
+      "imageUrl": "https://picsum.photos/seed/stone-table/800/600",
+      "imageHint": "marble table"
     },
     {
       "id": "portfolio-1",
-      "description": "Finished bathroom vanity",
-      "imageUrl": "https://picsum.photos/seed/vanity/600/800",
-      "imageHint": "bathroom marble"
+      "description": "Bathroom vanity",
+      "imageUrl": "https://picsum.photos/seed/vanity-project/600/800",
+      "imageHint": "bathroom stone"
     },
     {
       "id": "portfolio-2",
-      "description": "Marble staircase",
-      "imageUrl": "https://picsum.photos/seed/stairs/600/800",
-      "imageHint": "marble stairs"
+      "description": "Kitchen island",
+      "imageUrl": "https://picsum.photos/seed/island-project/600/800",
+      "imageHint": "kitchen island marble"
     }
   ]
 }
