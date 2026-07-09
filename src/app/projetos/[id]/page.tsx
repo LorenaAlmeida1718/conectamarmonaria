@@ -84,7 +84,7 @@ export default function ProjetoPage() {
                 
                 <Button size="lg" className="whatsapp-green h-auto min-h-[5rem] py-4 text-lg md:text-2xl font-black rounded-2xl shadow-xl transition-all hover:scale-105 whitespace-normal text-center leading-tight flex items-center justify-center gap-3" asChild>
                   <a href="#">
-                    <MessageCircle className="h-8 w-8 md:h-10 md:w-10 shrink-0" /> {(project as any).cta || "QUERO UM ORÇAMENTO"}
+                    <MessageCircle className="h-8 w-8 md:h-10 md:w-10 shrink-0" /> {(project as any).cta || "SOLICITAR ORÇAMENTO GRÁTIS"}
                   </a>
                 </Button>
               </div>

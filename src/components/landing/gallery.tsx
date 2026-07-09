@@ -21,8 +21,8 @@ export function Gallery() {
             <h2 className="text-3xl md:text-5xl font-black text-primary mb-4 uppercase italic">Alguns Projetos</h2>
             <p className="text-slate-500 font-bold uppercase tracking-widest text-sm">Qualidade comprovada em cada detalhe instalado</p>
           </div>
-          <div className="bg-primary text-white px-8 py-4 rounded-2xl font-black italic shadow-lg text-center">
-            ORÇAMENTO GRÁTIS
+          <div className="bg-primary text-white px-8 py-4 rounded-2xl font-black italic shadow-lg text-center uppercase tracking-tight">
+            SOLICITAR ORÇAMENTO GRÁTIS
           </div>
         </div>
 

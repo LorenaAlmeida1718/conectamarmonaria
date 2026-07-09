@@ -45,7 +45,7 @@ export function Hero() {
           <div className="flex flex-col sm:flex-row gap-6 items-start sm:items-center">
             <Button size="lg" className="whatsapp-green h-auto min-h-[4rem] md:min-h-[5rem] py-4 px-10 text-lg md:text-2xl font-black rounded-xl w-full sm:w-auto shadow-[0_10px_40px_rgba(37,211,102,0.4)] transition-transform hover:scale-105 whitespace-normal text-center flex items-center justify-center" asChild>
               <a href="#">
-                <MessageCircle className="mr-3 h-7 w-7 md:h-8 md:w-8 shrink-0" /> PEDIR ORÇAMENTO AGORA
+                <MessageCircle className="mr-3 h-7 w-7 md:h-8 md:w-8 shrink-0" /> SOLICITAR ORÇAMENTO GRÁTIS
               </a>
             </Button>
             

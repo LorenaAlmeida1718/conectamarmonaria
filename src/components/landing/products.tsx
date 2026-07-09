@@ -85,7 +85,7 @@ export function Products() {
                   </ul>
                   <Button className="whatsapp-green w-full font-black h-auto py-4 rounded-xl text-sm shadow-lg group flex items-center justify-center whitespace-normal" asChild>
                     <a href="#">
-                      <MessageCircle className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform shrink-0" /> CONSULTAR PREÇO
+                      <MessageCircle className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform shrink-0" /> SOLICITAR ORÇAMENTO GRÁTIS
                     </a>
                   </Button>
                 </CardContent>

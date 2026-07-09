@@ -1,6 +1,6 @@
 
 import { Button } from '@/components/ui/button';
-import { MessageCircle, CheckCircle2, Phone, ArrowRight } from 'lucide-react';
+import { MessageCircle, CheckCircle2, Phone } from 'lucide-react';
 
 export function ContactCTA() {
   return (
@@ -41,7 +41,7 @@ export function ContactCTA() {
               
               <Button size="lg" className="whatsapp-green h-auto min-h-[4rem] md:min-h-[5rem] py-4 w-full text-xl md:text-2xl font-black rounded-2xl shadow-xl transition-all hover:scale-105 whitespace-normal flex items-center justify-center" asChild>
                 <a href="#">
-                  <MessageCircle className="mr-3 h-8 w-8 md:h-10 md:w-10 shrink-0" /> CHAMAR AGORA
+                  <MessageCircle className="mr-3 h-8 w-8 md:h-10 md:w-10 shrink-0" /> SOLICITAR ORÇAMENTO GRÁTIS
                 </a>
               </Button>
               
