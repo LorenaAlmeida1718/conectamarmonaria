@@ -24,7 +24,7 @@ export function Navbar() {
           </div>
           <Button asChild className="whatsapp-green font-black px-3 md:px-6 h-10 md:h-12 rounded-full shadow-lg text-[10px] md:text-sm">
             <a href="#" target="_blank">
-              <MessageCircle className="mr-1 md:mr-2 h-4 w-4 md:h-5 md:w-5" /> <span>WhatsApp</span>
+              <MessageCircle className="mr-1 md:mr-2 h-4 w-4 md:h-5 md:w-5" /> <span>Orçamento Gratuito</span>
             </a>
           </Button>
         </div>
