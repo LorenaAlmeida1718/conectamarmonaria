@@ -8,11 +8,11 @@ export function ContactCTA() {
         <div className="max-w-6xl mx-auto bg-navy rounded-[1.5rem] md:rounded-[3rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row border-b-4 md:border-b-8 border-accent">
           <div className="lg:w-1/2 p-6 md:p-16 text-white flex flex-col justify-center">
             <h2 className="text-2xl md:text-6xl font-black mb-6 md:mb-8 leading-tight italic uppercase text-center lg:text-left">
-              Vamos começar <br />
-              <span className="text-gold">Sua Reforma?</span>
+              Vamos agendar a sua <br />
+              <span className="text-gold">medição gratuita?</span>
             </h2>
             <p className="text-base md:text-xl text-white/80 mb-8 md:mb-10 font-bold leading-tight text-center lg:text-left">
-              Mande uma mensagem agora com as medidas ou fotos. Respondemos rápido com o melhor orçamento da região.
+              É só chamar no WhatsApp para tirar suas dúvidas, enviar os detalhes ou agendar a nossa visita. Fazemos o seu orçamento sem compromisso.
             </p>
             
             <div className="space-y-4 md:space-y-6 mb-8 lg:mb-0">
@@ -40,7 +40,7 @@ export function ContactCTA() {
               
               <Button size="lg" className="whatsapp-green h-auto min-h-[3.5rem] md:min-h-[5rem] py-3 md:py-4 w-full text-base md:text-2xl font-black rounded-xl md:rounded-2xl shadow-xl transition-all hover:scale-105 whitespace-normal flex items-center justify-center" asChild>
                 <a href="#">
-                  <MessageCircle className="mr-2 md:mr-3 h-6 w-6 md:h-10 md:w-10 shrink-0" /> Chamar no WhatsApp
+                  <MessageCircle className="mr-2 md:mr-3 h-6 w-6 md:h-10 md:w-10 shrink-0" /> 🟢 ATENDIMENTO VIA WHATSAPP
                 </a>
               </Button>
               

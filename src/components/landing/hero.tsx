@@ -30,19 +30,20 @@ export function Hero() {
             <Star className="h-3 w-3 md:h-4 md:w-4 fill-primary" /> Qualidade e Preço Justo
           </div>
           
-          <h1 className="text-3xl md:text-6xl lg:text-8xl font-black text-white leading-[1.1] md:leading-[1] mb-6 md:mb-8 drop-shadow-[0_5px_15px_rgba(0,0,0,0.5)]">
-            Marmoraria e Granitos <br />
-            <span className="text-gold italic uppercase">Sob Medida</span>
+          <h1 className="text-3xl md:text-6xl lg:text-7xl font-black text-white leading-[1.1] md:leading-[1] mb-6 md:mb-8 drop-shadow-[0_5px_15px_rgba(0,0,0,0.5)]">
+            Mármores e Pedras <br />
+            <span className="text-gold italic uppercase">Sob Medida</span> <br />
+            Para a Sua Reforma.
           </h1>
           
           <p className="text-base md:text-2xl text-white/90 mb-10 md:mb-14 max-w-3xl font-bold leading-tight">
-            Pias, escadas, bancadas e mesas personalizadas. O melhor acabamento para sua reforma com medição gratuita no local.
+            Qualidade direto da marmoraria para o seu projeto. Realizamos medição gratuita no local ou, se preferir, envie o seu projeto pronto para o orçamento.
           </p>
           
           <div className="flex flex-col items-center gap-8 w-full">
             <Button size="lg" className="whatsapp-green h-auto min-h-[4.5rem] py-4 px-8 md:px-16 text-lg md:text-3xl font-black rounded-2xl w-full sm:w-auto shadow-[0_15px_50px_rgba(37,211,102,0.4)] transition-all hover:scale-105 active:scale-95 whitespace-normal text-center flex items-center justify-center border-b-4 border-black/20" asChild>
               <a href="#">
-                <MessageCircle className="mr-3 h-8 w-8 md:h-10 md:w-10 shrink-0" /> Chamar no WhatsApp
+                <MessageCircle className="mr-3 h-8 w-8 md:h-10 md:w-10 shrink-0" /> 🟢 SOLICITAR ORÇAMENTO NO WHATSAPP
               </a>
             </Button>
             

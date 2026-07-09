@@ -3,7 +3,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'CM CONECTA MARMORARIA | Qualidade e Preço Justo',
+  title: 'CM CONECTA MARMORARIAS | Qualidade e Preço Justo',
   description: 'Pias, Escadas e Bancadas em Mármore e Granito. Orçamento gratuito pelo WhatsApp.',
 };
 

@@ -13,7 +13,7 @@ export function Navbar() {
           </div>
           <div className="flex flex-col">
             <span className="text-lg md:text-2xl font-black text-primary leading-none tracking-tighter uppercase italic">Conecta</span>
-            <span className="text-[8px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em] mt-0.5">Marmoraria</span>
+            <span className="text-[8px] md:text-[10px] font-bold text-slate-500 uppercase tracking-[0.3em] mt-0.5">Marmorarias</span>
           </div>
         </Link>
         
