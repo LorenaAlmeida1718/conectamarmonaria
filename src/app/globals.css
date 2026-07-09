@@ -10,13 +10,13 @@
     --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
-    --primary: 221 83% 33%;
+    --primary: 221 83% 33%; /* Azul Royal Profissional */
     --primary-foreground: 210 40% 98%;
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
+    --accent: 45 93% 47%; /* Amarelo Ouro Vibrante */
     --accent-foreground: 222.2 47.4% 11.2%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 20% 98%;
@@ -35,7 +35,7 @@
     @apply bg-background text-foreground font-sans antialiased;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-sans font-bold tracking-tight;
+    @apply font-sans font-extrabold tracking-tight;
   }
 }
 
@@ -49,13 +49,13 @@
 }
 
 .bg-navy {
-  background-color: #1e3a8a;
+  background-color: #003366;
 }
 
-.text-navy {
-  color: #1e3a8a;
+.text-gold {
+  color: #fbbf24;
 }
 
-.border-navy {
-  border-color: #1e3a8a;
+.bg-gold {
+  background-color: #fbbf24;
 }

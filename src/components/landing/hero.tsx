@@ -1,40 +1,47 @@
 import { Button } from '@/components/ui/button';
-import { MessageCircle, CheckCircle2 } from 'lucide-react';
+import { MessageCircle, CheckCircle, Star } from 'lucide-react';
 
 export function Hero() {
   return (
-    <section className="relative pt-32 pb-16 md:pt-48 md:pb-24 bg-slate-50 overflow-hidden">
+    <section className="relative pt-32 pb-16 md:pt-48 md:pb-32 bg-navy overflow-hidden">
+      {/* Background decoration */}
+      <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/20 skew-x-12 transform translate-x-1/4"></div>
+      
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-navy/10 text-navy rounded-full font-bold text-xs mb-6">
-            <CheckCircle2 className="h-4 w-4" /> QUALIDADE E PREÇO JUSTO
+        <div className="max-w-4xl">
+          <div className="inline-flex items-center gap-2 px-4 py-1 bg-accent text-primary rounded-full font-black text-xs md:text-sm mb-6 shadow-xl uppercase tracking-wider">
+            <Star className="h-4 w-4 fill-primary" /> QUALIDADE E PREÇO JUSTO
           </div>
           
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-6">
-            Mármores e Granitos <br />
-            <span className="text-primary text-navy">Direto da Fábrica</span>
+          <h1 className="text-4xl md:text-6xl lg:text-8xl font-black text-white leading-[1] mb-6 drop-shadow-lg">
+            Marmoraria e Granitos <br />
+            <span className="text-gold italic uppercase">Sob Medida</span>
           </h1>
           
-          <p className="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto font-medium">
-            Pias, escadas, bancadas e projetos sob medida com o melhor acabamento da região. Solicite seu orçamento gratuito agora.
+          <p className="text-lg md:text-2xl text-white/90 mb-10 max-w-2xl font-bold leading-tight">
+            Pias, escadas, bancadas e mesas personalizadas. O melhor acabamento para sua reforma com medição gratuita no local.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button size="lg" className="whatsapp-green h-14 md:h-16 px-8 text-lg md:text-xl font-bold rounded-xl w-full sm:w-auto shadow-lg shadow-green-500/20" asChild>
+          <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+            <Button size="lg" className="whatsapp-green h-16 md:h-20 px-10 text-xl md:text-2xl font-black rounded-xl w-full sm:w-auto shadow-[0_10px_40px_rgba(37,211,102,0.4)] transition-transform hover:scale-105" asChild>
               <a href="#">
-                <MessageCircle className="mr-3 h-6 w-6" /> ORÇAMENTO NO WHATSAPP
+                <MessageCircle className="mr-3 h-8 w-8" /> PEDIR ORÇAMENTO AGORA
               </a>
             </Button>
-            <div className="text-left hidden sm:block">
-              <p className="text-sm font-bold text-slate-400 uppercase tracking-widest">Medição Grátis</p>
-              <p className="text-lg font-bold text-navy">(99) 9999-9999</p>
+            
+            <div className="flex flex-col text-white">
+              <div className="flex items-center gap-2">
+                <CheckCircle className="h-5 w-5 text-gold" />
+                <span className="font-bold">Medição Grátis no Local</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle className="h-5 w-5 text-gold" />
+                <span className="font-bold">Entrega e Instalação Rápida</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
-      
-      {/* Decorative background element */}
-      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-white to-transparent"></div>
     </section>
   );
 }

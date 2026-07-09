@@ -10,27 +10,32 @@ export function Gallery() {
   ];
 
   return (
-    <section id="portfolio" className="py-20 bg-slate-50">
+    <section id="portfolio" className="py-20 bg-white">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-extrabold text-navy mb-4">Alguns Trabalhos Realizados</h2>
-          <p className="text-slate-500 font-bold uppercase tracking-widest text-sm">Qualidade comprovada em cada detalhe</p>
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+          <div className="max-w-xl">
+            <h2 className="text-3xl md:text-5xl font-black text-navy mb-4 uppercase">Alguns Projetos</h2>
+            <p className="text-slate-500 font-bold uppercase tracking-widest text-sm">Qualidade comprovada em cada detalhe instalado</p>
+          </div>
+          <div className="bg-primary text-white px-8 py-4 rounded-2xl font-black italic shadow-lg">
+            ORÇAMENTO GRÁTIS
+          </div>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {images.map((img, i) => (
-            <div key={i} className="relative aspect-square overflow-hidden rounded-xl border border-slate-200 group">
+            <div key={i} className="relative aspect-square overflow-hidden rounded-[2rem] border-4 border-slate-100 group shadow-lg">
               {img?.imageUrl && (
                 <Image
                   src={img.imageUrl}
-                  alt="Trabalho Realizado"
+                  alt="Projeto Realizado"
                   fill
-                  className="object-cover group-hover:scale-110 transition-transform duration-500"
+                  className="object-cover group-hover:scale-110 transition-transform duration-700"
                   data-ai-hint={img.imageHint}
                 />
               )}
-              <div className="absolute inset-0 bg-navy/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                 <span className="bg-white text-navy px-4 py-2 font-bold rounded-lg text-xs">Ver Projeto</span>
+              <div className="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
+                 <span className="bg-white text-primary px-4 py-2 font-black rounded-xl text-xs uppercase">Ver Projeto</span>
               </div>
             </div>
           ))}
