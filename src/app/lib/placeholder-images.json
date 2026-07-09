@@ -2,6 +2,42 @@
 {
   "placeholderImages": [
     {
+      "id": "portfolio-1",
+      "slug": "branco-siena",
+      "title": "Balcão em Granito Branco Siena",
+      "description": "O clássico que ilumina e valoriza qualquer ambiente. O Branco Siena tem um fundo claro com detalhes cinzas bem discretos, combinando facilmente com a cor dos seus armários, seja na cozinha ou no banheiro. É a escolha certa para quem quer um visual de alto padrão e atemporal, mas sem abrir mão do custo-benefício na hora da reforma.",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
+      "imageHint": "white granite countertop",
+      "cta": "QUERO UM ORÇAMENTO DESSE BALCÃO"
+    },
+    {
+      "id": "portfolio-2",
+      "slug": "sao-gabriel",
+      "title": "Pia em Granito São Gabriel com Cuba Gourmet",
+      "description": "Essa é pra quem precisa de espaço e praticidade de verdade. A cuba gourmet é mais funda e espaçosa, perfeita para acomodar panelas grandes e lavar a louça do fim de semana sem molhar a cozinha inteira. O Granito São Gabriel (escuro) facilita a limpeza e é resistente para o dia a dia. Funcionalidade e conforto trabalhando juntos na sua casa.",
+      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
+      "imageHint": "black granite sink",
+      "cta": "QUERO UM ORÇAMENTO DESSA PIA"
+    },
+    {
+      "id": "portfolio-3",
+      "slug": "branco-itaunas",
+      "title": "Pia de Cozinha em Granito Branco Itaúnas",
+      "description": "Bonita, clara e resistente. O Branco Itaúnas deixa a cozinha com um visual limpo e moderno, mas não se engane: é um material duro na queda contra manchas e riscos. Ideal para cozinhas movimentadas, onde você precisa de uma bancada que seja fácil de manter no dia a dia, sem perder aquele visual de casa recém-reformada.",
+      "imageUrl": "https://i.imgur.com/m6nEWth.jpeg",
+      "imageHint": "light granite kitchen",
+      "cta": "QUERO UM ORÇAMENTO DESSA PIA"
+    },
+    {
+      "id": "portfolio-4",
+      "slug": "quartzo-branco",
+      "title": "Pia em Quartzo Branco",
+      "description": "Limpeza rápida e higiene total. O quartzo é um material sem porosidade, ou seja, ele não absorve líquidos. Derrubou café ou vinho? Não mancha. Além disso, é super resistente a impactos, riscos e não acumula bactérias. A escolha definitiva para quem quer uma bancada branca impecável e zero dor de cabeça com manutenção.",
+      "imageUrl": "https://i.imgur.com/jPbu47w.jpeg",
+      "imageHint": "white quartz sink",
+      "cta": "QUERO UM ORÇAMENTO DESSA PIA"
+    },
+    {
       "id": "product-siena",
       "description": "Balcão em Granito Branco Siena",
       "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
@@ -30,30 +66,6 @@
       "description": "Marmoraria Workshop",
       "imageUrl": "https://picsum.photos/seed/workshop/1920/1080",
       "imageHint": "marble workshop"
-    },
-    {
-      "id": "portfolio-1",
-      "description": "Projeto Mármore Siena",
-      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
-      "imageHint": "stone project"
-    },
-    {
-      "id": "portfolio-2",
-      "description": "Projeto Mármore São Gabriel",
-      "imageUrl": "https://i.imgur.com/unFeoZP.jpeg",
-      "imageHint": "stone project"
-    },
-    {
-      "id": "portfolio-3",
-      "description": "Projeto Mármore Itaúnas",
-      "imageUrl": "https://i.imgur.com/m6nEWth.jpeg",
-      "imageHint": "stone project"
-    },
-    {
-      "id": "portfolio-4",
-      "description": "Projeto Quartzo Branco",
-      "imageUrl": "https://i.imgur.com/jPbu47w.jpeg",
-      "imageHint": "stone project"
     }
   ]
 }

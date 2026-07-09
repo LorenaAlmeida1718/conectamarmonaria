@@ -1,5 +1,8 @@
 
+'use client';
+
 import Image from 'next/image';
+import Link from 'next/link';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function Gallery() {
@@ -36,9 +39,13 @@ export function Gallery() {
                   unoptimized={img.imageUrl.includes('imgur')}
                 />
               )}
-              <div className="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
+              <Link 
+                href={`/projetos/${(img as any)?.slug}`}
+                className="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center p-4 text-center cursor-pointer"
+              >
+                 <span className="text-white font-black uppercase text-xs mb-4">{(img as any)?.title || "Ver Detalhes"}</span>
                  <span className="bg-white text-primary px-4 py-2 font-black rounded-xl text-xs uppercase">Ver Projeto</span>
-              </div>
+              </Link>
             </div>
           ))}
         </div>
