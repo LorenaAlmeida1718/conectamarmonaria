@@ -4,27 +4,27 @@ import { MessageCircle } from 'lucide-react';
 
 export function Navbar() {
   return (
-    <nav className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
+    <nav className="fixed top-0 w-full z-50 bg-chumbo border-b border-white/5 shadow-2xl">
+      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
         <Link href="/" className="flex flex-col group">
-          <span className="text-lg md:text-xl font-black tracking-tighter text-primary leading-none">CM CONECTA</span>
-          <span className="text-[8px] md:text-[10px] font-bold tracking-[0.3em] text-slate-500 uppercase">Marmoraria</span>
+          <span className="text-2xl md:text-3xl font-black tracking-tighter text-white leading-none italic uppercase">CM CONECTA</span>
+          <span className="text-[10px] md:text-[12px] font-black tracking-[0.4em] text-gold uppercase">Marmoraria</span>
         </Link>
         
-        <div className="hidden lg:flex items-center gap-8">
-          <Link href="#servicos" className="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Nossos Serviços</Link>
-          <Link href="#portfolio" className="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Trabalhos</Link>
-          <Link href="#contato" className="text-sm font-medium text-slate-600 hover:text-primary transition-colors">Contato</Link>
+        <div className="hidden lg:flex items-center gap-10">
+          <Link href="#servicos" className="text-sm font-black text-white/70 hover:text-gold transition-colors uppercase tracking-widest">Serviços</Link>
+          <Link href="#portfolio" className="text-sm font-black text-white/70 hover:text-gold transition-colors uppercase tracking-widest">Trabalhos</Link>
+          <Link href="#contato" className="text-sm font-black text-white/70 hover:text-gold transition-colors uppercase tracking-widest">Contato</Link>
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-6">
           <div className="hidden sm:flex flex-col items-end mr-2 text-right">
-            <span className="text-[10px] font-bold text-slate-400 uppercase">Fale Conosco</span>
-            <span className="text-sm font-bold text-primary">(00) 00000-0000</span>
+            <span className="text-[10px] font-black text-gold uppercase tracking-widest">Atendimento VIP</span>
+            <span className="text-lg font-black text-white italic">(99) 9999-9999</span>
           </div>
-          <Button asChild className="whatsapp-green rounded-full px-5 font-bold shadow-md">
+          <Button asChild className="whatsapp-green rounded-xl h-12 px-6 font-black shadow-lg shadow-whatsapp-green/20 uppercase italic">
             <a href="#" target="_blank" rel="noopener noreferrer">
-              <MessageCircle className="mr-2 h-4 w-4" /> WHATSAPP
+              <MessageCircle className="mr-2 h-5 w-5" /> WHATSAPP
             </a>
           </Button>
         </div>

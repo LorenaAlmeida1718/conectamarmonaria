@@ -16,14 +16,14 @@
     --secondary-foreground: 222.2 47.4% 11.2%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 222 47% 11%;
+    --accent: 45 93% 47%;
     --accent-foreground: 210 20% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 20% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
-    --radius: 0.5rem;
+    --radius: 0.75rem;
   }
 
   .dark {
@@ -57,20 +57,31 @@
     @apply bg-background text-foreground font-body antialiased;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-headline font-bold tracking-tight text-primary;
+    @apply font-headline font-bold tracking-tight;
   }
 }
 
 .whatsapp-green {
-  background-color: #25D366;
-  color: white;
+  background-color: #25D366 !important;
+  color: white !important;
 }
 
 .whatsapp-green:hover {
-  background-color: #128C7E;
+  background-color: #128C7E !important;
 }
 
-.marble-texture {
-  background-image: url('https://www.transparenttextures.com/patterns/black-linen.png');
-  opacity: 0.03;
+.text-whatsapp {
+  color: #25D366;
+}
+
+.bg-chumbo {
+  background-color: #0f172a;
+}
+
+.border-gold {
+  border-color: #d4af37;
+}
+
+.text-gold {
+  color: #d4af37;
 }

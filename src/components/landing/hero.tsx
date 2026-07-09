@@ -7,45 +7,51 @@ export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-marble');
 
   return (
-    <section className="relative pt-24 pb-16 lg:pt-40 lg:pb-32 overflow-hidden flex items-center bg-slate-50">
-      <div className="absolute inset-0 z-0">
+    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-40 overflow-hidden flex items-center bg-chumbo text-white">
+      <div className="absolute inset-0 z-0 opacity-40">
         {heroImage?.imageUrl && (
           <Image
             src={heroImage.imageUrl}
-            alt="Marmoraria de Qualidade"
+            alt="Marmoraria de Luxo"
             fill
-            className="object-cover brightness-[0.45]"
+            className="object-cover"
             priority
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-chumbo/90 via-chumbo/60 to-chumbo"></div>
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-3xl">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-black leading-tight mb-6 text-white font-headline">
-            Marmoraria em Geral: <span className="text-white underline decoration-white/30">Qualidade e Preço Justo</span>
+        <div className="max-w-4xl">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/20 text-gold font-bold text-sm mb-6 backdrop-blur-sm">
+            <span className="flex h-2 w-2 rounded-full bg-whatsapp-green animate-pulse"></span>
+            ORÇAMENTO RÁPIDO NO WHATSAPP
+          </div>
+          
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black leading-[0.9] mb-8 font-headline italic uppercase tracking-tighter">
+            Marmoraria em Geral: <br/>
+            <span className="text-gold">Qualidade e Preço Justo</span>
           </h1>
           
-          <p className="text-lg md:text-xl text-white/90 mb-10 max-w-xl leading-relaxed">
-            Fazemos pias de cozinha, lavatórios de banheiro, escadas, soleiras e mesas sob medida. Peça seu orçamento sem compromisso hoje mesmo!
+          <p className="text-xl md:text-2xl text-white/80 mb-12 max-w-2xl leading-relaxed font-medium">
+            Pias de cozinha, lavatórios de banheiro, escadas, soleiras e mesas sob medida. Transformamos sua casa com o melhor acabamento da região.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
-            <Button size="lg" className="whatsapp-green h-16 px-10 text-lg rounded-xl font-bold shadow-xl transition-all hover:scale-105 w-full sm:w-auto" asChild>
+          <div className="flex flex-col sm:flex-row gap-6 items-start sm:items-center">
+            <Button size="lg" className="whatsapp-green h-20 px-12 text-xl rounded-2xl font-black shadow-[0_0_30px_rgba(37,211,102,0.4)] transition-all hover:scale-105 w-full sm:w-auto uppercase italic" asChild>
               <a href="#">
-                <MessageCircle className="mr-3 h-6 w-6" /> ORÇAMENTO NO WHATSAPP
+                <MessageCircle className="mr-3 h-8 w-8" /> PEÇA SEU ORÇAMENTO GRÁTIS
               </a>
             </Button>
             
-            <div className="flex flex-col gap-1 text-white/80">
-              <div className="flex items-center gap-2 text-sm font-semibold">
-                <CheckCircle className="h-4 w-4 text-[#25D366]" />
-                Atendimento Rápido
-              </div>
-              <div className="flex items-center gap-2 text-sm font-semibold">
-                <CheckCircle className="h-4 w-4 text-[#25D366]" />
+            <div className="flex flex-col gap-2">
+              <div className="flex items-center gap-3 text-lg font-bold text-white/90">
+                <CheckCircle className="h-6 w-6 text-whatsapp" />
                 Medição no Local
+              </div>
+              <div className="flex items-center gap-3 text-lg font-bold text-white/90">
+                <CheckCircle className="h-6 w-6 text-whatsapp" />
+                Entrega Garantida
               </div>
             </div>
           </div>
