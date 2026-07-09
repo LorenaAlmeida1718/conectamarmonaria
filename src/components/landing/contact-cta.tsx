@@ -40,7 +40,7 @@ export function ContactCTA() {
               
               <Button size="lg" className="whatsapp-green h-auto min-h-[3.5rem] md:min-h-[5rem] py-3 md:py-4 w-full text-base md:text-2xl font-black rounded-xl md:rounded-2xl shadow-xl transition-all hover:scale-105 whitespace-normal flex items-center justify-center" asChild>
                 <a href="#">
-                  <MessageCircle className="mr-2 md:mr-3 h-6 w-6 md:h-10 md:w-10 shrink-0" /> SOLICITAR ORÇAMENTO GRÁTIS
+                  <MessageCircle className="mr-2 md:mr-3 h-6 w-6 md:h-10 md:w-10 shrink-0" /> Chamar no WhatsApp
                 </a>
               </Button>
               
