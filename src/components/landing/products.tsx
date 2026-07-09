@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
@@ -54,7 +55,7 @@ export function Products() {
             const img = PlaceHolderImages.find(p => p.id === service.id);
             return (
               <Card key={i} className="overflow-hidden border-2 border-slate-200 shadow-xl hover:border-primary transition-all rounded-[2rem] bg-white flex flex-col">
-                <div className="relative h-56 w-full">
+                <div className="relative h-56 w-full bg-slate-200">
                   {img && (
                     <Image
                       src={img.imageUrl}
@@ -62,6 +63,7 @@ export function Products() {
                       fill
                       className="object-cover"
                       data-ai-hint={img.imageHint}
+                      unoptimized={img.imageUrl.includes('imgur')}
                     />
                   )}
                   <div className="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-lg font-black text-[10px] uppercase">

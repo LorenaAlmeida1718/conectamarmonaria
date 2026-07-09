@@ -1,57 +1,58 @@
+
 {
   "placeholderImages": [
     {
       "id": "product-siena",
       "description": "Balcão em Granito Branco Siena",
-      "imageUrl": "https://picsum.photos/seed/siena/800/600",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "white granite countertop"
     },
     {
       "id": "product-gabriel",
       "description": "Pia São Gabriel com Cuba Gourmet",
-      "imageUrl": "https://picsum.photos/seed/gabriel/800/600",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "black granite sink"
     },
     {
       "id": "product-itaunas",
       "description": "Pia de Cozinha em Granito Branco Itaúnas",
-      "imageUrl": "https://picsum.photos/seed/itaunas/800/600",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "light granite kitchen"
     },
     {
       "id": "product-quartzo",
       "description": "Pia Quartzo Branco",
-      "imageUrl": "https://picsum.photos/seed/quartzo/800/600",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "white quartz sink"
     },
     {
       "id": "hero-bg",
       "description": "Marmoraria Workshop",
-      "imageUrl": "https://picsum.photos/seed/marble-shop/1920/1080",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "marble workshop"
     },
     {
       "id": "portfolio-1",
-      "description": "Projeto Mármore",
-      "imageUrl": "https://picsum.photos/seed/p1/600/600",
+      "description": "Projeto Mármore Siena",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "stone project"
     },
     {
       "id": "portfolio-2",
-      "description": "Projeto Mármore",
-      "imageUrl": "https://picsum.photos/seed/p2/600/600",
+      "description": "Projeto Mármore São Gabriel",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "stone project"
     },
     {
       "id": "portfolio-3",
-      "description": "Projeto Mármore",
-      "imageUrl": "https://picsum.photos/seed/p3/600/600",
+      "description": "Projeto Mármore Itaúnas",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "stone project"
     },
     {
       "id": "portfolio-4",
-      "description": "Projeto Mármore",
-      "imageUrl": "https://picsum.photos/seed/p4/600/600",
+      "description": "Projeto Quartzo Branco",
+      "imageUrl": "https://i.imgur.com/SwOThWx.jpeg",
       "imageHint": "stone project"
     }
   ]

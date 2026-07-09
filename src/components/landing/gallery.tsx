@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -14,7 +15,7 @@ export function Gallery() {
       <div className="container mx-auto px-4">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div className="max-w-xl">
-            <h2 className="text-3xl md:text-5xl font-black text-navy mb-4 uppercase">Alguns Projetos</h2>
+            <h2 className="text-3xl md:text-5xl font-black text-primary mb-4 uppercase italic">Alguns Projetos</h2>
             <p className="text-slate-500 font-bold uppercase tracking-widest text-sm">Qualidade comprovada em cada detalhe instalado</p>
           </div>
           <div className="bg-primary text-white px-8 py-4 rounded-2xl font-black italic shadow-lg">
@@ -28,10 +29,11 @@ export function Gallery() {
               {img?.imageUrl && (
                 <Image
                   src={img.imageUrl}
-                  alt="Projeto Realizado"
+                  alt={img.description}
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-700"
                   data-ai-hint={img.imageHint}
+                  unoptimized={img.imageUrl.includes('imgur')}
                 />
               )}
               <div className="absolute inset-0 bg-primary/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
