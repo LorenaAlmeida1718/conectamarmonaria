@@ -50,6 +50,7 @@ export function Products() {
                       alt={service.title}
                       fill
                       className="object-cover"
+                      data-ai-hint={img.imageHint}
                     />
                   )}
                 </div>

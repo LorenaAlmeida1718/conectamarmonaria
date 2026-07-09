@@ -26,6 +26,7 @@ export function Gallery() {
                   alt="Trabalho Realizado"
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
+                  data-ai-hint={img.imageHint}
                 />
               )}
               <div className="absolute inset-0 bg-navy/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
