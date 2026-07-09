@@ -1,52 +1,58 @@
 {
   "placeholderImages": [
     {
+      "id": "product-siena",
+      "description": "Balcão em Granito Branco Siena",
+      "imageUrl": "https://picsum.photos/seed/siena/800/600",
+      "imageHint": "white granite countertop"
+    },
+    {
+      "id": "product-gabriel",
+      "description": "Pia São Gabriel com Cuba Gourmet",
+      "imageUrl": "https://picsum.photos/seed/gabriel/800/600",
+      "imageHint": "black granite sink"
+    },
+    {
+      "id": "product-itaunas",
+      "description": "Pia de Cozinha em Granito Branco Itaúnas",
+      "imageUrl": "https://picsum.photos/seed/itaunas/800/600",
+      "imageHint": "light granite kitchen"
+    },
+    {
+      "id": "product-quartzo",
+      "description": "Pia Quartzo Branco",
+      "imageUrl": "https://picsum.photos/seed/quartzo/800/600",
+      "imageHint": "white quartz sink"
+    },
+    {
       "id": "hero-bg",
-      "description": "Luxurious marble workshop",
-      "imageUrl": "https://picsum.photos/seed/marble-hero/1920/1080",
-      "imageHint": "luxury marble"
-    },
-    {
-      "id": "service-kitchen",
-      "description": "Marble kitchen countertop",
-      "imageUrl": "https://picsum.photos/seed/kitchen/800/600",
-      "imageHint": "marble kitchen"
-    },
-    {
-      "id": "service-stairs",
-      "description": "Stone staircase",
-      "imageUrl": "https://picsum.photos/seed/stairs/800/600",
-      "imageHint": "stone stairs"
-    },
-    {
-      "id": "service-bathroom",
-      "description": "Marble bathroom sink",
-      "imageUrl": "https://picsum.photos/seed/bathroom/800/600",
-      "imageHint": "marble bathroom"
+      "description": "Marmoraria Workshop",
+      "imageUrl": "https://picsum.photos/seed/marble-shop/1920/1080",
+      "imageHint": "marble workshop"
     },
     {
       "id": "portfolio-1",
-      "description": "Marble project",
+      "description": "Projeto Mármore",
       "imageUrl": "https://picsum.photos/seed/p1/600/600",
-      "imageHint": "granite project"
+      "imageHint": "stone project"
     },
     {
       "id": "portfolio-2",
-      "description": "Marble project",
+      "description": "Projeto Mármore",
       "imageUrl": "https://picsum.photos/seed/p2/600/600",
-      "imageHint": "marble project"
+      "imageHint": "stone project"
     },
     {
       "id": "portfolio-3",
-      "description": "Marble project",
+      "description": "Projeto Mármore",
       "imageUrl": "https://picsum.photos/seed/p3/600/600",
       "imageHint": "stone project"
     },
     {
       "id": "portfolio-4",
-      "description": "Marble project",
+      "description": "Projeto Mármore",
       "imageUrl": "https://picsum.photos/seed/p4/600/600",
-      "imageHint": "luxury stone"
+      "imageHint": "stone project"
     }
   ]
 }
