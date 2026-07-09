@@ -43,3 +43,12 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# agents
+.agents/
+
+# vscode
+.vscode/
+
+# firebase studio config
+studio.json
