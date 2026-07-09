@@ -1,40 +1,40 @@
-import { Hammer, Wallet, Clock, ShieldCheck } from 'lucide-react';
+import { ShieldCheck, Clock, BadgePercent, Hammer } from 'lucide-react';
 
 export function Benefits() {
-  const benefits = [
+  const items = [
     {
-      icon: <Wallet className="h-10 w-10 text-primary" />,
-      title: "Preço Justo",
-      desc: "Cobramos o valor correto pelo serviço, garantindo o melhor custo-benefício da região."
-    },
-    {
-      icon: <ShieldCheck className="h-10 w-10 text-primary" />,
+      icon: <ShieldCheck className="h-10 w-10" />,
       title: "Qualidade Garantida",
-      desc: "Trabalhamos apenas com pedras selecionadas e acabamento impecável em cada peça."
+      desc: "Pedras selecionadas de primeira linha."
     },
     {
-      icon: <Clock className="h-10 w-10 text-primary" />,
+      icon: <BadgePercent className="h-10 w-10" />,
+      title: "Preço Justo",
+      desc: "O melhor custo-benefício da região."
+    },
+    {
+      icon: <Clock className="h-10 w-10" />,
       title: "Entrega no Prazo",
-      desc: "Respeitamos o cronograma da sua obra. Combinou, tá entregue."
+      desc: "Respeitamos o cronograma da sua obra."
     },
     {
-      icon: <Hammer className="h-10 w-10 text-primary" />,
+      icon: <Hammer className="h-10 w-10" />,
       title: "Mão de Obra Própria",
-      desc: "Equipe experiente que cuida desde a medição até a instalação final com limpeza."
+      desc: "Especialistas em instalação e acabamento."
     }
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-white border-b border-slate-100">
       <div className="container mx-auto px-4">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
-          {benefits.map((item, i) => (
-            <div key={i} className="flex flex-col items-center text-center">
-              <div className="mb-4 text-primary">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+          {items.map((item, i) => (
+            <div key={i} className="flex flex-col items-center text-center group">
+              <div className="mb-4 text-chumbo transition-transform group-hover:scale-110">
                 {item.icon}
               </div>
-              <h3 className="text-xl font-bold mb-2 text-primary">{item.title}</h3>
-              <p className="text-slate-500 text-sm leading-relaxed">{item.desc}</p>
+              <h3 className="text-lg font-black uppercase italic mb-1">{item.title}</h3>
+              <p className="text-slate-500 text-xs font-bold leading-tight uppercase tracking-tight">{item.desc}</p>
             </div>
           ))}
         </div>

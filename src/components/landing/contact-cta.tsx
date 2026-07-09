@@ -1,69 +1,51 @@
 import { Button } from '@/components/ui/button';
-import { MessageCircle, Phone, MapPin, CheckCircle2 } from 'lucide-react';
+import { MessageCircle, Phone, Clock, MapPin } from 'lucide-react';
 
 export function ContactCTA() {
   return (
-    <section id="contato" className="py-24 bg-chumbo text-white relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
-        <div className="absolute top-[-10%] right-[-10%] w-[500px] h-[500px] bg-gold rounded-full blur-[150px]"></div>
-        <div className="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-whatsapp-green rounded-full blur-[150px]"></div>
-      </div>
-      
-      <div className="container mx-auto px-4 relative z-10">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid lg:grid-cols-2 gap-20 items-center">
-            <div className="space-y-8">
-              <h2 className="text-6xl md:text-8xl font-black font-headline italic uppercase tracking-tighter leading-[0.85]">
-                Peça seu <br/> Orçamento <br/> <span className="text-whatsapp">Grátis</span>
+    <section id="contato" className="py-24 bg-slate-50">
+      <div className="container mx-auto px-4">
+        <div className="max-w-6xl mx-auto bg-chumbo text-white shadow-[20px_20px_0px_#d4af37] overflow-hidden">
+          <div className="grid lg:grid-cols-2">
+            <div className="p-12 md:p-16 flex flex-col justify-center">
+              <h2 className="text-5xl md:text-7xl font-black italic uppercase leading-[0.85] mb-8">
+                Peça seu <br/> <span className="text-gold text-stroke">Orçamento</span> <br/> <span className="text-whatsapp">Grátis</span>
               </h2>
-              <p className="text-2xl text-white font-bold leading-relaxed italic opacity-90">
-                Não feche negócio antes de falar com a CM Conecta. Qualidade de elite e preço que cabe no seu bolso.
+              <p className="text-xl font-bold italic mb-10 text-white/80">
+                Mande as medidas ou fotos do local e receba um orçamento aproximado hoje mesmo.
               </p>
               
-              <div className="grid gap-6 pt-6">
-                {[
-                  "Pias e Bancadas sob medida",
-                  "Escadas com acabamento Premium",
-                  "Lavatórios esculpidos",
-                  "Medição e orçamento sem custos"
-                ].map((item, i) => (
-                  <div key={i} className="flex items-center gap-4 text-xl font-black italic uppercase tracking-tight">
-                    <CheckCircle2 className="h-8 w-8 text-whatsapp" />
-                    <span>{item}</span>
-                  </div>
-                ))}
+              <div className="space-y-6">
+                <div className="flex items-center gap-4">
+                   <div className="h-12 w-12 bg-white/10 flex items-center justify-center rounded-full text-gold">
+                     <Clock className="h-6 w-6" />
+                   </div>
+                   <span className="font-black italic uppercase tracking-tighter">Atendimento Rápido via WhatsApp</span>
+                </div>
+                <div className="flex items-center gap-4">
+                   <div className="h-12 w-12 bg-white/10 flex items-center justify-center rounded-full text-gold">
+                     <MapPin className="h-6 w-6" />
+                   </div>
+                   <span className="font-black italic uppercase tracking-tighter">Atendemos Toda a Região</span>
+                </div>
               </div>
             </div>
 
-            <div className="bg-white rounded-[3rem] p-10 md:p-16 text-chumbo shadow-[0_40px_100px_rgba(0,0,0,0.5)] relative border-t-8 border-gold">
-              <div className="absolute -top-10 -right-10 h-24 w-24 bg-gold rounded-full flex items-center justify-center font-black text-chumbo text-center leading-none -rotate-12 border-8 border-white shadow-2xl">
-                OFERTA<br/>VIP
-              </div>
-              
-              <h3 className="text-4xl font-black mb-8 italic uppercase tracking-tighter">Mande uma mensagem agora</h3>
-              <p className="text-slate-600 mb-12 text-xl font-bold">
-                Se tiver as medidas, envie agora e receba o valor aproximado na hora pelo WhatsApp.
+            <div className="bg-white p-12 md:p-16 text-chumbo flex flex-col items-center justify-center text-center">
+              <h3 className="text-3xl font-black italic uppercase mb-4 tracking-tighter">Mande uma mensagem agora</h3>
+              <p className="text-slate-500 font-bold mb-10 max-w-sm">
+                Nossa equipe está online para tirar suas dúvidas e agendar sua medição.
               </p>
               
-              <Button size="lg" className="w-full whatsapp-green h-24 text-2xl rounded-3xl font-black transition-all hover:scale-[1.02] shadow-[0_20px_60px_rgba(37,211,102,0.4)] uppercase italic" asChild>
+              <Button size="lg" className="whatsapp-green h-24 w-full text-2xl md:text-3xl font-black rounded-none transition-transform hover:scale-[1.02] uppercase italic" asChild>
                 <a href="#">
-                  <MessageCircle className="mr-4 h-10 w-10" /> FALAR COM VENDEDOR
+                  <MessageCircle className="mr-4 h-10 w-10" /> CHAMAR NO WHATS
                 </a>
               </Button>
               
-              <div className="mt-12 pt-12 border-t-2 border-slate-100 space-y-6">
-                <div className="flex items-center gap-5">
-                   <div className="bg-whatsapp-green/10 p-4 rounded-2xl">
-                    <Phone className="h-8 w-8 text-whatsapp" />
-                   </div>
-                   <span className="font-black text-3xl italic">(99) 9999-9999</span>
-                </div>
-                <div className="flex items-center gap-5">
-                   <div className="bg-chumbo/5 p-4 rounded-2xl">
-                    <MapPin className="h-8 w-8 text-chumbo" />
-                   </div>
-                   <span className="font-black text-lg text-slate-500 uppercase italic">Atendemos toda a sua região</span>
-                </div>
+              <div className="mt-8 flex items-center gap-3">
+                 <Phone className="h-6 w-6 text-gold" />
+                 <span className="text-2xl font-black italic">(99) 9999-9999</span>
               </div>
             </div>
           </div>

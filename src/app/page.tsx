@@ -9,7 +9,7 @@ import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground selection:bg-accent selection:text-white">
+    <div className="min-h-screen flex flex-col bg-white">
       <Navbar />
       <main className="flex-grow">
         <Hero />
