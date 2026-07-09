@@ -1,38 +1,41 @@
-import { ShieldCheck, Clock, Award, Hammer } from 'lucide-react';
+import { Gem, Hammer, Clock, Heart } from 'lucide-react';
 
 export function Benefits() {
   const benefits = [
     {
-      icon: <Award className="h-10 w-10 text-accent" />,
-      title: "Pedras Selecionadas",
-      desc: "Trabalhamos apenas com materiais de primeira linha, garantindo durabilidade e brilho eterno."
+      icon: <Gem className="h-10 w-10 text-accent" />,
+      title: "Materiais Nobres",
+      desc: "Selecionamos as melhores chapas de mármores, granitos e quartzos para garantir um visual eterno e durável."
     },
     {
       icon: <Hammer className="h-10 w-10 text-accent" />,
-      title: "Acabamento Fino",
-      desc: "Cortes precisos e polimento artesanal que fazem a diferença no resultado final da sua obra."
+      title: "Corte e Acabamento",
+      desc: "Nossos artesãos utilizam tecnologia de ponta para cortes milimétricos e acabamentos esculpidos à mão."
     },
     {
       icon: <Clock className="h-10 w-10 text-accent" />,
-      title: "Entrega Pontual",
-      desc: "Respeitamos seu cronograma. Instalação rápida e limpa para você desfrutar do seu ambiente."
+      title: "Entrega e Instalação",
+      desc: "Comprometimento real com o seu prazo. Equipe própria para uma instalação limpa, rápida e segura."
     },
     {
-      icon: <ShieldCheck className="h-10 w-10 text-accent" />,
-      title: "Garantia Total",
-      desc: "Segurança de quem entende do assunto. Suporte completo desde o projeto até o pós-instalação."
+      icon: <Heart className="h-10 w-10 text-accent" />,
+      title: "Seu Sonho, Nossa Meta",
+      desc: "Cada projeto é único. Atendimento consultivo para escolher a pedra perfeita para o seu estilo de vida."
     }
   ];
 
   return (
-    <section className="py-20 bg-slate-50">
-      <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+    <section className="py-24 bg-white relative overflow-hidden">
+      <div className="marble-texture absolute inset-0"></div>
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           {benefits.map((item, i) => (
-            <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl transition-all group">
-              <div className="mb-6 group-hover:scale-110 transition-transform">{item.icon}</div>
-              <h3 className="text-xl font-bold mb-3">{item.title}</h3>
-              <p className="text-slate-600 leading-relaxed">{item.desc}</p>
+            <div key={i} className="group">
+              <div className="mb-6 inline-block p-4 rounded-3xl bg-slate-50 group-hover:bg-accent/10 transition-colors">
+                {item.icon}
+              </div>
+              <h3 className="text-2xl font-bold mb-4 text-primary">{item.title}</h3>
+              <p className="text-slate-600 leading-relaxed text-lg">{item.desc}</p>
             </div>
           ))}
         </div>

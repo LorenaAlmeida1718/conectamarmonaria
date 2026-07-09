@@ -1,20 +1,20 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { MessageCircle, CheckCircle, Ruler } from 'lucide-react';
+import { MessageCircle, Star, ShieldCheck } from 'lucide-react';
 
 export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-marble');
 
   return (
-    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex items-center">
+    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-40 overflow-hidden min-h-[95vh] flex items-center">
       <div className="absolute inset-0 z-0">
         {heroImage?.imageUrl && (
           <Image
             src={heroImage.imageUrl}
             alt="Marmoraria de Luxo"
             fill
-            className="object-cover brightness-[0.3]"
+            className="object-cover brightness-[0.25]"
             priority
           />
         )}
@@ -22,43 +22,46 @@ export function Hero() {
 
       <div className="container mx-auto px-4 relative z-10 text-white">
         <div className="max-w-4xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/20 border border-accent/30 text-accent text-sm font-bold mb-6">
-            <Ruler className="h-4 w-4" /> CORTES E PROJETOS 100% SOB MEDIDA
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/20 border border-accent/30 text-accent text-xs md:text-sm font-bold mb-8 animate-fade-in">
+            <Star className="h-4 w-4 fill-accent" /> REFERÊNCIA EM ACABAMENTOS DE ALTO PADRÃO
           </div>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-8 font-headline">
-            O requinte das <span className="text-accent italic">pedras nobres</span> na sua reforma
+          
+          <h1 className="text-4xl md:text-6xl lg:text-8xl font-bold leading-[1.1] mb-8 font-headline">
+            Valorize seu imóvel com a <span className="text-accent italic">nobreza</span> das pedras naturais
           </h1>
-          <p className="text-lg md:text-xl text-white/80 mb-10 max-w-2xl leading-relaxed">
-            Especialistas em transformar ambientes com bancadas de cozinha, escadas esculpidas, pias de banheiro e móveis planejados em mármore, granito e quartzo.
+          
+          <p className="text-lg md:text-2xl text-white/80 mb-12 max-w-2xl leading-relaxed">
+            Transformamos seu sonho em realidade com pias, escadas e mesas personalizadas. Design exclusivo e instalação impecável para quem não abre mão do melhor.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white h-16 px-10 text-lg rounded-2xl font-bold shadow-2xl shadow-green-900/20" asChild>
+          <div className="flex flex-col sm:flex-row gap-6">
+            <Button size="lg" className="bg-accent hover:bg-accent/90 text-white h-16 md:h-20 px-10 text-lg md:text-xl rounded-2xl font-bold shadow-2xl shadow-accent/20 transition-all hover:scale-105" asChild>
               <a href="#">
-                <MessageCircle className="mr-2 h-6 w-6" /> Pedir Orçamento Grátis
+                <MessageCircle className="mr-2 h-6 w-6" /> Solicitar Orçamento Grátis
               </a>
             </Button>
-            <Button size="lg" variant="outline" className="h-16 px-10 text-lg rounded-2xl font-bold bg-white/5 border-white/20 text-white hover:bg-white/10" asChild>
-              <a href="#servicos">Ver Nossos Serviços</a>
-            </Button>
+            
+            <div className="flex flex-col justify-center">
+              <div className="flex items-center gap-2 text-white/90 font-medium mb-1">
+                <ShieldCheck className="h-5 w-5 text-accent" />
+                <span>Garantia de Qualidade</span>
+              </div>
+              <p className="text-white/50 text-xs uppercase tracking-widest">Cortes a laser e polimento fino</p>
+            </div>
           </div>
 
-          <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 opacity-90">
-            <div className="flex flex-col gap-1">
-              <span className="text-3xl font-bold text-accent">100%</span>
-              <span className="text-xs uppercase tracking-widest font-semibold">Sob Medida</span>
+          <div className="mt-20 flex flex-wrap gap-12 border-t border-white/10 pt-10">
+            <div>
+              <p className="text-4xl font-bold text-accent">15 anos</p>
+              <p className="text-sm text-white/60 uppercase tracking-tighter">De Tradição</p>
             </div>
-            <div className="flex flex-col gap-1">
-              <span className="text-3xl font-bold text-accent">Rápida</span>
-              <span className="text-xs uppercase tracking-widest font-semibold">Instalação</span>
+            <div>
+              <p className="text-4xl font-bold text-accent">+2.5k</p>
+              <p className="text-sm text-white/60 uppercase tracking-tighter">Projetos Entregues</p>
             </div>
-            <div className="flex flex-col gap-1">
-              <span className="text-3xl font-bold text-accent">Elite</span>
-              <span className="text-xs uppercase tracking-widest font-semibold">Acabamento</span>
-            </div>
-            <div className="flex flex-col gap-1">
-              <span className="text-3xl font-bold text-accent">24h</span>
-              <span className="text-xs uppercase tracking-widest font-semibold">Atendimento</span>
+            <div>
+              <p className="text-4xl font-bold text-accent">100%</p>
+              <p className="text-sm text-white/60 uppercase tracking-tighter">Sob Medida</p>
             </div>
           </div>
         </div>
