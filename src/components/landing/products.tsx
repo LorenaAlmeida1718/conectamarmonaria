@@ -31,14 +31,14 @@ export function Products() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div className="max-w-2xl">
-            <h2 className="text-4xl md:text-6xl font-black mb-4 font-headline text-chumbo italic uppercase tracking-tighter">O que fazemos</h2>
-            <div className="h-2 w-24 bg-gold mb-6"></div>
-            <p className="text-slate-600 text-xl font-medium">
-              Trabalhamos com Mármores, Granitos e Pedras Sintéticas para todos os tipos de projetos residenciais.
+            <h2 className="text-5xl md:text-7xl font-black mb-4 font-headline text-chumbo italic uppercase tracking-tighter">O que fazemos</h2>
+            <div className="h-3 w-32 bg-gold mb-8"></div>
+            <p className="text-slate-800 text-2xl font-black italic">
+              Trabalhamos com Mármores, Granitos e Pedras Sintéticas.
             </p>
           </div>
-          <Button variant="outline" className="border-2 border-chumbo text-chumbo font-black h-14 px-8 rounded-xl hover:bg-chumbo hover:text-white transition-all" asChild>
-            <a href="#contato">VER TODOS OS SERVIÇOS</a>
+          <Button variant="outline" className="border-4 border-chumbo text-chumbo font-black h-16 px-10 rounded-2xl hover:bg-chumbo hover:text-white transition-all text-lg uppercase italic" asChild>
+            <a href="#contato">VER TUDO</a>
           </Button>
         </div>
 
@@ -46,8 +46,8 @@ export function Products() {
           {services.map((service, i) => {
             const img = PlaceHolderImages.find(p => p.id === service.id);
             return (
-              <Card key={i} className="overflow-hidden border-0 shadow-2xl rounded-3xl group bg-white border-b-8 border-gold/20">
-                <div className="relative h-72 w-full overflow-hidden">
+              <Card key={i} className="overflow-hidden border-0 shadow-[0_20px_50px_rgba(0,0,0,0.1)] rounded-[2.5rem] group bg-white border-b-8 border-gold/40 hover:border-gold transition-all duration-300">
+                <div className="relative h-80 w-full overflow-hidden">
                   {img && (
                     <Image
                       src={img.imageUrl}
@@ -56,24 +56,24 @@ export function Products() {
                       className="object-cover group-hover:scale-110 transition-transform duration-700"
                     />
                   )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
-                  <div className="absolute bottom-6 left-6 text-white font-black text-2xl italic uppercase">{service.title}</div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                  <div className="absolute bottom-6 left-6 text-white font-black text-3xl italic uppercase tracking-tighter">{service.title}</div>
                 </div>
-                <CardContent className="p-8">
-                  <p className="text-slate-500 mb-8 text-base leading-relaxed">
+                <CardContent className="p-10">
+                  <p className="text-slate-600 mb-8 text-lg font-medium leading-snug">
                     {service.desc}
                   </p>
-                  <ul className="space-y-3 mb-10">
+                  <ul className="space-y-4 mb-10">
                     {service.features.map((feat, idx) => (
-                      <li key={idx} className="flex items-center gap-3 text-chumbo font-bold text-sm">
-                        <Check className="h-5 w-5 text-whatsapp" />
+                      <li key={idx} className="flex items-center gap-4 text-chumbo font-black text-base uppercase italic">
+                        <Check className="h-6 w-6 text-whatsapp stroke-[4px]" />
                         {feat}
                       </li>
                     ))}
                   </ul>
-                  <Button className="w-full whatsapp-green h-16 text-lg font-black rounded-2xl shadow-lg" asChild>
+                  <Button className="w-full whatsapp-green h-20 text-xl font-black rounded-2xl shadow-xl shadow-whatsapp-green/20 uppercase italic transition-transform hover:scale-[1.02]" asChild>
                     <a href="#">
-                      <MessageCircle className="mr-2 h-6 w-6" /> ORÇAMENTO NO WHATSAPP
+                      <MessageCircle className="mr-2 h-7 w-7" /> ORÇAMENTO AGORA
                     </a>
                   </Button>
                 </CardContent>
