@@ -18,8 +18,8 @@ export function Navbar() {
         </div>
 
         <Button asChild className="bg-green-600 hover:bg-green-700 text-white rounded-full px-6 font-bold shadow-lg shadow-green-200">
-          <a href="https://wa.me/5599999999999" target="_blank" rel="noopener noreferrer">
-            <Phone className="mr-2 h-4 w-4" /> (99) 9999-9999
+          <a href="#" target="_blank" rel="noopener noreferrer">
+            <Phone className="mr-2 h-4 w-4" /> (00) 00000-0000
           </a>
         </Button>
       </div>

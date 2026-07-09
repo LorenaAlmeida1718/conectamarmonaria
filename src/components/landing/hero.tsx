@@ -34,7 +34,7 @@ export function Hero() {
           
           <div className="flex flex-col sm:flex-row gap-4">
             <Button size="lg" className="bg-green-600 hover:bg-green-700 text-white h-16 px-10 text-lg rounded-2xl font-bold shadow-2xl shadow-green-900/20" asChild>
-              <a href="https://wa.me/5599999999999">
+              <a href="#">
                 <MessageCircle className="mr-2 h-6 w-6" /> Pedir Orçamento Grátis
               </a>
             </Button>

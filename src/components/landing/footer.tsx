@@ -15,7 +15,7 @@ export function Footer() {
             <Link href="#contato" className="hover:text-white transition-colors">Contato</Link>
           </div>
           <div className="text-center md:text-right text-sm">
-            <p className="text-white font-bold">(99) 9999-9999</p>
+            <p className="text-white font-bold">(00) 00000-0000</p>
             <p>contato@cmconecta.com.br</p>
           </div>
         </div>

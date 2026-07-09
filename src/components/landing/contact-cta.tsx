@@ -12,7 +12,7 @@ export function ContactCTA() {
                 Vamos transformar o seu <span className="text-accent italic">projeto em realidade?</span>
               </h2>
               <p className="text-xl text-slate-600">
-                Fale agora com nosso time técnico. Enviamos orçamentos rápidos e agendamos medições sem compromisso.
+                Fale agora com nosso team técnico. Enviamos orçamentos rápidos e agendamos medições sem compromisso.
               </p>
               
               <div className="space-y-6">
@@ -32,7 +32,7 @@ export function ContactCTA() {
                   <div className="h-12 w-12 rounded-2xl bg-slate-100 flex items-center justify-center text-primary">
                     <Phone className="h-6 w-6" />
                   </div>
-                  <span>(99) 9999-9999</span>
+                  <span>(00) 00000-0000</span>
                 </div>
               </div>
             </div>
@@ -44,7 +44,7 @@ export function ContactCTA() {
                 Envie fotos do seu ambiente ou as medidas aproximadas para receber um orçamento detalhado hoje mesmo.
               </p>
               <Button size="lg" className="w-full bg-green-600 hover:bg-green-700 text-white h-20 text-xl rounded-2xl font-bold shadow-xl shadow-green-900/40 relative z-10" asChild>
-                <a href="https://wa.me/5599999999999">
+                <a href="#">
                   <MessageCircle className="mr-2 h-8 w-8" /> CHAMAR NO WHATSAPP
                 </a>
               </Button>

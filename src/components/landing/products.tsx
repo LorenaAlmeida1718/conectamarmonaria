@@ -62,7 +62,7 @@ export function Products() {
                     {service.desc}
                   </p>
                   <Button className="w-full bg-primary hover:bg-primary/90 text-white rounded-2xl h-14 font-bold" asChild>
-                    <a href="https://wa.me/5599999999999">
+                    <a href="#">
                       <MessageCircle className="mr-2 h-5 w-5" /> Consultar Preço
                     </a>
                   </Button>
