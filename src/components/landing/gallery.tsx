@@ -10,26 +10,26 @@ export function Gallery() {
   ];
 
   return (
-    <section id="portfolio" className="py-24 bg-chumbo text-white">
+    <section id="portfolio" className="py-20 bg-slate-50">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-black italic uppercase mb-4">Projetos <span className="text-gold">Entregues</span></h2>
-          <p className="text-white/60 font-bold uppercase tracking-widest text-sm">Confira a qualidade de nossa instalação</p>
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-navy mb-4">Alguns Trabalhos Realizados</h2>
+          <p className="text-slate-500 font-bold uppercase tracking-widest text-sm">Qualidade comprovada em cada detalhe</p>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {images.map((img, i) => (
-            <div key={i} className="relative aspect-square overflow-hidden border border-white/10 group">
+            <div key={i} className="relative aspect-square overflow-hidden rounded-xl border border-slate-200 group">
               {img?.imageUrl && (
                 <Image
                   src={img.imageUrl}
                   alt="Trabalho Realizado"
                   fill
-                  className="object-cover grayscale hover:grayscale-0 transition-all duration-500 group-hover:scale-110"
+                  className="object-cover group-hover:scale-110 transition-transform duration-500"
                 />
               )}
-              <div className="absolute inset-0 bg-gold/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                 <span className="bg-white text-chumbo px-4 py-2 font-black italic uppercase text-xs">Ver Projeto</span>
+              <div className="absolute inset-0 bg-navy/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                 <span className="bg-white text-navy px-4 py-2 font-bold rounded-lg text-xs">Ver Projeto</span>
               </div>
             </div>
           ))}

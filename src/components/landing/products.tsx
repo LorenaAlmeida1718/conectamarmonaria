@@ -2,79 +2,72 @@ import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { Check, ArrowRight } from 'lucide-react';
+import { Check } from 'lucide-react';
 
 export function Products() {
   const services = [
     {
       id: 'service-kitchen',
-      title: "Cozinhas & Áreas Gourmet",
-      desc: "Bancadas e ilhas resistentes com acabamento impecável em 45 graus.",
-      features: ["Pias esculpidas", "Balcões", "Áreas de churrasco"]
+      title: "Cozinhas & Gourmet",
+      desc: "Bancadas, ilhas e balcões com acabamento de alta qualidade para sua casa.",
+      features: ["Pias esculpidas", "Balcões de ilha", "Áreas de churrasco"]
     },
     {
       id: 'service-stairs',
-      title: "Escadas & Revestimentos",
-      desc: "Degraus inteiros e soleiras que valorizam cada metro quadrado do seu imóvel.",
-      features: ["Escadas cascata", "Peitoris", "Rodapés"]
+      title: "Escadas & Soleiras",
+      desc: "Escadas personalizadas e soleiras que trazem beleza e resistência.",
+      features: ["Escadas cascata", "Peitoris", "Soleiras sob medida"]
     },
     {
       id: 'service-bathroom',
-      title: "Banheiros & Lavatórios",
-      desc: "Cubas esculpidas na própria pedra para um visual moderno e sofisticado.",
-      features: ["Cubas de semi-encaixe", "Nichos de box", "Prateleiras"]
+      title: "Banheiros & Pias",
+      desc: "Lavatórios e cubas esculpidas com design moderno e sob medida.",
+      features: ["Cubas esculpidas", "Nichos para box", "Bancadas de banheiro"]
     }
   ];
 
   return (
-    <section id="servicos" className="py-32 bg-white text-luxury-dark">
+    <section id="servicos" className="py-20 bg-white">
       <div className="container mx-auto px-4">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
-          <div className="max-w-2xl">
-            <h2 className="text-4xl md:text-6xl font-display font-bold leading-tight mb-4">
-              Nossos Serviços <br/><span className="text-gold italic">Sob Medida</span>
-            </h2>
-            <div className="section-divider"></div>
-            <p className="text-lg text-slate-500 font-medium">
-              Especialistas em transformar blocos brutos em obras de arte para sua residência ou comércio.
-            </p>
-          </div>
-          <Button variant="outline" className="border-gold text-gold hover:bg-gold hover:text-white rounded-full h-12 px-8 font-bold" asChild>
-            <a href="#">VER GALERIA COMPLETA <ArrowRight className="ml-2 h-4 w-4" /></a>
-          </Button>
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-navy mb-4">
+            Nossos Serviços
+          </h2>
+          <p className="text-lg text-slate-500 max-w-2xl mx-auto font-medium">
+            Trabalhamos com materiais de primeira linha e mão de obra especializada para garantir o melhor resultado para sua obra.
+          </p>
         </div>
 
-        <div className="grid lg:grid-cols-3 gap-10">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, i) => {
             const img = PlaceHolderImages.find(p => p.id === service.id);
             return (
-              <Card key={i} className="group overflow-hidden border-0 shadow-xl rounded-2xl bg-white hover:-translate-y-2 transition-all duration-500">
-                <div className="relative h-80 w-full overflow-hidden">
+              <Card key={i} className="overflow-hidden border-slate-200 shadow-lg hover:shadow-xl transition-shadow rounded-xl">
+                <div className="relative h-64 w-full">
                   {img && (
                     <Image
                       src={img.imageUrl}
                       alt={service.title}
                       fill
-                      className="object-cover group-hover:scale-110 transition-transform duration-700"
+                      className="object-cover"
                     />
                   )}
-                  <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
                 </div>
-                <CardContent className="p-10">
-                  <h3 className="text-2xl font-bold mb-4">{service.title}</h3>
-                  <p className="text-slate-500 mb-8 leading-relaxed">
+                <CardContent className="p-8">
+                  <h3 className="text-2xl font-bold text-navy mb-4">{service.title}</h3>
+                  <p className="text-slate-600 mb-6 leading-relaxed">
                     {service.desc}
                   </p>
-                  <ul className="space-y-4 mb-10">
+                  <ul className="space-y-3 mb-8">
                     {service.features.map((feat, idx) => (
-                      <li key={idx} className="flex items-center gap-3 font-semibold text-sm uppercase tracking-wider text-slate-700">
-                        <Check className="h-5 w-5 text-gold" />
+                      <li key={idx} className="flex items-center gap-2 font-semibold text-sm text-slate-700">
+                        <Check className="h-4 w-4 text-navy" />
                         {feat}
                       </li>
                     ))}
                   </ul>
-                  <Button className="w-full bg-luxury-dark text-white h-14 rounded-full font-bold transition-all hover:bg-gold" asChild>
-                    <a href="#">PEDIR ORÇAMENTO AGORA</a>
+                  <Button className="w-full bg-navy hover:bg-navy/90 text-white font-bold h-12 rounded-lg" asChild>
+                    <a href="#">PEDIR VALOR AGORA</a>
                   </Button>
                 </CardContent>
               </Card>
