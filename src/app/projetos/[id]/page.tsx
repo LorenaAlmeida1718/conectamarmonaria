@@ -43,10 +43,10 @@ export default function ProjetoPage() {
             <ArrowLeft className="mr-2 h-4 w-4" /> Voltar para trabalhos
           </Link>
 
-          <div className="bg-white rounded-[3rem] overflow-hidden shadow-2xl border-b-8 border-accent">
+          <div className="bg-white rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-2xl border-b-8 border-accent">
             <div className="flex flex-col lg:flex-row">
               {/* Image Section */}
-              <div className="lg:w-1/2 relative aspect-[4/3] lg:aspect-auto min-h-[400px]">
+              <div className="lg:w-1/2 relative aspect-[4/3] lg:aspect-auto min-h-[300px] md:min-h-[500px]">
                 <Image
                   src={project.imageUrl}
                   alt={project.description}
@@ -58,33 +58,33 @@ export default function ProjetoPage() {
               </div>
 
               {/* Content Section */}
-              <div className="lg:w-1/2 p-8 md:p-16 flex flex-col justify-center">
-                <h1 className="text-4xl md:text-5xl font-black text-navy uppercase italic mb-8 leading-tight">
+              <div className="lg:w-1/2 p-6 md:p-16 flex flex-col justify-center">
+                <h1 className="text-3xl md:text-5xl font-black text-navy uppercase italic mb-6 md:mb-8 leading-tight">
                   {(project as any).title || project.description}
                 </h1>
                 
-                <p className="text-lg text-slate-600 font-medium leading-relaxed mb-10">
+                <p className="text-base md:text-lg text-slate-600 font-medium leading-relaxed mb-8 md:mb-10">
                   {project.description}
                 </p>
 
-                <div className="space-y-4 mb-10">
+                <div className="space-y-3 md:space-y-4 mb-8 md:mb-10">
                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="h-6 w-6 text-accent shrink-0" />
-                      <span className="font-black uppercase text-navy tracking-tight">Medição no local sem custo</span>
+                      <CheckCircle2 className="h-5 w-5 md:h-6 md:w-6 text-accent shrink-0" />
+                      <span className="font-black uppercase text-navy text-sm md:text-base tracking-tight">Medição no local sem custo</span>
                    </div>
                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="h-6 w-6 text-accent shrink-0" />
-                      <span className="font-black uppercase text-navy tracking-tight">Acabamento de alto padrão</span>
+                      <CheckCircle2 className="h-5 w-5 md:h-6 md:w-6 text-accent shrink-0" />
+                      <span className="font-black uppercase text-navy text-sm md:text-base tracking-tight">Acabamento de alto padrão</span>
                    </div>
                    <div className="flex items-center gap-3">
-                      <CheckCircle2 className="h-6 w-6 text-accent shrink-0" />
-                      <span className="font-black uppercase text-navy tracking-tight">Garantia total de instalação</span>
+                      <CheckCircle2 className="h-5 w-5 md:h-6 md:w-6 text-accent shrink-0" />
+                      <span className="font-black uppercase text-navy text-sm md:text-base tracking-tight">Garantia total de instalação</span>
                    </div>
                 </div>
                 
-                <Button size="lg" className="whatsapp-green h-20 text-xl md:text-2xl font-black rounded-2xl shadow-xl transition-all hover:scale-105" asChild>
+                <Button size="lg" className="whatsapp-green h-auto min-h-[5rem] py-4 text-lg md:text-2xl font-black rounded-2xl shadow-xl transition-all hover:scale-105 whitespace-normal text-center leading-tight flex items-center justify-center gap-3" asChild>
                   <a href="#">
-                    <MessageCircle className="mr-3 h-10 w-10" /> {(project as any).cta || "QUERO UM ORÇAMENTO"}
+                    <MessageCircle className="h-8 w-8 md:h-10 md:w-10 shrink-0" /> {(project as any).cta || "QUERO UM ORÇAMENTO"}
                   </a>
                 </Button>
               </div>

@@ -43,20 +43,20 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 items-start sm:items-center">
-            <Button size="lg" className="whatsapp-green h-16 md:h-20 px-10 text-xl md:text-2xl font-black rounded-xl w-full sm:w-auto shadow-[0_10px_40px_rgba(37,211,102,0.4)] transition-transform hover:scale-105" asChild>
+            <Button size="lg" className="whatsapp-green h-auto min-h-[4rem] md:min-h-[5rem] py-4 px-10 text-lg md:text-2xl font-black rounded-xl w-full sm:w-auto shadow-[0_10px_40px_rgba(37,211,102,0.4)] transition-transform hover:scale-105 whitespace-normal text-center flex items-center justify-center" asChild>
               <a href="#">
-                <MessageCircle className="mr-3 h-8 w-8" /> PEDIR ORÇAMENTO AGORA
+                <MessageCircle className="mr-3 h-7 w-7 md:h-8 md:w-8 shrink-0" /> PEDIR ORÇAMENTO AGORA
               </a>
             </Button>
             
             <div className="flex flex-col text-white gap-2">
               <div className="flex items-center gap-2">
-                <CheckCircle className="h-6 w-6 text-gold" />
-                <span className="font-black uppercase text-sm md:text-base">Medição Grátis no Local</span>
+                <CheckCircle className="h-5 w-5 md:h-6 md:w-6 text-gold" />
+                <span className="font-black uppercase text-xs md:text-base">Medição Grátis no Local</span>
               </div>
               <div className="flex items-center gap-2">
-                <CheckCircle className="h-6 w-6 text-gold" />
-                <span className="font-black uppercase text-sm md:text-base">Instalação Rápida</span>
+                <CheckCircle className="h-5 w-5 md:h-6 md:w-6 text-gold" />
+                <span className="font-black uppercase text-xs md:text-base">Instalação Rápida</span>
               </div>
             </div>
           </div>

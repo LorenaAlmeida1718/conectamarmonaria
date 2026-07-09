@@ -50,7 +50,7 @@ export function Products() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((service, i) => {
             const img = PlaceHolderImages.find(p => p.id === service.id);
             return (
@@ -83,9 +83,9 @@ export function Products() {
                       </li>
                     ))}
                   </ul>
-                  <Button className="whatsapp-green w-full font-black h-12 rounded-xl text-sm shadow-lg group" asChild>
+                  <Button className="whatsapp-green w-full font-black h-auto py-4 rounded-xl text-sm shadow-lg group flex items-center justify-center whitespace-normal" asChild>
                     <a href="#">
-                      <MessageCircle className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform" /> CONSULTAR PREÇO
+                      <MessageCircle className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform shrink-0" /> CONSULTAR PREÇO
                     </a>
                   </Button>
                 </CardContent>
