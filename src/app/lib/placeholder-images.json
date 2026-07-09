@@ -1,83 +1,40 @@
-
 {
   "placeholderImages": [
     {
-      "id": "hero-bg",
-      "description": "PlanilhaPro Hero Image",
-      "imageUrl": "https://i.imgur.com/aOE7nyt.png",
-      "imageHint": "business spreadsheet"
+      "id": "hero-marble",
+      "description": "Luxury kitchen with marble countertop",
+      "imageUrl": "https://picsum.photos/seed/marble-kitchen/1920/1080",
+      "imageHint": "luxury kitchen marble"
     },
     {
-      "id": "dashboard-finance",
-      "description": "Financial dashboard spreadsheet mockup",
-      "imageUrl": "https://picsum.photos/seed/finance-sheet/800/600",
-      "imageHint": "financial dashboard"
+      "id": "product-granite",
+      "description": "Black granite slab detail",
+      "imageUrl": "https://picsum.photos/seed/granite/800/600",
+      "imageHint": "black granite"
     },
     {
-      "id": "dashboard-sales",
-      "description": "Sales management spreadsheet mockup",
-      "imageUrl": "https://picsum.photos/seed/sales-sheet/800/600",
-      "imageHint": "sales analytics"
+      "id": "product-marble-white",
+      "description": "Carrara marble slab detail",
+      "imageUrl": "https://picsum.photos/seed/carrara/800/600",
+      "imageHint": "white marble"
     },
     {
-      "id": "meu-fluxo-app",
-      "description": "Mobile app interface for financial control",
-      "imageUrl": "https://i.imgur.com/j48axix.gif",
-      "imageHint": "mobile app finance"
+      "id": "product-quartz",
+      "description": "Quartz stone surface",
+      "imageUrl": "https://picsum.photos/seed/quartz/800/600",
+      "imageHint": "quartz stone"
     },
     {
-      "id": "bonus-contracts",
-      "description": "Legal contract documents stack",
-      "imageUrl": "https://picsum.photos/seed/contracts/600/400",
-      "imageHint": "legal documents"
+      "id": "portfolio-1",
+      "description": "Finished bathroom vanity",
+      "imageUrl": "https://picsum.photos/seed/vanity/600/800",
+      "imageHint": "bathroom marble"
     },
     {
-      "id": "bonus-ppt",
-      "description": "Professional presentation slides",
-      "imageUrl": "https://picsum.photos/seed/presentation/600/400",
-      "imageHint": "presentation slides"
-    },
-    {
-      "id": "testimonial-img-1",
-      "description": "Depoimento 1",
-      "imageUrl": "https://i.imgur.com/wzFZ9xh.png",
-      "imageHint": "testimonial screenshot"
-    },
-    {
-      "id": "testimonial-img-2",
-      "description": "Depoimento 2",
-      "imageUrl": "https://i.imgur.com/FLXHuUI.png",
-      "imageHint": "testimonial screenshot"
-    },
-    {
-      "id": "testimonial-img-3",
-      "description": "Depoimento 3",
-      "imageUrl": "https://i.imgur.com/vBZqkJS.png",
-      "imageHint": "testimonial screenshot"
-    },
-    {
-      "id": "testimonial-img-4",
-      "description": "Depoimento 4",
-      "imageUrl": "https://i.imgur.com/jEwb0YK.png",
-      "imageHint": "testimonial screenshot"
-    },
-    {
-      "id": "testimonial-img-5",
-      "description": "Depoimento 5",
-      "imageUrl": "https://i.imgur.com/vQ9Zyfj.png",
-      "imageHint": "testimonial screenshot"
-    },
-    {
-      "id": "testimonial-img-6",
-      "description": "Depoimento 6",
-      "imageUrl": "https://i.imgur.com/7BqzyMW.png",
-      "imageHint": "testimonial screenshot"
-    },
-    {
-      "id": "testimonial-img-7",
-      "description": "Depoimento 7",
-      "imageUrl": "https://i.imgur.com/htTmOCy.png",
-      "imageHint": "testimonial screenshot"
+      "id": "portfolio-2",
+      "description": "Marble staircase",
+      "imageUrl": "https://picsum.photos/seed/stairs/600/800",
+      "imageHint": "marble stairs"
     }
   ]
 }

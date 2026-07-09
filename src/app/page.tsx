@@ -1,34 +1,22 @@
-import { TopBanner } from '@/components/landing/top-banner';
+import { Navbar } from '@/components/landing/navbar';
 import { Hero } from '@/components/landing/hero';
-import { ProblemSolution } from '@/components/landing/problem-solution';
-import { ProductShowcase } from '@/components/landing/product-showcase';
-import { BeforeAfter } from '@/components/landing/before-after';
-import { ForWhom } from '@/components/landing/for-whom';
-import { HowItWorks } from '@/components/landing/how-it-works';
-import { BonusSection } from '@/components/landing/bonus-section';
-import { Testimonials } from '@/components/landing/testimonials';
-import { PricingSection } from '@/components/landing/pricing-section';
-import { FAQ } from '@/components/landing/faq';
-import { FinalCTA } from '@/components/landing/final-cta';
+import { Benefits } from '@/components/landing/benefits';
+import { Products } from '@/components/landing/products';
+import { Gallery } from '@/components/landing/gallery';
+import { ContactCTA } from '@/components/landing/contact-cta';
 import { Footer } from '@/components/landing/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col font-body bg-background text-foreground">
-      <TopBanner />
+    <div className="min-h-screen flex flex-col bg-background text-foreground">
+      <Navbar />
       <main className="flex-grow">
         <Hero />
-        <ProblemSolution />
-        <ProductShowcase />
-        <BeforeAfter />
-        <ForWhom />
-        <HowItWorks />
-        <BonusSection />
-        <Testimonials />
-        <PricingSection />
-        <FAQ />
-        <FinalCTA />
+        <Benefits />
+        <Products />
+        <Gallery />
+        <ContactCTA />
       </main>
       <Footer />
       <Toaster />

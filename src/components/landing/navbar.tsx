@@ -1,23 +1,26 @@
-
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { Phone } from 'lucide-react';
 
 export function Navbar() {
   return (
-    <nav className="fixed top-0 w-full z-50 bg-background/60 backdrop-blur-xl border-b border-white/5">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-        <Link href="/" className="text-lg md:text-xl font-bold text-white flex items-center gap-2 group shrink-0">
-          <span className="bg-primary text-white p-1 rounded-lg shadow-lg group-hover:scale-110 transition-transform">PP</span>
-          <span className="font-headline tracking-tight">PlanilhaPro</span>
+    <nav className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+      <div className="container mx-auto px-4 h-20 flex items-center justify-between">
+        <Link href="/" className="flex flex-col">
+          <span className="text-xl md:text-2xl font-bold tracking-tighter text-primary leading-none">CM CONECTA</span>
+          <span className="text-[10px] md:text-xs font-semibold tracking-[0.2em] text-accent uppercase">Marmoraria</span>
         </Link>
+        
         <div className="hidden md:flex items-center gap-8">
-          <Link href="#solucao" className="text-sm font-medium text-white/70 hover:text-primary transition-colors">Solução</Link>
-          <Link href="#categorias" className="text-sm font-medium text-white/70 hover:text-primary transition-colors">Categorias</Link>
-          <Link href="#bonus" className="text-sm font-medium text-white/70 hover:text-primary transition-colors">Bônus</Link>
-          <Link href="#precos" className="text-sm font-medium text-white/70 hover:text-primary transition-colors">Planos</Link>
+          <Link href="#produtos" className="text-sm font-medium hover:text-accent transition-colors">Produtos</Link>
+          <Link href="#portfolio" className="text-sm font-medium hover:text-accent transition-colors">Portfólio</Link>
+          <Link href="#contato" className="text-sm font-medium hover:text-accent transition-colors">Contato</Link>
         </div>
-        <Button variant="default" size="sm" asChild className="bg-primary hover:bg-primary/90 text-white font-bold px-4 md:px-6 rounded-full shadow-lg shadow-primary/20 transition-all hover:scale-105 text-[10px] md:text-xs">
-          <Link href="#precos">Acessar Agora</Link>
+
+        <Button asChild className="bg-primary hover:bg-primary/90 rounded-full px-6">
+          <a href="https://wa.me/5562999999999" target="_blank" rel="noopener noreferrer">
+            <Phone className="mr-2 h-4 w-4" /> Solicitar Orçamento
+          </a>
         </Button>
       </div>
     </nav>

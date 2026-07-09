@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'PlanilhaPro Pack | O Pack de Planilhas Mais Completo do Brasil',
-  description: 'Tenha acesso imediato a mais de 100 planilhas e dashboards profissionais prontos para uso. Domine sua gestão hoje mesmo.',
+  title: 'CM CONECTA MARMORARIA | Mármores, Granitos e Quartzos de Luxo',
+  description: 'Transforme seu ambiente com a excelência da CM Conecta Marmoraria. Especialistas em bancadas, escadas e revestimentos sob medida.',
 };
 
 export default function RootLayout({
@@ -16,9 +16,9 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
       </head>
-      <body className="font-body antialiased selection:bg-primary/20 selection:text-primary">{children}</body>
+      <body className="font-body antialiased selection:bg-accent/20 selection:text-accent">{children}</body>
     </html>
   );
 }
