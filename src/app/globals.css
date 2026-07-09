@@ -10,20 +10,20 @@
     --card-foreground: 224 71.4% 4.1%;
     --popover: 0 0% 100%;
     --popover-foreground: 224 71.4% 4.1%;
-    --primary: 222 47% 11%; /* Deep Charcoal/Slate */
+    --primary: 222 47% 11%;
     --primary-foreground: 210 20% 98%;
     --secondary: 210 40% 96.1%;
     --secondary-foreground: 222.2 47.4% 11.2%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 38 45% 45%; /* Antique Brass/Gold */
+    --accent: 222 47% 11%;
     --accent-foreground: 210 20% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 20% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
-    --radius: 0.75rem;
+    --radius: 0.5rem;
   }
 
   .dark {
@@ -39,7 +39,7 @@
     --secondary-foreground: 210 20% 98%;
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
-    --accent: 38 45% 45%;
+    --accent: 210 20% 98%;
     --accent-foreground: 210 20% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 20% 98%;
@@ -61,17 +61,16 @@
   }
 }
 
+.whatsapp-green {
+  background-color: #25D366;
+  color: white;
+}
+
+.whatsapp-green:hover {
+  background-color: #128C7E;
+}
+
 .marble-texture {
   background-image: url('https://www.transparenttextures.com/patterns/black-linen.png');
-  opacity: 0.02;
-}
-
-.gold-gradient {
-  background: linear-gradient(135deg, #c5a059 0%, #8e6d2f 100%);
-}
-
-.text-gold {
-  background: linear-gradient(135deg, #c5a059 0%, #8e6d2f 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  opacity: 0.03;
 }
